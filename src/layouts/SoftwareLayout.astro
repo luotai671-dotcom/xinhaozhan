@@ -1,0 +1,207 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumb from '@/components/navigation/Breadcrumb.astro';
+import TableOfContents, { type HeadingItem } from '@/components/content/TableOfContents.astro';
+import FaqAccordion, { type FaqItem } from '@/components/content/FaqAccordion.astro';
+import softwareTutorialsData from '@/data/software-tutorials.json';
+import aiToolsData from '@/data/ai-tools.json';
+
+export interface ReferenceItem {
+  title: string;
+  url: string;
+}
+
+export interface Props {
+  title: string;
+  platform: string;
+  platformName: string;
+  categoryId: string;
+  summary: string;
+  publishedAt: string;
+  updatedAt: string;
+  lastVerifiedAt: string;
+  keywords: string[];
+  faq?: FaqItem[];
+  references?: ReferenceItem[];
+  headings: HeadingItem[];
+  canonicalPath: string;
+}
+
+const {
+  title,
+  platform,
+  platformName,
+  categoryId,
+  summary,
+  publishedAt,
+  updatedAt,
+  lastVerifiedAt,
+  keywords,
+  faq = [],
+  references = [],
+  headings = [],
+  canonicalPath,
+} = Astro.props;
+
+const peerTutorials = softwareTutorialsData
+  .filter((t) => t.platform === platform && `/software/${t.platform}/${t.slug}/` !== canonicalPath)
+  .slice(0, 3);
+
+const compatibleTools = aiToolsData
+  .filter((t) => t.platforms.includes(platformName))
+  .slice(0, 3);
+
+const breadcrumbs = [
+  { name: '首页', url: '/' },
+  { name: 'AI工具', url: '/ai-tools/' },
+  { name: `${platformName}专题`, url: `/software/${platform}/` },
+  { name: title, url: canonicalPath },
+];
+---
+
+<BaseLayout
+  title={`${title} | 机场信号站`}
+  description={summary}
+  canonicalPath={canonicalPath}
+  keywords={keywords}
+  ogType="article"
+  publishedAt={publishedAt}
+  updatedAt={updatedAt}
+  breadcrumbs={breadcrumbs}
+  articleSchema={{
+    title,
+    description: summary,
+    url: canonicalPath,
+    publishedAt,
+    updatedAt,
+    author: '机场信号站编辑部',
+    keywords,
+  }}
+  faqSchema={faq}
+>
+  <div class="site-container py-6 sm:py-10">
+    <Breadcrumb items={breadcrumbs} />
+
+    <div class="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_280px] gap-8 items-start">
+      <article
+        data-pagefind-body
+        class="brand-article-shell p-5 sm:p-8 min-w-0"
+      >
+        <header class="pb-6 border-b border-[var(--border-color)]">
+          <div class="action-button-group mb-3">
+            <a
+              href={`/software/${platform}/`}
+              class="px-2.5 py-1 rounded-md text-xs font-semibold bg-[var(--active-surface)] text-[var(--brand-primary)] border border-[var(--border-color)] no-underline"
+            >
+              {platformName} 专题
+            </a>
+            <span class="px-2.5 py-1 rounded-md text-xs font-bold bg-[var(--brand-secondary)] text-white">
+              {categoryId}
+            </span>
+          </div>
+
+          <h1 class="text-2xl sm:text-3xl font-extrabold text-[var(--text-primary)] leading-tight mt-0 mb-4 safe-text-wrap">
+            {title}
+          </h1>
+
+          <p class="text-sm sm:text-base text-[var(--text-secondary)] bg-[var(--surface-background)] border border-[var(--border-color)] rounded-xl p-4 leading-relaxed mb-4">
+            <strong class="text-[var(--text-primary)]">教程摘要：</strong>
+            {summary}
+          </p>
+
+          <div class="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs sm:text-sm text-[var(--text-muted)]">
+            <span>发布时间：<time datetime={publishedAt}>{publishedAt}</time></span>
+            <span>更新时间：<time datetime={updatedAt}>{updatedAt}</time></span>
+            <span>最后核实时间：<time datetime={lastVerifiedAt}>{lastVerifiedAt}</time></span>
+          </div>
+        </header>
+
+        <div class="lg:hidden my-6">
+          <TableOfContents headings={headings} />
+        </div>
+
+        <div class="article-prose mt-6">
+          <slot />
+        </div>
+
+        {faq.length > 0 && <FaqAccordion items={faq} />}
+
+        {references.length > 0 && (
+          <section class="mt-10 pt-8 border-t border-slate-200">
+            <h2 class="text-xl font-bold text-slate-900 mb-3">官方参考资料</h2>
+            <ul class="space-y-2 list-disc pl-5 text-sm text-slate-600 m-0">
+              {references.map((ref) => (
+                <li>
+                  <a href={ref.url} target="_blank" rel="noopener noreferrer" class="text-sky-700 hover:underline break-all">
+                    {ref.title}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        {peerTutorials.length > 0 && (
+          <section class="mt-10 pt-8 border-t border-slate-200">
+            <h2 class="text-xl font-bold text-slate-900 mb-4">{platformName} 同平台相关教程</h2>
+            <div class="responsive-card-grid-3">
+              {peerTutorials.map((peer) => (
+                <a
+                  href={`/software/${peer.platform}/${peer.slug}/`}
+                  class="flex flex-col justify-between p-4 rounded-xl bg-slate-50 border border-slate-200 hover:bg-white hover:border-sky-400 transition-all no-underline safe-text-wrap"
+                >
+                  <div>
+                    <span class="inline-block px-2 py-0.5 text-xs font-bold rounded bg-slate-900 text-white mb-2">
+                      {peer.categoryId} · {peer.platformName}
+                    </span>
+                    <h3 class="text-sm font-bold text-slate-900 mt-0 mb-1.5 leading-snug">{peer.title}</h3>
+                    <p class="text-xs text-slate-600 m-0 leading-relaxed">{peer.summary}</p>
+                  </div>
+                  <span class="mt-3 text-xs font-semibold text-sky-700">阅读教程 →</span>
+                </a>
+              ))}
+            </div>
+          </section>
+        )}
+        {compatibleTools.length > 0 && (
+          <section class="mt-10 pt-8 border-t border-slate-200">
+            <h2 class="text-xl font-bold text-slate-900 mb-4">{platformName} 平台兼容 AI 工具推荐</h2>
+            <div class="responsive-card-grid-3">
+              {compatibleTools.map((tool) => (
+                <a
+                  href={tool.articleUrl}
+                  class="flex flex-col justify-between p-4 rounded-xl bg-white border border-slate-200 hover:border-sky-400 transition-all no-underline safe-text-wrap"
+                >
+                  <div>
+                    <span class="inline-block px-2 py-0.5 text-xs font-bold rounded bg-sky-50 text-sky-700 mb-2">
+                      {tool.categoryId} · {tool.toolName}
+                    </span>
+                    <h3 class="text-sm font-bold text-slate-900 mt-0 mb-1.5 leading-snug">{tool.articleTitle}</h3>
+                    <p class="text-xs text-slate-600 m-0 leading-relaxed">{tool.coreFeatures}</p>
+                  </div>
+                  <span class="mt-3 text-xs font-semibold text-sky-700">查看工具详情 →</span>
+                </a>
+              ))}
+            </div>
+          </section>
+        )}
+      </article>
+
+      <aside class="hidden lg:block sticky top-24 space-y-5">
+        <TableOfContents headings={headings} />
+
+        <div class="brand-sidebar-card p-4">
+          <h3 class="text-sm font-bold text-[var(--text-primary)] mt-0 mb-2">关键词标签</h3>
+          <div class="flex flex-wrap gap-1.5 mb-3">
+            {keywords.map((kw) => (
+              <span class="px-2 py-0.5 rounded-md text-xs bg-[var(--active-surface)] text-[var(--brand-primary)] font-medium">{kw}</span>
+            ))}
+          </div>
+          <a href={`/software/${platform}/`} class="text-xs font-semibold text-[var(--brand-primary)] hover:underline no-underline">
+            返回 {platformName} 教程专题 →
+          </a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</BaseLayout>

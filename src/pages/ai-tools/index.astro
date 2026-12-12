@@ -1,0 +1,126 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumb from '@/components/navigation/Breadcrumb.astro';
+import AiToolsFilterGrid from '@/components/ai/AiToolsFilterGrid.astro';
+import aiCategoriesData from '@/data/ai-categories.json';
+import aiToolsData from '@/data/ai-tools.json';
+
+const aiCats = aiCategoriesData
+  .filter((c) => c.group === 'ai')
+  .map((c) => {
+    const firstTool = aiToolsData.find((t) => t.categoryId === c.id);
+    return { ...c, href: firstTool ? firstTool.articleUrl : '/ai-tools/' };
+  });
+
+const osHubMap: Record<string, string> = {
+  'Q-OS01': '/software/windows/',
+  'Q-OS02': '/software/macos/',
+  'Q-OS03': '/software/linux/',
+  'Q-OS04': '/software/ios/',
+  'Q-OS05': '/software/android/',
+  'Q-OS06': '/software/ipados/',
+  'Q-OS07': '/software/windows/windows-ai-usage-guide/',
+  'Q-OS08': '/software/macos/mac-iphone-continuity/',
+};
+
+const osCats = aiCategoriesData
+  .filter((c) => c.group === 'os')
+  .map((c) => ({ ...c, href: osHubMap[c.id] || '/ai-tools/' }));
+const hotTools = aiToolsData.filter((t) => t.isHot).slice(0, 6);
+
+const breadcrumbs = [
+  { name: '首页', url: '/' },
+  { name: 'AI工具', url: '/ai-tools/' },
+];
+
+const itemList = aiToolsData.map((tool, idx) => ({
+  position: idx + 1,
+  name: tool.toolName,
+  url: tool.articleUrl,
+}));
+---
+
+<BaseLayout
+  title="AI工具大全与软件应用中心（Q-AI01~14 & Q-OS01~08） | 机场信号站"
+  description="机场信号站 AI 工具与多平台软件教程中心：收录 AI 对话、AI 搜索、AI 写作、AI 绘画、AI 视频、AI 编程、AI 智能体及 Windows/macOS/Linux/iOS/Android/iPadOS 软件教程。"
+  canonicalPath="/ai-tools/"
+  keywords={['AI工具', 'AI工具大全', 'AI写作', 'AI绘画', 'AI编程', 'Windows软件教程', 'macOS软件教程']}
+  breadcrumbs={breadcrumbs}
+  itemListSchema={itemList}
+>
+  <div class="site-container py-6 sm:py-10">
+    <Breadcrumb items={breadcrumbs} />
+
+    <section class="brand-hero text-white rounded-2xl p-6 sm:p-8 mb-8 border border-cyan-500/30 shadow-md">
+      <div class="action-button-group mb-3">
+        <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-cyan-500/20 text-cyan-200 border border-cyan-400/35">
+          独立内容中心 · 22 大专题分类
+        </span>
+        <span class="text-xs text-slate-300">
+          14 个 AI 工具分类（Q-AI01–Q-AI14）+ 8 个多平台软件教程分类（Q-OS01–Q-OS08）
+        </span>
+      </div>
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-white mt-0 mb-3">
+        AI 工具大全与软件应用中心
+      </h1>
+      <p class="text-sm sm:text-base text-slate-200/90 max-w-3xl m-0 leading-relaxed">
+        围绕日常生产力、AI 辅助研发、创意设计与全平台操作系统配置，提供可检索、可筛选的官方工具档案与实战配置教程。支持按分类、平台与关键词快速定位。
+      </p>
+    </section>
+
+    <!-- 热门工具快捷栏 -->
+    <section class="mb-8">
+      <h2 class="text-lg sm:text-xl font-bold text-[var(--text-primary)] mb-3">热门 AI 工具与协同软件速览</h2>
+      <div class="flex flex-wrap gap-2">
+        {hotTools.map((tool) => (
+          <a
+            href={tool.articleUrl}
+            class="brand-card inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-[var(--text-primary)] no-underline"
+          >
+            <span class="px-1.5 py-0.5 rounded bg-[var(--active-surface)] text-[var(--brand-primary)] text-[11px]">{tool.categoryId}</span>
+            <span>{tool.toolName}</span>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <!-- 分类导航总览 -->
+    <section class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
+      <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+        <h2 class="text-base sm:text-lg font-bold text-slate-900 mt-0 mb-3">
+          AI 工具分类（Q-AI01 ~ Q-AI14）
+        </h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+          {aiCats.map((cat) => (
+            <a
+              href={cat.href}
+              class="p-2.5 rounded-xl bg-slate-50 border border-slate-200/80 hover:border-sky-400 hover:bg-sky-50/40 text-xs no-underline transition-colors block"
+            >
+              <span class="font-bold text-sky-700 mr-1.5">{cat.id}</span>
+              <span class="font-semibold text-slate-900">{cat.name}</span>
+            </a>
+          ))}
+        </div>
+      </div>
+
+      <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm">
+        <h2 class="text-base sm:text-lg font-bold text-slate-900 mt-0 mb-3">
+          多平台软件教程分类（Q-OS01 ~ Q-OS08）
+        </h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+          {osCats.map((cat) => (
+            <a
+              href={cat.href}
+              class="p-2.5 rounded-xl bg-slate-50 border border-slate-200/80 hover:border-emerald-400 hover:bg-emerald-50/40 text-xs no-underline transition-colors block"
+            >
+              <span class="font-bold text-emerald-700 mr-1.5">{cat.id}</span>
+              <span class="font-semibold text-slate-900">{cat.name}</span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <AiToolsFilterGrid />
+  </div>
+</BaseLayout>

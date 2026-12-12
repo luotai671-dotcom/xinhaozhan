@@ -1,0 +1,49 @@
+---
+import siteData from '@/data/site.json';
+---
+
+<section aria-labelledby="pricing-comparison-title" class="py-8">
+  <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 mb-5">
+    <div>
+      <h2 id="pricing-comparison-title" class="text-xl sm:text-2xl font-bold text-slate-900 m-0">
+        机场套餐价格档位对比
+      </h2>
+      <p class="text-xs sm:text-sm text-slate-500 mt-1 mb-0">
+        按月均流量、传输线路架构与设备并发数横向比较主流套餐价格区间
+      </p>
+    </div>
+    <a
+      href="/airport-pricing/"
+      class="text-sm font-semibold text-sky-700 hover:underline no-underline whitespace-nowrap"
+    >
+      查看完整价格分析 →
+    </a>
+  </div>
+
+  <div class="table-scroll-wrapper shadow-sm">
+    <table>
+      <thead class="bg-slate-50 border-b border-slate-200 text-xs font-bold text-slate-700 uppercase">
+        <tr>
+          <th scope="col">套餐档位</th>
+          <th scope="col">月均价格区间</th>
+          <th scope="col">常见月流量</th>
+          <th scope="col">主流线路类型</th>
+          <th scope="col">同时在线设备</th>
+          <th scope="col">适用人群与场景</th>
+        </tr>
+      </thead>
+      <tbody class="divide-y divide-slate-100 text-sm text-slate-700">
+        {siteData.pricingComparison.map((row) => (
+          <tr class="hover:bg-slate-50/70">
+            <td class="font-bold text-slate-900">{row.tier}</td>
+            <td class="font-semibold text-sky-700">{row.monthlyPrice}</td>
+            <td>{row.traffic}</td>
+            <td>{row.lineType}</td>
+            <td>{row.concurrency}</td>
+            <td class="text-slate-600">{row.bestFor}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</section>

@@ -1,0 +1,58 @@
+---
+import siteData from '@/data/site.json';
+
+export interface Props {
+  title?: string;
+  description?: string;
+  canonicalPath?: string;
+  keywords?: string[];
+  ogType?: 'website' | 'article';
+  publishedAt?: string;
+  updatedAt?: string;
+  image?: string;
+  noindex?: boolean;
+}
+
+const {
+  title = siteData.title,
+  description = siteData.description,
+  canonicalPath = Astro.url.pathname,
+  keywords = [siteData.coreKeyword],
+  ogType = 'website',
+  publishedAt,
+  updatedAt,
+  image = '/og-default.svg',
+  noindex = false,
+} = Astro.props;
+
+const siteOrigin = (import.meta.env.SITE_URL || Astro.site?.toString() || siteData.domain).replace(/\/+$/, '');
+const normalizedPath = canonicalPath.startsWith('/') ? canonicalPath : `/${canonicalPath}`;
+const canonicalUrl = `${siteOrigin}${normalizedPath}`;
+const imageUrl = image.startsWith('http') ? image : `${siteOrigin}${image.startsWith('/') ? image : `/${image}`}`;
+---
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>{title}</title>
+<meta name="description" content={description} />
+<meta name="keywords" content={keywords.join(', ')} />
+<link rel="canonical" href={canonicalUrl} />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+{noindex ? <meta name="robots" content="noindex, follow" /> : <meta name="robots" content="index, follow" />}
+
+<!-- Open Graph -->
+<meta property="og:type" content={ogType} />
+<meta property="og:site_name" content={siteData.brandName} />
+<meta property="og:locale" content="zh_CN" />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={canonicalUrl} />
+<meta property="og:image" content={imageUrl} />
+{ogType === 'article' && publishedAt && <meta property="article:published_time" content={publishedAt} />}
+{ogType === 'article' && updatedAt && <meta property="article:modified_time" content={updatedAt} />}
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={imageUrl} />

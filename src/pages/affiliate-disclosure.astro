@@ -1,0 +1,35 @@
+---
+import PolicyLayout from '@/layouts/PolicyLayout.astro';
+---
+
+<PolicyLayout
+  title="商业推广声明"
+  description="机场信号站关于站内部分推广链接、佣金机制、rel=nofollow sponsored noopener 标注规范以及编辑独立性的公开声明。"
+  canonicalPath="/affiliate-disclosure/"
+  badge="透明度声明 · 商业披露"
+  keywords={['商业推广声明', '联盟推广披露', '机场信号站']}
+>
+  <h2>一、推广关系说明</h2>
+  <p>
+    为维持 <strong>机场信号站</strong>（<code>https://jichangxhz.xyz</code>）的域名、服务器、技术文档整理与长期运营成本，本站部分页面（包括首页品牌卡片、机场排行榜、价格对比表及 23 家机场独立测评页）中包含商业推广链接。
+  </p>
+  <p>
+    当您通过本站标注的推广入口访问第三方服务商网站并完成注册或购买时，本站可能会获得一定比例的推广佣金，这不会增加您的额外购买成本。
+  </p>
+
+  <h2>二、链接规范与显著披露</h2>
+  <ul>
+    <li><strong>HTML 属性标注：</strong>全站所有商业推广外链均统一由单一数据源读取，并严格添加 <code>target="_blank"</code> 与 <code>rel="nofollow sponsored noopener"</code> 属性，向搜索引擎明确标识付费/赞助推广性质。</li>
+    <li><strong>页面文字披露：</strong>在每个推广按钮与品牌推荐区域附近，均明确展示「本站部分链接含商业推广，通过链接注册可能为本站带来佣金」提示。</li>
+  </ul>
+
+  <h2>三、推广合作与客观评估的边界</h2>
+  <p>
+    商业推广关系不会改变本站的 <a href="/review-standards/">评测标准</a>：
+  </p>
+  <ol>
+    <li>推广合作不会换取虚假的测速数字、虚假的用户好评或隐瞒已知风险。</li>
+    <li>无论是否包含推广链接，未完成真实跨网实测的品牌一律标明「资料型评测 · 待实测」。</li>
+    <li>技术科普、客户端使用教程与非相关类文章中不机械堆砌推广链接。</li>
+  </ol>
+</PolicyLayout>

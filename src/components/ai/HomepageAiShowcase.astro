@@ -1,0 +1,108 @@
+---
+import aiToolsData from '@/data/ai-tools.json';
+import AiToolCard from '@/components/ai/AiToolCard.astro';
+
+const featuredTools = aiToolsData.filter((t) => t.isFeatured).slice(0, 3);
+const hotTools = aiToolsData.filter((t) => t.isHot).slice(0, 6);
+
+const keyCategoryIds = [
+  'Q-AI03', // AI写作工具
+  'Q-AI04', // AI绘画工具
+  'Q-AI05', // AI视频工具
+  'Q-AI06', // AI编程工具
+  'Q-AI09', // AI智能体
+  'Q-OS01', // Windows软件教程
+  'Q-OS02', // macOS软件教程
+  'Q-OS04', // iOS应用教程
+  'Q-OS05', // Android应用教程
+  'Q-OS03', // Linux软件教程
+];
+
+const highlightedCategoryTools = keyCategoryIds
+  .map((cid) => aiToolsData.find((t) => t.categoryId === cid))
+  .filter((t): t is (typeof aiToolsData)[number] => Boolean(t));
+
+const platformHubs = [
+  { name: 'Windows 教程', href: '/software/windows/', id: 'Q-OS01' },
+  { name: 'macOS 教程', href: '/software/macos/', id: 'Q-OS02' },
+  { name: 'Linux 教程', href: '/software/linux/', id: 'Q-OS03' },
+  { name: 'iOS 教程', href: '/software/ios/', id: 'Q-OS04' },
+  { name: 'Android 教程', href: '/software/android/', id: 'Q-OS05' },
+  { name: 'iPadOS 教程', href: '/software/ipados/', id: 'Q-OS06' },
+];
+---
+
+<section id="ai-tools-center" aria-labelledby="ai-showcase-title" class="brand-section-band p-5 sm:p-6 mt-8">
+  <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 mb-6">
+    <div>
+      <div class="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-[var(--active-surface)] border border-[var(--border-color)] text-[var(--brand-primary)] text-xs font-semibold mb-2">
+        扩展内容中心 · AI工具与多平台软件教程
+      </div>
+      <h2 id="ai-showcase-title" class="text-xl sm:text-2xl font-bold text-[var(--text-primary)] m-0">
+        AI 工具大全与多平台软件应用中心
+      </h2>
+      <p class="text-xs sm:text-sm text-[var(--text-muted)] mt-1 mb-0">
+        覆盖 AI 工具精选、热门 AI 工具（写作/绘画/视频/编程/智能体）及 Windows、macOS、Linux、iOS、Android 软件教程
+      </p>
+    </div>
+    <a
+      href="/ai-tools/"
+      class="brand-btn-primary inline-flex items-center justify-center px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold no-underline whitespace-nowrap shrink-0"
+    >
+      进入 AI 工具中心（筛选与搜索）→
+    </a>
+  </div>
+
+  <!-- 1. AI工具精选 -->
+  <div class="mb-8">
+    <h3 class="text-lg font-bold text-[var(--text-primary)] mb-3">AI 工具精选</h3>
+    <div class="responsive-card-grid-3">
+      {featuredTools.map((tool) => (
+        <AiToolCard tool={tool} />
+      ))}
+    </div>
+  </div>
+
+  <!-- 2. 热门AI工具与多平台软件教程核心分类 -->
+  <div class="mb-8">
+    <div class="flex items-center justify-between gap-2 mb-3 flex-wrap">
+      <h3 class="text-lg font-bold text-slate-900 m-0">
+        热门 AI 工具与全平台软件教程（写作 / 绘画 / 视频 / 编程 / 智能体 / Win / Mac / iOS / Android / Linux）
+      </h3>
+      <a href="/ai-tools/" class="text-xs font-semibold text-sky-700 hover:underline no-underline">
+        查看全部 22 个分类 →
+      </a>
+    </div>
+    <div class="responsive-card-grid-3">
+      {highlightedCategoryTools.map((tool) => (
+        <AiToolCard tool={tool} />
+      ))}
+    </div>
+  </div>
+
+  <!-- 3. 最新AI工具测评与软件使用教程 -->
+  <div class="mb-6">
+    <h3 class="text-lg font-bold text-slate-900 mb-3">最新 AI 工具测评与软件使用教程</h3>
+    <div class="responsive-card-grid-3">
+      {hotTools.map((tool) => (
+        <AiToolCard tool={tool} />
+      ))}
+    </div>
+  </div>
+
+  <!-- 4. 六大操作系统独立专题入口 -->
+  <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 sm:p-5">
+    <h3 class="text-sm sm:text-base font-bold text-slate-900 mt-0 mb-3">多平台软件与 AI 独立专题入口</h3>
+    <div class="flex flex-wrap gap-2">
+      {platformHubs.map((hub) => (
+        <a
+          href={hub.href}
+          class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white border border-slate-200 hover:border-sky-400 text-xs sm:text-sm font-semibold text-slate-800 no-underline transition-colors"
+        >
+          <span class="text-sky-700 font-bold">{hub.id}</span>
+          <span>{hub.name}</span>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>

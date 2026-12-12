@@ -1,0 +1,62 @@
+---
+import siteData from '@/data/site.json';
+
+const trustPolicies = [
+  {
+    title: '关于本站',
+    body: '机场信号站（jichangxhz.xyz）是专注于跨境网络评测、代理协议技术与 AI 软件应用的独立编辑博客。',
+  },
+  {
+    title: '评测标准',
+    body: '严格区分「资料型评测」与「真实实测」：未完成跨运营商实测并留存证据前，一律标为待测试，拒绝编造数据。',
+  },
+  {
+    title: '资料来源说明',
+    body: '所有价格、线路、协议与 AI 工具功能说明均源自公开官网文档、开源仓库规范与结构化数据库核验记录。',
+  },
+  {
+    title: '商业推广声明',
+    body: '本站部分链接含商业推广，通过链接注册可能为本站带来佣金，均使用 rel="nofollow sponsored noopener" 标注。',
+  },
+  {
+    title: '内容更新政策',
+    body: '每篇文章与品牌档案均标明最后核实时间与更新时间；上游套餐或协议发生变更时同步复核更新。',
+  },
+  {
+    title: '联系方式',
+    body: `如发现信息勘误、版权问题或需要业务联系，请发送邮件至 ${siteData.email}。`,
+  },
+];
+---
+
+<section id="about" aria-labelledby="about-title" class="py-8">
+  <div class="brand-card p-6 sm:p-8">
+    <h2 id="about-title" class="text-xl sm:text-2xl font-bold text-[var(--text-primary)] mt-0 mb-3">
+      {siteData.about.title} · 可信度与编辑规范
+    </h2>
+    <p class="text-sm sm:text-base text-[var(--text-secondary)] leading-relaxed mt-0 mb-5 max-w-4xl">
+      {siteData.about.description}
+    </p>
+
+    <div class="responsive-card-grid-3 mb-6">
+      {siteData.about.principles.map((principle, index) => (
+        <div class="p-4 rounded-xl bg-[var(--surface-background)] border border-[var(--border-color)]">
+          <div class="text-xs font-bold text-[var(--brand-primary)] mb-1">原则 0{index + 1}</div>
+          <p class="text-xs sm:text-sm text-[var(--text-secondary)] m-0 leading-relaxed">{principle}</p>
+        </div>
+      ))}
+    </div>
+
+    <div class="pt-6 border-t border-[var(--border-color)]">
+      <h3 class="text-base font-bold text-[var(--text-primary)] mt-0 mb-3">透明度与内容治理政策</h3>
+      <div class="responsive-card-grid-3">
+        {trustPolicies.map((item) => (
+          <div class="p-4 rounded-xl bg-[var(--surface-background)] border border-[var(--border-color)]">
+            <div class="text-xs font-bold text-[var(--text-primary)] mb-1">{item.title}</div>
+            <p class="text-xs text-[var(--text-secondary)] m-0 leading-relaxed">{item.body}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>

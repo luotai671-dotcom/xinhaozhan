@@ -1,0 +1,91 @@
+---
+import '@/styles/global.css';
+import SeoHead from '@/components/seo/SeoHead.astro';
+import JsonLd, { type BreadcrumbItem, type ArticleSchemaInput, type FaqItem, type ItemListEntry, type SoftwareAppSchemaInput } from '@/components/seo/JsonLd.astro';
+import Header from '@/components/navigation/Header.astro';
+import Footer from '@/components/layout/Footer.astro';
+
+export interface Props {
+  title?: string;
+  description?: string;
+  canonicalPath?: string;
+  keywords?: string[];
+  ogType?: 'website' | 'article';
+  publishedAt?: string;
+  updatedAt?: string;
+  breadcrumbs?: BreadcrumbItem[];
+  articleSchema?: ArticleSchemaInput;
+  faqSchema?: FaqItem[];
+  itemListSchema?: ItemListEntry[];
+  softwareAppSchema?: SoftwareAppSchemaInput;
+  noindex?: boolean;
+}
+
+const {
+  title,
+  description,
+  canonicalPath,
+  keywords,
+  ogType = 'website',
+  publishedAt,
+  updatedAt,
+  breadcrumbs = [],
+  articleSchema,
+  faqSchema = [],
+  itemListSchema = [],
+  softwareAppSchema,
+  noindex = false,
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <SeoHead
+      title={title}
+      description={description}
+      canonicalPath={canonicalPath}
+      keywords={keywords}
+      ogType={ogType}
+      publishedAt={publishedAt}
+      updatedAt={updatedAt}
+      noindex={noindex}
+    />
+    <JsonLd breadcrumbs={breadcrumbs} article={articleSchema} faq={faqSchema} itemList={itemListSchema} softwareApp={softwareAppSchema} />
+  </head>
+  <body>
+    <Header />
+    <main>
+      <slot />
+    </main>
+    <Footer />
+    <script is:inline>
+      if (window.location.protocol === 'file:') {
+        document.addEventListener('click', function (e) {
+          var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+          if (!a) return;
+          var href = a.getAttribute('href');
+          if (!href || !href.startsWith('/') || href.startsWith('//')) return;
+          e.preventDefault();
+          var path = window.location.pathname;
+          var distIdx = path.indexOf('/dist/');
+          var base = distIdx !== -1
+            ? path.slice(0, distIdx + 6)
+            : path.replace(/\/[^/]*$/, '/dist/');
+          var parts = href.split('#');
+          var rawPath = parts[0];
+          var hash = parts[1] ? '#' + parts[1] : '';
+          var target;
+          if (rawPath === '/') {
+            target = base + 'index.html';
+          } else if (/\.[a-z0-9]+$/i.test(rawPath)) {
+            target = base + rawPath.slice(1);
+          } else {
+            target = base + rawPath.replace(/^\/+|\/+$/g, '') + '/index.html';
+          }
+          window.location.href = 'file://' + target + hash;
+        });
+      }
+    </script>
+  </body>
+</html>

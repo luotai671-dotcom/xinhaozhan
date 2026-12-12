@@ -1,0 +1,89 @@
+---
+import type { RankedAirportService } from '@/utils/brands';
+
+export interface Props {
+  brand: RankedAirportService;
+}
+
+const { brand } = Astro.props;
+const couponText = brand.coupon && brand.coupon.trim() !== '' ? brand.coupon : '暂无提供';
+const isTopThree = brand.rank <= 3;
+---
+
+<article
+  id={`brand-${brand.slug}`}
+  data-brand-card={brand.slug}
+  class:list={[
+    'brand-card flex flex-col justify-between p-5 safe-text-wrap',
+    brand.isFeatured
+      ? 'border-[var(--brand-primary)] ring-2 ring-[var(--brand-accent)]/25'
+      : '',
+  ]}
+>
+  <div>
+    <div class="flex items-center justify-between gap-2 mb-3">
+      <div class="flex items-center gap-2 min-w-0">
+        <span
+          class:list={[
+            'inline-flex items-center justify-center px-2.5 py-0.5 rounded-md text-xs font-extrabold shrink-0',
+            isTopThree ? 'bg-[var(--brand-primary)] text-white' : 'bg-[var(--brand-secondary)] text-white',
+          ]}
+        >
+          第 {brand.rank} 名
+        </span>
+        <h3 class="text-lg font-bold text-[var(--text-primary)] m-0 truncate">{brand.name}</h3>
+      </div>
+      <span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-[var(--active-surface)] text-[var(--brand-primary)] shrink-0">
+        {brand.badge}
+      </span>
+    </div>
+
+    <div class="grid grid-cols-2 gap-2 text-xs bg-[var(--surface-background)] border border-[var(--border-color)] rounded-xl p-3 mb-3">
+      <div class="min-w-0">
+        <span class="text-[var(--text-muted)] block">起步价格</span>
+        <strong class="text-[var(--brand-primary)] font-bold">{brand.startingPrice}</strong>
+      </div>
+      <div class="min-w-0">
+        <span class="text-[var(--text-muted)] block">传输协议</span>
+        <strong class="text-[var(--text-primary)] font-semibold">{brand.protocol}</strong>
+      </div>
+      <div class="min-w-0">
+        <span class="text-[var(--text-muted)] block">专线类型</span>
+        <strong class="text-[var(--text-primary)] font-semibold">{brand.lineType}</strong>
+      </div>
+      <div class="min-w-0">
+        <span class="text-[var(--text-muted)] block">优惠码</span>
+        <strong class="text-emerald-700 font-semibold">{couponText}</strong>
+      </div>
+    </div>
+
+    <p class="text-xs sm:text-sm text-[var(--text-secondary)] mt-0 mb-2 leading-relaxed">
+      {brand.summary}
+    </p>
+    <p class="text-[11px] text-[var(--text-muted)] mt-0 mb-4">
+      最后核实时间：<time datetime="2026-12-12">2026-12-12</time> · 评测类型：资料型评测
+    </p>
+  </div>
+
+  <div class="pt-3 border-t border-[var(--border-color)] space-y-2.5">
+    <div class="action-button-group">
+      <a
+        href={brand.reviewUrl}
+        class="inline-flex items-center justify-center px-3.5 py-2 rounded-xl border border-[var(--border-strong)] bg-[var(--surface-background)] hover:bg-[var(--hover-surface)] text-[var(--text-primary)] text-xs font-semibold no-underline transition-colors"
+      >
+        查看测评
+      </a>
+      <a
+        href={brand.goUrl}
+        target="_blank"
+        rel="nofollow sponsored noopener noreferrer"
+        class="brand-btn-primary inline-flex items-center justify-center px-3.5 py-2 rounded-xl text-xs font-semibold no-underline"
+      >
+        推广入口 →
+      </a>
+    </div>
+    <p class="text-[11px] text-[var(--text-muted)] m-0">
+      本站部分链接含商业推广，通过链接注册可能为本站带来佣金。
+    </p>
+  </div>
+</article>

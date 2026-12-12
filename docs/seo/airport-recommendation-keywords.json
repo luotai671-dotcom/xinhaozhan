@@ -1,0 +1,141 @@
+{
+  "coreKeyword": "机场推荐",
+  "siteUrl": "https://jichangxhz.xyz",
+  "coreTargetUrl": "/airport-recommendation/",
+  "updatedAt": "2026-12-12",
+  "tier2Keywords": [
+    {
+      "keyword": "机场排行榜",
+      "targetUrl": "/airport-ranking/",
+      "searchIntent": "对比评估：按固定排位与线路架构筛选机场",
+      "tier3Keywords": [
+        { "keyword": "2026机场稳定性排行榜", "targetUrl": "/reviews/airport-stability-ranking-methodology/" },
+        { "keyword": "IEPL专线机场排名对比", "targetUrl": "/reviews/iepl-iplc-tier1-ranking-comparison/" },
+        { "keyword": "晚高峰抗拥堵机场排名", "targetUrl": "/reviews/peak-hour-anti-congestion-ranking/" },
+        { "keyword": "23家机场综合排行榜", "targetUrl": "/airport-ranking/" }
+      ]
+    },
+    {
+      "keyword": "机场测评",
+      "targetUrl": "/airport-reviews/",
+      "searchIntent": "核验评估：了解品牌基础资料、测速方法与IP属性",
+      "tier3Keywords": [
+        { "keyword": "闪电鼠机场资料型评测", "targetUrl": "/airport-reviews/shandianshu/" },
+        { "keyword": "大佬云机场评测与价格", "targetUrl": "/airport-reviews/dalaoyun/" },
+        { "keyword": "电信联通移动三网机场怎么测", "targetUrl": "/reviews/three-isp-deep-benchmark-methodology/" },
+        { "keyword": "原生IP与机房IP解锁区别", "targetUrl": "/reviews/streaming-and-ai-unlock-deep-review/" }
+      ]
+    },
+    {
+      "keyword": "便宜机场推荐",
+      "targetUrl": "/reviews/budget-airport-price-ranking/",
+      "searchIntent": "预算导向：寻找低起步月付且避免超售陷阱的方案",
+      "tier3Keywords": [
+        { "keyword": "2027便宜机场推荐", "targetUrl": "/reviews/budget-airport-price-ranking/" },
+        { "keyword": "月付机场推荐", "targetUrl": "/articles/airport-discount-and-billing-cycle-strategy/" },
+        { "keyword": "低价IEPL机场", "targetUrl": "/airport-reviews/shandianshu/" },
+        { "keyword": "适合新手的机场", "targetUrl": "/articles/beginner-airport-selection-roadmap/" },
+        { "keyword": "性价比机场对比", "targetUrl": "/airport-pricing/" }
+      ]
+    },
+    {
+      "keyword": "稳定机场推荐",
+      "targetUrl": "/articles/airport-recommendation-framework-2026/",
+      "searchIntent": "可靠性导向：重视晚高峰不断流、多入口冗余与故障切换",
+      "tier3Keywords": [
+        { "keyword": "长期稳定主力机场怎么选", "targetUrl": "/articles/how-to-evaluate-long-term-airport/" },
+        { "keyword": "远程办公与AI工具稳定机场", "targetUrl": "/articles/airport-for-remote-work-and-ai/" },
+        { "keyword": "机场晚高峰断流排查方法", "targetUrl": "/articles/peak-hour-disconnection-root-cause-analysis/" },
+        { "keyword": "客户端自动故障切换配置", "targetUrl": "/articles/client-fallback-and-load-balance-practice/" }
+      ]
+    },
+    {
+      "keyword": "高性价比机场",
+      "targetUrl": "/airport-pricing/",
+      "searchIntent": "性价比导向：核算节点倍率、设备并发与流量单价",
+      "tier3Keywords": [
+        { "keyword": "按量付费不限时备用机场", "targetUrl": "/reviews/pay-as-you-go-airport-ranking/" },
+        { "keyword": "8元起步专线机场有哪些", "targetUrl": "/airport-reviews/huanqiuti/" },
+        { "keyword": "节点倍率0.5x和3x怎么算", "targetUrl": "/articles/node-multiplier-pricing-explained/" },
+        { "keyword": "多设备家庭备用方案搭配", "targetUrl": "/articles/airport-for-multi-device-and-travel/" }
+      ]
+    },
+    {
+      "keyword": "IEPL机场推荐",
+      "targetUrl": "/articles/iepl-vs-iplc-technical-architecture/",
+      "searchIntent": "专线技术导向：了解二层以太网专线与内网转发优势",
+      "tier3Keywords": [
+        { "keyword": "IEPL与内网专线机场资料", "targetUrl": "/airport-reviews/shandianshu/" },
+        { "keyword": "IEPL专线机场运维成本解析", "targetUrl": "/articles/true-cost-of-iepl-airport-operation/" },
+        { "keyword": "为什么IEPL也要看国内BGP入口", "targetUrl": "/articles/why-domestic-bgp-entry-matters-for-iepl/" },
+        { "keyword": "15元起步IEPL专线参考", "targetUrl": "/airport-reviews/shenxing/" }
+      ]
+    },
+    {
+      "keyword": "IPLC机场推荐",
+      "targetUrl": "/airport-technology/",
+      "searchIntent": "专线技术导向：对比IPLC专线点对点传输与价格门槛",
+      "tier3Keywords": [
+        { "keyword": "IPLC和IEPL专线有什么区别", "targetUrl": "/articles/iepl-vs-iplc-technical-architecture/" },
+        { "keyword": "IPLC专线15元起步品牌档案", "targetUrl": "/airport-reviews/guangsuyun/" },
+        { "keyword": "IPLC专线20元档位横向对比", "targetUrl": "/airport-reviews/lingdongyun/" },
+        { "keyword": "直连中转BGP与专线延迟对比", "targetUrl": "/articles/direct-vs-relay-vs-bgp-vs-iepl/" }
+      ]
+    },
+    {
+      "keyword": "机场价格对比",
+      "targetUrl": "/articles/airport-pricing-tiers-overview-2026/",
+      "searchIntent": "价格决策：横向对比不同预算档位的配置差异",
+      "tier3Keywords": [
+        { "keyword": "23家机场起步价格汇总表", "targetUrl": "/airport-ranking/" },
+        { "keyword": "10元到30元起步档位差异", "targetUrl": "/articles/airport-pricing-tiers-overview-2026/" },
+        { "keyword": "每月100GB还是200GB流量够用", "targetUrl": "/articles/monthly-traffic-estimation-guide/" },
+        { "keyword": "警惕一元机场超低价超售陷阱", "targetUrl": "/articles/overselling-economics-of-ultra-cheap-airports/" }
+      ]
+    },
+    {
+      "keyword": "机场购买指南",
+      "targetUrl": "/knowledge/top-10-airport-buying-pitfalls/",
+      "searchIntent": "避坑与安全：识别虚假专线、跑路征兆与钓鱼网站",
+      "tier3Keywords": [
+        { "keyword": "机场购买十大避坑清单", "targetUrl": "/knowledge/top-10-airport-buying-pitfalls/" },
+        { "keyword": "如何辨别仿冒机场官网", "targetUrl": "/knowledge/how-to-verify-official-airport-domain/" },
+        { "keyword": "机场跑路前有哪些异常征兆", "targetUrl": "/knowledge/early-warning-signs-of-airport-exit-scam/" },
+        { "keyword": "订阅链接泄漏后如何重置", "targetUrl": "/knowledge/subscription-link-leak-and-token-reset/" }
+      ]
+    },
+    {
+      "keyword": "机场优惠码",
+      "targetUrl": "/airport-reviews/",
+      "searchIntent": "折扣核验：查找各品牌官方可用优惠码与续费规则",
+      "tier3Keywords": [
+        { "keyword": "闪电鼠优惠码sd88使用说明", "targetUrl": "/airport-reviews/shandianshu/" },
+        { "keyword": "大佬云优惠码dly88与起步价", "targetUrl": "/airport-reviews/dalaoyun/" },
+        { "keyword": "榴莲云优惠码ll88说明", "targetUrl": "/airport-reviews/liulianyun/" },
+        { "keyword": "月付季付年付优惠码选择策略", "targetUrl": "/articles/airport-discount-and-billing-cycle-strategy/" }
+      ]
+    },
+    {
+      "keyword": "新手机场推荐",
+      "targetUrl": "/articles/beginner-airport-selection-roadmap/",
+      "searchIntent": "入门引导：从零理解机场原理并完成首次客户端配置",
+      "tier3Keywords": [
+        { "keyword": "什么是机场和节点科普", "targetUrl": "/knowledge/what-is-airport-proxy-architecture/" },
+        { "keyword": "Clash Verge Rev新手安装教程", "targetUrl": "/tutorials/clash-verge-rev-setup-tutorial/" },
+        { "keyword": "iOS小火箭Shadowrocket入门配置", "targetUrl": "/tutorials/ios-shadowrocket-setup-tutorial/" },
+        { "keyword": "安卓Clash Meta分应用代理教程", "targetUrl": "/tutorials/android-clash-meta-setup-guide/" }
+      ]
+    },
+    {
+      "keyword": "机场节点选择",
+      "targetUrl": "/articles/scientific-airport-speedtest-guide/",
+      "searchIntent": "日常调优：学会科学测速、分流规则与协议选择",
+      "tier3Keywords": [
+        { "keyword": "为什么面板延迟低但网页慢", "targetUrl": "/articles/scientific-airport-speedtest-guide/" },
+        { "keyword": "Cloudflare Speedtest真实测速方法", "targetUrl": "/articles/cloudflare-speedtest-and-fast-benchmark/" },
+        { "keyword": "国内外分流规则Rule-Set怎么配", "targetUrl": "/tutorials/proxy-routing-rule-set-tutorial/" },
+        { "keyword": "VLESS、Trojan与Hysteria2协议对比", "targetUrl": "/articles/proxy-protocols-comparison-2026/" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,551 @@
+{
+  "version": "1.0",
+  "siteUrl": "https://jichangxhz.xyz",
+  "tier1Keywords": [
+    {
+      "keyword": "AI工具",
+      "tier": 1,
+      "targetUrl": "/ai-tools/",
+      "tier2Keywords": [
+        {
+          "keyword": "AI自动化与智能体",
+          "categoryId": "Q-AI09",
+          "tier": 2,
+          "targetUrl": "/ai-tools/n8n/",
+          "tier3Keywords": [
+            {
+              "keyword": "n8n使用教程与定价",
+              "toolName": "n8n",
+              "tier": 3,
+              "targetUrl": "/ai-tools/n8n/"
+            },
+            {
+              "keyword": "Dify使用教程与定价",
+              "toolName": "Dify",
+              "tier": 3,
+              "targetUrl": "/ai-tools/dify/"
+            },
+            {
+              "keyword": "Coze使用教程与定价",
+              "toolName": "Coze",
+              "tier": 3,
+              "targetUrl": "/ai-tools/coze/"
+            },
+            {
+              "keyword": "Make使用教程与定价",
+              "toolName": "Make",
+              "tier": 3,
+              "targetUrl": "/ai-tools/make/"
+            },
+            {
+              "keyword": "Zapier使用教程与定价",
+              "toolName": "Zapier",
+              "tier": 3,
+              "targetUrl": "/ai-tools/zapier/"
+            },
+            {
+              "keyword": "Flowise使用教程与定价",
+              "toolName": "Flowise",
+              "tier": 3,
+              "targetUrl": "/ai-tools/flowise/"
+            }
+          ]
+        },
+        {
+          "keyword": "AI生产力工具",
+          "categoryId": "Q-AI10",
+          "tier": 2,
+          "targetUrl": "/ai-tools/raycast/",
+          "tier3Keywords": [
+            {
+              "keyword": "Raycast使用教程与定价",
+              "toolName": "Raycast",
+              "tier": 3,
+              "targetUrl": "/ai-tools/raycast/"
+            }
+          ]
+        },
+        {
+          "keyword": "AI数据分析工具",
+          "categoryId": "Q-AI12",
+          "tier": 2,
+          "targetUrl": "/ai-tools/julius-ai/",
+          "tier3Keywords": [
+            {
+              "keyword": "Julius AI使用教程与定价",
+              "toolName": "Julius AI",
+              "tier": 3,
+              "targetUrl": "/ai-tools/julius-ai/"
+            }
+          ]
+        },
+        {
+          "keyword": "AI商业与营销工具",
+          "categoryId": "Q-AI14",
+          "tier": 2,
+          "targetUrl": "/ai-tools/hubspot-ai/",
+          "tier3Keywords": [
+            {
+              "keyword": "HubSpot AI使用教程与定价",
+              "toolName": "HubSpot AI",
+              "tier": 3,
+              "targetUrl": "/ai-tools/hubspot-ai/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "keyword": "AI软件",
+      "tier": 1,
+      "targetUrl": "/ai-tools/",
+      "tier2Keywords": [
+        {
+          "keyword": "AI设计与建模工具",
+          "categoryId": "Q-AI08",
+          "tier": 2,
+          "targetUrl": "/ai-tools/canva-ai/",
+          "tier3Keywords": [
+            {
+              "keyword": "Canva AI使用教程与定价",
+              "toolName": "Canva AI",
+              "tier": 3,
+              "targetUrl": "/ai-tools/canva-ai/"
+            },
+            {
+              "keyword": "Figma AI使用教程与定价",
+              "toolName": "Figma AI",
+              "tier": 3,
+              "targetUrl": "/ai-tools/figma-ai/"
+            }
+          ]
+        },
+        {
+          "keyword": "AI翻译与语言学习",
+          "categoryId": "Q-AI11",
+          "tier": 2,
+          "targetUrl": "/ai-tools/deepl/",
+          "tier3Keywords": [
+            {
+              "keyword": "DeepL使用教程与定价",
+              "toolName": "DeepL",
+              "tier": 3,
+              "targetUrl": "/ai-tools/deepl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "keyword": "AI助手",
+      "tier": 1,
+      "targetUrl": "/ai-tools/",
+      "tier2Keywords": [
+        {
+          "keyword": "AI对话与智能助手",
+          "categoryId": "Q-AI01",
+          "tier": 2,
+          "targetUrl": "/ai-tools/chatgpt/",
+          "tier3Keywords": [
+            {
+              "keyword": "ChatGPT使用教程与定价",
+              "toolName": "ChatGPT",
+              "tier": 3,
+              "targetUrl": "/ai-tools/chatgpt/"
+            },
+            {
+              "keyword": "Claude使用教程与定价",
+              "toolName": "Claude",
+              "tier": 3,
+              "targetUrl": "/ai-tools/claude/"
+            },
+            {
+              "keyword": "Gemini使用教程与定价",
+              "toolName": "Gemini",
+              "tier": 3,
+              "targetUrl": "/ai-tools/gemini/"
+            },
+            {
+              "keyword": "Microsoft Copilot使用教程与定价",
+              "toolName": "Microsoft Copilot",
+              "tier": 3,
+              "targetUrl": "/ai-tools/microsoft-copilot/"
+            },
+            {
+              "keyword": "Grok使用教程与定价",
+              "toolName": "Grok",
+              "tier": 3,
+              "targetUrl": "/ai-tools/grok/"
+            },
+            {
+              "keyword": "DeepSeek使用教程与定价",
+              "toolName": "DeepSeek",
+              "tier": 3,
+              "targetUrl": "/ai-tools/deepseek/"
+            },
+            {
+              "keyword": "豆包使用教程与定价",
+              "toolName": "豆包",
+              "tier": 3,
+              "targetUrl": "/ai-tools/doubao/"
+            },
+            {
+              "keyword": "Kimi使用教程与定价",
+              "toolName": "Kimi",
+              "tier": 3,
+              "targetUrl": "/ai-tools/kimi/"
+            },
+            {
+              "keyword": "通义千问使用教程与定价",
+              "toolName": "通义千问",
+              "tier": 3,
+              "targetUrl": "/ai-tools/qwen/"
+            },
+            {
+              "keyword": "腾讯元宝使用教程与定价",
+              "toolName": "腾讯元宝",
+              "tier": 3,
+              "targetUrl": "/ai-tools/yuanbao/"
+            },
+            {
+              "keyword": "文心一言使用教程与定价",
+              "toolName": "文心一言",
+              "tier": 3,
+              "targetUrl": "/ai-tools/ernie-bot/"
+            },
+            {
+              "keyword": "智谱清言使用教程与定价",
+              "toolName": "智谱清言",
+              "tier": 3,
+              "targetUrl": "/ai-tools/chatglm/"
+            },
+            {
+              "keyword": "Le Chat使用教程与定价",
+              "toolName": "Le Chat",
+              "tier": 3,
+              "targetUrl": "/ai-tools/mistral-le-chat/"
+            }
+          ]
+        },
+        {
+          "keyword": "AI教育与学习工具",
+          "categoryId": "Q-AI13",
+          "tier": 2,
+          "targetUrl": "/ai-tools/",
+          "tier3Keywords": []
+        }
+      ]
+    },
+    {
+      "keyword": "AI搜索",
+      "tier": 1,
+      "targetUrl": "/ai-tools/",
+      "tier2Keywords": [
+        {
+          "keyword": "AI搜索与研究工具",
+          "categoryId": "Q-AI02",
+          "tier": 2,
+          "targetUrl": "/ai-tools/perplexity/",
+          "tier3Keywords": [
+            {
+              "keyword": "Perplexity使用教程与定价",
+              "toolName": "Perplexity",
+              "tier": 3,
+              "targetUrl": "/ai-tools/perplexity/"
+            },
+            {
+              "keyword": "NotebookLM使用教程与定价",
+              "toolName": "NotebookLM",
+              "tier": 3,
+              "targetUrl": "/ai-tools/notebooklm/"
+            },
+            {
+              "keyword": "You.com使用教程与定价",
+              "toolName": "You.com",
+              "tier": 3,
+              "targetUrl": "/ai-tools/you-com/"
+            },
+            {
+              "keyword": "Felo使用教程与定价",
+              "toolName": "Felo",
+              "tier": 3,
+              "targetUrl": "/ai-tools/felo/"
+            },
+            {
+              "keyword": "秘塔AI搜索使用教程与定价",
+              "toolName": "秘塔AI搜索",
+              "tier": 3,
+              "targetUrl": "/ai-tools/metaso/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "keyword": "AI写作",
+      "tier": 1,
+      "targetUrl": "/ai-tools/",
+      "tier2Keywords": [
+        {
+          "keyword": "AI写作与办公工具",
+          "categoryId": "Q-AI03",
+          "tier": 2,
+          "targetUrl": "/ai-tools/notion-ai/",
+          "tier3Keywords": [
+            {
+              "keyword": "Notion AI使用教程与定价",
+              "toolName": "Notion AI",
+              "tier": 3,
+              "targetUrl": "/ai-tools/notion-ai/"
+            },
+            {
+              "keyword": "Grammarly使用教程与定价",
+              "toolName": "Grammarly",
+              "tier": 3,
+              "targetUrl": "/ai-tools/grammarly/"
+            },
+            {
+              "keyword": "Gamma使用教程与定价",
+              "toolName": "Gamma",
+              "tier": 3,
+              "targetUrl": "/ai-tools/gamma/"
+            },
+            {
+              "keyword": "Jasper使用教程与定价",
+              "toolName": "Jasper",
+              "tier": 3,
+              "targetUrl": "/ai-tools/jasper/"
+            },
+            {
+              "keyword": "Copy.ai使用教程与定价",
+              "toolName": "Copy.ai",
+              "tier": 3,
+              "targetUrl": "/ai-tools/copy-ai/"
+            },
+            {
+              "keyword": "讯飞星火使用教程与定价",
+              "toolName": "讯飞星火",
+              "tier": 3,
+              "targetUrl": "/ai-tools/sparkdesk/"
+            },
+            {
+              "keyword": "WPS AI使用教程与定价",
+              "toolName": "WPS AI",
+              "tier": 3,
+              "targetUrl": "/ai-tools/wps-ai/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "keyword": "AI绘画",
+      "tier": 1,
+      "targetUrl": "/ai-tools/",
+      "tier2Keywords": [
+        {
+          "keyword": "AI绘画与图像生成",
+          "categoryId": "Q-AI04",
+          "tier": 2,
+          "targetUrl": "/ai-tools/midjourney/",
+          "tier3Keywords": [
+            {
+              "keyword": "Midjourney使用教程与定价",
+              "toolName": "Midjourney",
+              "tier": 3,
+              "targetUrl": "/ai-tools/midjourney/"
+            },
+            {
+              "keyword": "Adobe Firefly使用教程与定价",
+              "toolName": "Adobe Firefly",
+              "tier": 3,
+              "targetUrl": "/ai-tools/adobe-firefly/"
+            },
+            {
+              "keyword": "Stable Diffusion使用教程与定价",
+              "toolName": "Stable Diffusion",
+              "tier": 3,
+              "targetUrl": "/ai-tools/stable-diffusion/"
+            },
+            {
+              "keyword": "FLUX使用教程与定价",
+              "toolName": "FLUX",
+              "tier": 3,
+              "targetUrl": "/ai-tools/flux/"
+            },
+            {
+              "keyword": "Ideogram使用教程与定价",
+              "toolName": "Ideogram",
+              "tier": 3,
+              "targetUrl": "/ai-tools/ideogram/"
+            },
+            {
+              "keyword": "Leonardo AI使用教程与定价",
+              "toolName": "Leonardo AI",
+              "tier": 3,
+              "targetUrl": "/ai-tools/leonardo-ai/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "keyword": "AI视频",
+      "tier": 1,
+      "targetUrl": "/ai-tools/",
+      "tier2Keywords": [
+        {
+          "keyword": "AI视频生成工具",
+          "categoryId": "Q-AI05",
+          "tier": 2,
+          "targetUrl": "/ai-tools/sora/",
+          "tier3Keywords": [
+            {
+              "keyword": "Sora使用教程与定价",
+              "toolName": "Sora",
+              "tier": 3,
+              "targetUrl": "/ai-tools/sora/"
+            },
+            {
+              "keyword": "Runway使用教程与定价",
+              "toolName": "Runway",
+              "tier": 3,
+              "targetUrl": "/ai-tools/runway/"
+            },
+            {
+              "keyword": "Kling AI使用教程与定价",
+              "toolName": "Kling AI",
+              "tier": 3,
+              "targetUrl": "/ai-tools/kling-ai/"
+            },
+            {
+              "keyword": "即梦AI使用教程与定价",
+              "toolName": "即梦AI",
+              "tier": 3,
+              "targetUrl": "/ai-tools/jimeng-ai/"
+            },
+            {
+              "keyword": "Veo使用教程与定价",
+              "toolName": "Veo",
+              "tier": 3,
+              "targetUrl": "/ai-tools/veo/"
+            },
+            {
+              "keyword": "Pika使用教程与定价",
+              "toolName": "Pika",
+              "tier": 3,
+              "targetUrl": "/ai-tools/pika/"
+            },
+            {
+              "keyword": "HeyGen使用教程与定价",
+              "toolName": "HeyGen",
+              "tier": 3,
+              "targetUrl": "/ai-tools/heygen/"
+            },
+            {
+              "keyword": "Synthesia使用教程与定价",
+              "toolName": "Synthesia",
+              "tier": 3,
+              "targetUrl": "/ai-tools/synthesia/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "keyword": "AI编程",
+      "tier": 1,
+      "targetUrl": "/ai-tools/",
+      "tier2Keywords": [
+        {
+          "keyword": "AI编程与开发工具",
+          "categoryId": "Q-AI06",
+          "tier": 2,
+          "targetUrl": "/ai-tools/cursor/",
+          "tier3Keywords": [
+            {
+              "keyword": "Cursor使用教程与定价",
+              "toolName": "Cursor",
+              "tier": 3,
+              "targetUrl": "/ai-tools/cursor/"
+            },
+            {
+              "keyword": "GitHub Copilot使用教程与定价",
+              "toolName": "GitHub Copilot",
+              "tier": 3,
+              "targetUrl": "/ai-tools/github-copilot/"
+            },
+            {
+              "keyword": "Windsurf使用教程与定价",
+              "toolName": "Windsurf",
+              "tier": 3,
+              "targetUrl": "/ai-tools/windsurf/"
+            },
+            {
+              "keyword": "Claude Code使用教程与定价",
+              "toolName": "Claude Code",
+              "tier": 3,
+              "targetUrl": "/ai-tools/claude-code/"
+            },
+            {
+              "keyword": "OpenAI Codex使用教程与定价",
+              "toolName": "OpenAI Codex",
+              "tier": 3,
+              "targetUrl": "/ai-tools/openai-codex/"
+            },
+            {
+              "keyword": "Replit使用教程与定价",
+              "toolName": "Replit",
+              "tier": 3,
+              "targetUrl": "/ai-tools/replit/"
+            },
+            {
+              "keyword": "通义灵码使用教程与定价",
+              "toolName": "通义灵码",
+              "tier": 3,
+              "targetUrl": "/ai-tools/lingma/"
+            }
+          ]
+        },
+        {
+          "keyword": "AI音乐与语音工具",
+          "categoryId": "Q-AI07",
+          "tier": 2,
+          "targetUrl": "/ai-tools/elevenlabs/",
+          "tier3Keywords": [
+            {
+              "keyword": "ElevenLabs使用教程与定价",
+              "toolName": "ElevenLabs",
+              "tier": 3,
+              "targetUrl": "/ai-tools/elevenlabs/"
+            },
+            {
+              "keyword": "Suno使用教程与定价",
+              "toolName": "Suno",
+              "tier": 3,
+              "targetUrl": "/ai-tools/suno/"
+            },
+            {
+              "keyword": "Udio使用教程与定价",
+              "toolName": "Udio",
+              "tier": 3,
+              "targetUrl": "/ai-tools/udio/"
+            },
+            {
+              "keyword": "Whisper使用教程与定价",
+              "toolName": "Whisper",
+              "tier": 3,
+              "targetUrl": "/ai-tools/whisper/"
+            },
+            {
+              "keyword": "讯飞听见使用教程与定价",
+              "toolName": "讯飞听见",
+              "tier": 3,
+              "targetUrl": "/ai-tools/iflyrec/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

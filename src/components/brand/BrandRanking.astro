@@ -1,0 +1,40 @@
+---
+import { getRankedBrands } from '@/utils/brands';
+import BrandCard from '@/components/brand/BrandCard.astro';
+
+export interface Props {
+  title?: string;
+  subtitle?: string;
+}
+
+const {
+  title = '23 家机场推荐完整排行榜',
+  subtitle = '按固定排名顺序完整展示全部 23 家机场品牌，包含起步价格、专线类型、协议、优惠码与独立测评入口。',
+} = Astro.props;
+
+const rankedBrands = getRankedBrands();
+---
+
+<section id="all-23-brands" aria-labelledby="brand-ranking-title" class="py-8">
+  <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 mb-4">
+    <div>
+      <h2 id="brand-ranking-title" class="text-xl sm:text-2xl font-bold text-[var(--text-primary)] m-0">
+        {title}
+      </h2>
+      <p class="text-xs sm:text-sm text-[var(--text-muted)] mt-1 mb-0">{subtitle}</p>
+    </div>
+    <span class="px-3 py-1 rounded-full text-xs font-semibold bg-[var(--active-surface)] text-[var(--brand-primary)] border border-[var(--border-color)] self-start sm:self-auto">
+      共收录 {rankedBrands.length} 家品牌
+    </span>
+  </div>
+
+  <div class="mb-5 p-3.5 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-900 leading-relaxed">
+    <strong>商业推广披露：</strong>本站部分链接含商业推广，通过链接注册可能为本站带来佣金（外链均通过 <code>/go/</code> 302 隔离并标注 <code>rel="nofollow sponsored noopener noreferrer"</code>），不影响我们对线路技术与风险维度的客观整理。
+  </div>
+
+  <div class="responsive-card-grid-3">
+    {rankedBrands.map((brand) => (
+      <BrandCard brand={brand} />
+    ))}
+  </div>
+</section>

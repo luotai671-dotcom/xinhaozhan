@@ -1,0 +1,38 @@
+---
+import { getCollection, render } from 'astro:content';
+import BrandReviewLayout from '@/layouts/BrandReviewLayout.astro';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('brand-reviews');
+  return entries.map((entry) => ({
+    params: { slug: entry.data.brandSlug },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content, headings } = await render(entry);
+---
+
+<BrandReviewLayout
+  title={entry.data.title}
+  brandName={entry.data.brandName}
+  brandSlug={entry.data.brandSlug}
+  rank={entry.data.rank}
+  summary={entry.data.summary}
+  publishedAt={entry.data.publishedAt}
+  updatedAt={entry.data.updatedAt}
+  lastVerifiedAt={entry.data.lastVerifiedAt}
+  reviewType={entry.data.reviewType}
+  evidenceStatus={entry.data.evidenceStatus}
+  primaryKeyword={entry.data.primaryKeyword}
+  secondaryKeyword={entry.data.secondaryKeyword}
+  tertiaryKeyword={entry.data.tertiaryKeyword}
+  brandKeywords={entry.data.brandKeywords}
+  faq={entry.data.faq}
+  references={entry.data.references}
+  headings={headings}
+  canonicalPath={`/airport-reviews/${entry.data.brandSlug}/`}
+>
+  <Content />
+</BrandReviewLayout>

@@ -1,0 +1,90 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumb from '@/components/navigation/Breadcrumb.astro';
+import softwareTutorialsData from '@/data/software-tutorials.json';
+
+export function getStaticPaths() {
+  const platforms = [
+    { platform: 'windows', name: 'Windows', categoryId: 'Q-OS01', desc: '涵盖 Windows 10/11 下主流 AI 软件安装、本地 Ollama 部署、桌面效率工具与故障排查。' },
+    { platform: 'macos', name: 'macOS', categoryId: 'Q-OS02', desc: '面向 Apple Silicon Mac 用户的 Homebrew 软件管理、本地 MLX/AI 工具、Mac-iPhone 协同与权限设置指南。' },
+    { platform: 'linux', name: 'Linux', categoryId: 'Q-OS03', desc: '覆盖 Ubuntu/Debian/Arch 环境下的 Docker 容器化 AI 部署、终端编程工具与系统排查教程。' },
+    { platform: 'ios', name: 'iOS', categoryId: 'Q-OS04', desc: '涵盖 iPhone 端官方 AI 应用、快捷指令自动化、语音转文字与手机电脑协同教程。' },
+    { platform: 'android', name: 'Android', categoryId: 'Q-OS05', desc: '聚焦安卓手机端 AI 助手、开源工具、绘图语音应用与分应用网络优化配置。' },
+    { platform: 'ipados', name: 'iPadOS', categoryId: 'Q-OS06', desc: '围绕 iPad 大屏分屏笔记、Apple Pencil 绘图工具、生产力配置与 Mac 随航协同教程。' },
+  ];
+
+  return platforms.map((p) => ({
+    params: { platform: p.platform },
+    props: { platformInfo: p },
+  }));
+}
+
+const { platformInfo } = Astro.props;
+const tutorials = softwareTutorialsData.filter((t) => t.platform === platformInfo.platform);
+const canonicalPath = `/software/${platformInfo.platform}/`;
+
+const breadcrumbs = [
+  { name: '首页', url: '/' },
+  { name: 'AI工具', url: '/ai-tools/' },
+  { name: `${platformInfo.name}教程`, url: canonicalPath },
+];
+
+const itemList = tutorials.map((t, idx) => ({
+  position: idx + 1,
+  name: t.title,
+  url: `/software/${t.platform}/${t.slug}/`,
+}));
+---
+
+<BaseLayout
+  title={`${platformInfo.name} AI软件与系统应用教程（${platformInfo.categoryId}） | 机场信号站`}
+  description={platformInfo.desc}
+  canonicalPath={canonicalPath}
+  keywords={[`${platformInfo.name} AI软件`, `${platformInfo.name}软件教程`, platformInfo.categoryId]}
+  breadcrumbs={breadcrumbs}
+  itemListSchema={itemList}
+>
+  <div class="site-container py-6 sm:py-10">
+    <Breadcrumb items={breadcrumbs} />
+
+    <section class="brand-hero text-white rounded-2xl p-6 sm:p-8 mb-8 border border-cyan-500/30 shadow-md">
+      <div class="action-button-group mb-3">
+        <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-emerald-500/20 text-emerald-200 border border-emerald-400/35">
+          {platformInfo.categoryId} · {platformInfo.name} 独立专题
+        </span>
+        <span class="text-xs text-slate-300">共收录 {tutorials.length} 篇深度实操教程</span>
+      </div>
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-white mt-0 mb-3">
+        {platformInfo.name} 软件与 AI 应用教程中心
+      </h1>
+      <p class="text-sm sm:text-base text-slate-200/90 max-w-3xl m-0 leading-relaxed">
+        {platformInfo.desc}
+      </p>
+    </section>
+
+    <div class="responsive-card-grid-3">
+      {tutorials.map((tut) => (
+        <a
+          href={`/software/${tut.platform}/${tut.slug}/`}
+          class="brand-card flex flex-col justify-between p-5 no-underline safe-text-wrap"
+        >
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2.5">
+              <span class="px-2.5 py-0.5 rounded-md text-xs font-bold bg-[var(--brand-secondary)] text-white">
+                {tut.categoryId}
+              </span>
+              <span class="text-xs text-[var(--text-muted)]">{tut.platformName}</span>
+            </div>
+            <h2 class="text-base font-bold text-[var(--text-primary)] mt-0 mb-2 leading-snug">
+              {tut.title}
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-600 mt-0 mb-4 leading-relaxed">
+              {tut.summary}
+            </p>
+          </div>
+          <span class="text-xs font-semibold text-sky-700">阅读完整教程 →</span>
+        </a>
+      ))}
+    </div>
+  </div>
+</BaseLayout>

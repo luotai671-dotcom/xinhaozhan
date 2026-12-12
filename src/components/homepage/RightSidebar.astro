@@ -1,0 +1,179 @@
+---
+import { getAllPublishedArticles } from '@/utils/content-loader';
+import { getRankedBrands } from '@/utils/brands';
+import aiToolsData from '@/data/ai-tools.json';
+import softwareTutorialsData from '@/data/software-tutorials.json';
+
+const allArticles = await getAllPublishedArticles();
+const rankedBrands = getRankedBrands();
+
+// Dynamically read core recommended articles (Q1-Q4, Q9-Q10) without fabricating click stats
+const weeklyCoreArticles = allArticles
+  .filter((a) => ['01', '02', '03', '09', '10'].includes(a.sectionId))
+  .slice(0, 5);
+
+const latestArticles = allArticles.slice(0, 5);
+const latestAiTools = aiToolsData.filter((t) => t.isFeatured || t.isHot).slice(0, 6);
+
+const techQuickLinks = [
+  { label: 'IEPL是什么？', href: '/articles/iepl-vs-iplc-technical-architecture/' },
+  { label: 'IPLC是什么？', href: '/articles/direct-vs-relay-vs-bgp-vs-iepl/' },
+  { label: 'VLESS是什么？', href: '/articles/proxy-protocols-comparison-2026/' },
+  { label: 'Clash是什么？', href: '/tutorials/clash-verge-rev-setup-tutorial/' },
+  { label: 'Sing-box是什么？', href: '/tutorials/sing-box-beginner-configuration-guide/' },
+  { label: '机场专线是什么？', href: '/knowledge/network-infrastructure-glossary/' },
+];
+
+const updateSummary = [
+  { label: '23家机场独立测评', count: `${rankedBrands.length} 篇`, href: '/airport-reviews/', date: '2026-12-12' },
+  { label: 'Q1–Q20 机场技术专题', count: `${allArticles.length} 篇`, href: '/airport-recommendation/', date: '2026-12-12' },
+  { label: 'AI 工具深度解析', count: `${aiToolsData.length} 篇`, href: '/ai-tools/', date: '2026-12-12' },
+  { label: '6大平台软件教程', count: `${softwareTutorialsData.length} 篇`, href: '/software/windows/', date: '2026-12-12' },
+];
+---
+
+<aside aria-label="信号站右侧信息栏" class="portal-right-col xl:sticky xl:top-20 space-y-5 min-w-0">
+  <!-- 1. 本周热门内容 -->
+  {weeklyCoreArticles.length > 0 && (
+    <section class="brand-sidebar-card p-4">
+      <h2 class="text-sm font-extrabold text-[var(--text-primary)] mt-0 mb-3 pb-2 border-b border-[var(--border-color)]">
+        本周热门内容
+      </h2>
+      <ul class="space-y-2.5 list-none p-0 m-0">
+        {weeklyCoreArticles.map((art, idx) => (
+          <li>
+            <a
+              href={art.url}
+              class="flex items-start gap-2 text-xs text-[var(--text-secondary)] hover:text-[var(--brand-primary)] no-underline group"
+            >
+              <span class="px-1.5 py-0.5 rounded bg-[var(--active-surface)] text-[var(--brand-primary)] font-bold text-[10px] shrink-0 mt-0.5">
+                0{idx + 1}
+              </span>
+              <span class="leading-snug group-hover:underline">{art.title}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  <!-- 2. 23家机场速览 -->
+  {rankedBrands.length > 0 && (
+    <section class="brand-sidebar-card p-4">
+      <div class="flex items-center justify-between gap-2 mb-3 pb-2 border-b border-[var(--border-color)]">
+        <h2 class="text-sm font-extrabold text-[var(--text-primary)] m-0">23家机场速览</h2>
+        <a href="/airport-ranking/" class="text-[11px] font-semibold text-[var(--brand-primary)] no-underline hover:underline">
+          完整榜单 →
+        </a>
+      </div>
+      <ul class="space-y-1.5 list-none p-0 m-0">
+        {rankedBrands.map((brand) => (
+          <li>
+            <a
+              href={brand.reviewUrl}
+              class="flex items-center justify-between gap-2 px-2 py-1 rounded-lg hover:bg-[var(--hover-surface)] text-xs text-[var(--text-secondary)] hover:text-[var(--brand-primary)] no-underline transition-colors"
+            >
+              <span class="flex items-center gap-1.5 min-w-0">
+                <span
+                  class:list={[
+                    'w-5 h-5 inline-flex items-center justify-center rounded text-[10px] font-bold shrink-0',
+                    brand.rank <= 3 ? 'bg-[var(--brand-primary)] text-white' : 'bg-[var(--surface-background)] text-[var(--text-secondary)] border border-[var(--border-color)]',
+                  ]}
+                >
+                  {brand.rank}
+                </span>
+                <span class="font-semibold truncate">{brand.name}</span>
+              </span>
+              <span class="text-[11px] text-[var(--brand-primary)] font-medium shrink-0">{brand.startingPrice}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  <!-- 3. 技术知识速查 -->
+  <section class="brand-sidebar-card p-4">
+    <h2 class="text-sm font-extrabold text-[var(--text-primary)] mt-0 mb-3 pb-2 border-b border-[var(--border-color)]">
+      技术知识速查
+    </h2>
+    <ul class="space-y-1.5 list-none p-0 m-0">
+      {techQuickLinks.map((item) => (
+        <li>
+          <a
+            href={item.href}
+            class="block px-2.5 py-1.5 rounded-lg bg-[var(--surface-background)] hover:bg-[var(--hover-surface)] text-xs font-medium text-[var(--text-secondary)] hover:text-[var(--brand-primary)] no-underline transition-colors"
+          >
+            {item.label}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <!-- 4. 最新AI工具 -->
+  {latestAiTools.length > 0 && (
+    <section class="brand-sidebar-card p-4">
+      <div class="flex items-center justify-between gap-2 mb-3 pb-2 border-b border-[var(--border-color)]">
+        <h2 class="text-sm font-extrabold text-[var(--text-primary)] m-0">最新AI工具</h2>
+        <a href="/ai-tools/" class="text-[11px] font-semibold text-[var(--brand-primary)] no-underline hover:underline">
+          全部 →
+        </a>
+      </div>
+      <ul class="space-y-2 list-none p-0 m-0">
+        {latestAiTools.map((tool) => (
+          <li>
+            <a
+              href={tool.articleUrl}
+              class="flex items-center justify-between gap-2 text-xs text-[var(--text-secondary)] hover:text-[var(--brand-primary)] no-underline"
+            >
+              <span class="font-semibold truncate">{tool.toolName}</span>
+              <span class="text-[11px] text-[var(--text-muted)] shrink-0">{tool.categoryId}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  <!-- 5. 最新文章 -->
+  {latestArticles.length > 0 && (
+    <section class="brand-sidebar-card p-4">
+      <h2 class="text-sm font-extrabold text-[var(--text-primary)] mt-0 mb-3 pb-2 border-b border-[var(--border-color)]">
+        最新文章
+      </h2>
+      <ul class="space-y-2.5 list-none p-0 m-0">
+        {latestArticles.map((art) => (
+          <li>
+            <a href={art.url} class="block text-xs text-[var(--text-secondary)] hover:text-[var(--brand-primary)] no-underline group">
+              <div class="font-medium leading-snug group-hover:underline">{art.title}</div>
+              <time datetime={art.updatedAt} class="text-[10px] text-[var(--text-muted)]">
+                {art.updatedAt}
+              </time>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  <!-- 6. 网站内容更新 -->
+  <section class="brand-hero text-white rounded-2xl p-4 shadow-sm border border-slate-700/60">
+    <h2 class="text-sm font-extrabold text-white mt-0 mb-3 pb-2 border-b border-white/15">
+      网站内容更新
+    </h2>
+    <ul class="space-y-2 list-none p-0 m-0 text-xs">
+      {updateSummary.map((row) => (
+        <li class="flex items-center justify-between gap-2">
+          <a href={row.href} class="text-slate-200 hover:text-cyan-300 no-underline truncate">
+            {row.label}
+          </a>
+          <span class="text-cyan-300 font-semibold shrink-0">{row.count}</span>
+        </li>
+      ))}
+    </ul>
+    <div class="mt-3 pt-2.5 border-t border-white/15 text-[11px] text-slate-300">
+      最近核实：<time datetime="2026-12-12">2026-12-12</time>
+    </div>
+  </section>
+</aside>

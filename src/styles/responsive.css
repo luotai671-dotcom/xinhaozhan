@@ -1,0 +1,188 @@
+/* Responsive Layout Rules for 机场信号站
+ * Verified breakpoints: 320px, 375px, 390px, 430px, 768px, 1024px, 1280px, 1440px
+ */
+
+/* Prevent horizontal overflow across all viewports */
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+/* Card grids:
+ * Mobile (< 768px): 1 column
+ * Tablet (768px - 1023px): 2 columns (or 3 for compact grids)
+ * Desktop (>= 1024px): 3 to 4 columns
+ */
+.responsive-card-grid-4 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .responsive-card-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .responsive-card-grid-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+}
+
+.responsive-card-grid-3 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .responsive-card-grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .responsive-card-grid-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+}
+
+/* 20 Homepage sections grid: 1 col mobile, 2 cols tablet/desktop */
+.homepage-sections-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .homepage-sections-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+  }
+}
+
+/* Prevent table squashing on narrow screens (320px-430px) */
+.table-scroll-wrapper {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--border-color, #d5e1ee);
+  border-radius: 0.875rem;
+  background-color: var(--card-background, #ffffff);
+  box-shadow: var(--card-shadow, 0 2px 10px rgba(15, 30, 54, 0.045));
+}
+
+.table-scroll-wrapper table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+}
+
+.table-scroll-wrapper th,
+.table-scroll-wrapper td {
+  white-space: nowrap;
+  padding: 0.85rem 1rem;
+  text-align: left;
+}
+
+/* Ensure buttons and badges wrap cleanly without overlapping */
+.action-button-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* Prevent text clipping in cards and headings */
+.safe-text-wrap {
+  min-width: 0;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+/* Small mobile (320px - 375px) refinements */
+@media (max-width: 375px) {
+  .site-container,
+  .portal-container {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+
+  .hero-heading {
+    font-size: 1.65rem;
+    line-height: 1.3;
+  }
+}
+
+/* Wide-screen 1440px 3-column Portal Architecture (Homepage) */
+.portal-container {
+  width: 100%;
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  box-sizing: border-box;
+}
+
+@media (min-width: 640px) {
+  .portal-container {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+.portal-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+/* Tablet / Small Desktop (1024px - 1279px): 2 columns (Left 220px + Center), Right flows below */
+@media (min-width: 1024px) {
+  .portal-grid {
+    grid-template-columns: 220px minmax(0, 1fr);
+  }
+  .portal-right-col {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Wide Desktop (>= 1280px): 3 columns (Left 230px | Center minmax(0, 1fr) | Right 270px) */
+@media (min-width: 1280px) {
+  .portal-grid {
+    grid-template-columns: 230px minmax(0, 1fr) 270px;
+    gap: 1.5rem;
+  }
+  .portal-right-col {
+    grid-column: auto;
+  }
+}
+
+/* Inside the center column of the 3-column portal, cap 4-col & 3-col grids cleanly */
+@media (min-width: 1280px) {
+  .portal-main .responsive-card-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .portal-main .responsive-card-grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1400px) {
+  .portal-main .responsive-card-grid-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .portal-main .responsive-card-grid-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

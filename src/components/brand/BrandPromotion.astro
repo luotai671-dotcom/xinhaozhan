@@ -1,0 +1,81 @@
+---
+import { getFeaturedBrand, type RankedAirportService } from '@/utils/brands';
+
+export interface Props {
+  brand?: RankedAirportService;
+  compact?: boolean;
+  contextLabel?: string;
+}
+
+const {
+  brand = getFeaturedBrand(),
+  compact = false,
+  contextLabel = '商业推广合作展示',
+} = Astro.props;
+
+const couponText = brand.coupon && brand.coupon.trim() !== '' ? brand.coupon : '暂无提供';
+---
+
+<section aria-labelledby={`promo-${brand.slug}-title`} class={compact ? 'my-6' : 'py-8'}>
+  <div class="brand-hero text-white rounded-2xl p-6 sm:p-8 border border-cyan-500/35 shadow-md">
+    <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+      <div class="space-y-3 max-w-2xl">
+        <div class="action-button-group">
+          <span class="px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-500/20 text-emerald-300 border border-emerald-400/30">
+            固定排名第 {brand.rank} 名 · {brand.badge}
+          </span>
+          <span class="px-3 py-1 rounded-full text-xs font-semibold bg-sky-500/20 text-sky-300 border border-sky-400/30">
+            {contextLabel}
+          </span>
+        </div>
+
+        <h2 id={`promo-${brand.slug}-title`} class="text-2xl sm:text-3xl font-extrabold text-white m-0">
+          {brand.isFeatured ? `主推机场品牌：${brand.name}` : `${brand.name} 官方推广入口`}
+        </h2>
+
+        <p class="text-sm sm:text-base text-slate-300 m-0 leading-relaxed">
+          {brand.summary}
+        </p>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
+          <div class="bg-white/5 border border-white/10 rounded-xl p-3">
+            <div class="text-[11px] text-slate-400">起步价格</div>
+            <div class="text-sm font-bold text-sky-300 mt-0.5">{brand.startingPrice}</div>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-xl p-3">
+            <div class="text-[11px] text-slate-400">线路架构</div>
+            <div class="text-sm font-bold text-white mt-0.5">{brand.lineType}</div>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-xl p-3">
+            <div class="text-[11px] text-slate-400">传输协议</div>
+            <div class="text-sm font-bold text-white mt-0.5">{brand.protocol}</div>
+          </div>
+          <div class="bg-white/5 border border-white/10 rounded-xl p-3">
+            <div class="text-[11px] text-slate-400">优惠码</div>
+            <div class="text-sm font-bold text-emerald-300 mt-0.5">{couponText}</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-3 shrink-0 lg:min-w-[240px]">
+        <a
+          href={brand.goUrl}
+          target="_blank"
+          rel="nofollow sponsored noopener noreferrer"
+          class="brand-btn-accent inline-flex items-center justify-center px-6 py-3 rounded-xl font-extrabold text-sm no-underline"
+        >
+          前往 {brand.name} 推广入口 →
+        </a>
+        <a
+          href={brand.reviewUrl}
+          class="inline-flex items-center justify-center px-6 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/20 font-semibold text-sm no-underline transition-colors"
+        >
+          查看 {brand.name} 独立测评
+        </a>
+        <p class="text-[11px] text-slate-400 m-0 text-center lg:text-left leading-relaxed">
+          本站部分链接含商业推广，通过链接注册可能为本站带来佣金（邀请码 {brand.inviteCode}）。
+        </p>
+      </div>
+    </div>
+  </div>
+</section>

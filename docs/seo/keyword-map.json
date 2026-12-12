@@ -1,0 +1,667 @@
+{
+  "version": "2.0",
+  "siteUrl": "https://jichangxhz.xyz",
+  "coreKeyword": "机场推荐",
+  "tier1Keywords": [
+    {
+      "keyword": "机场推荐",
+      "tier": 1,
+      "targetUrl": "/airport-recommendation/",
+      "searchIntent": "商业选型与场景决策",
+      "tier2Keywords": [
+        {
+          "keyword": "机场推荐指南",
+          "tier": 2,
+          "sectionId": "01",
+          "targetUrl": "/airport-recommendation/#sec-01",
+          "tier3Keywords": [
+            {
+              "keyword": "2026年机场推荐怎么选最稳定",
+              "tier": 3,
+              "articleSlug": "airport-recommendation-framework-2026",
+              "collection": "articles",
+              "targetUrl": "/articles/airport-recommendation-framework-2026/"
+            },
+            {
+              "keyword": "新手第一次买机场怎么试用",
+              "tier": 3,
+              "articleSlug": "beginner-airport-selection-roadmap",
+              "collection": "articles",
+              "targetUrl": "/articles/beginner-airport-selection-roadmap/"
+            },
+            {
+              "keyword": "如何判断机场能否长期稳定使用",
+              "tier": 3,
+              "articleSlug": "how-to-evaluate-long-term-airport",
+              "collection": "articles",
+              "targetUrl": "/articles/how-to-evaluate-long-term-airport/"
+            }
+          ]
+        },
+        {
+          "keyword": "不同场景机场推荐",
+          "tier": 2,
+          "sectionId": "02",
+          "targetUrl": "/airport-recommendation/#sec-02",
+          "tier3Keywords": [
+            {
+              "keyword": "远程办公和AI工具用什么机场节点",
+              "tier": 3,
+              "articleSlug": "airport-for-remote-work-and-ai",
+              "collection": "articles",
+              "targetUrl": "/articles/airport-for-remote-work-and-ai/"
+            },
+            {
+              "keyword": "看4K流媒体需要什么解锁机场",
+              "tier": 3,
+              "articleSlug": "airport-for-4k-streaming-unlock",
+              "collection": "articles",
+              "targetUrl": "/articles/airport-for-4k-streaming-unlock/"
+            },
+            {
+              "keyword": "多设备家庭与出差怎么搭配备用机场",
+              "tier": 3,
+              "articleSlug": "airport-for-multi-device-and-travel",
+              "collection": "articles",
+              "targetUrl": "/articles/airport-for-multi-device-and-travel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "keyword": "机场排行榜",
+      "tier": 1,
+      "targetUrl": "/airport-ranking/",
+      "searchIntent": "横向对比与榜单筛选",
+      "tier2Keywords": [
+        {
+          "keyword": "机场稳定性排行榜",
+          "tier": 2,
+          "sectionId": "03",
+          "targetUrl": "/airport-ranking/#sec-03",
+          "tier3Keywords": [
+            {
+              "keyword": "机场稳定性排行榜是如何评分的",
+              "tier": 3,
+              "articleSlug": "airport-stability-ranking-methodology",
+              "collection": "reviews",
+              "targetUrl": "/reviews/airport-stability-ranking-methodology/"
+            },
+            {
+              "keyword": "IEPL和IPLC专线机场排名区别",
+              "tier": 3,
+              "articleSlug": "iepl-iplc-tier1-ranking-comparison",
+              "collection": "reviews",
+              "targetUrl": "/reviews/iepl-iplc-tier1-ranking-comparison/"
+            },
+            {
+              "keyword": "晚高峰不卡顿的机场怎么排",
+              "tier": 3,
+              "articleSlug": "peak-hour-anti-congestion-ranking",
+              "collection": "reviews",
+              "targetUrl": "/reviews/peak-hour-anti-congestion-ranking/"
+            }
+          ]
+        },
+        {
+          "keyword": "机场价格排行榜",
+          "tier": 2,
+          "sectionId": "04",
+          "targetUrl": "/airport-ranking/#sec-04",
+          "tier3Keywords": [
+            {
+              "keyword": "高性价比平价机场怎么对比",
+              "tier": 3,
+              "articleSlug": "budget-airport-price-ranking",
+              "collection": "reviews",
+              "targetUrl": "/reviews/budget-airport-price-ranking/"
+            },
+            {
+              "keyword": "高端专线机场为什么价格更高",
+              "tier": 3,
+              "articleSlug": "premium-airport-value-ranking",
+              "collection": "reviews",
+              "targetUrl": "/reviews/premium-airport-value-ranking/"
+            },
+            {
+              "keyword": "不限时按量付费机场适合谁",
+              "tier": 3,
+              "articleSlug": "pay-as-you-go-airport-ranking",
+              "collection": "reviews",
+              "targetUrl": "/reviews/pay-as-you-go-airport-ranking/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "keyword": "机场测评",
+      "tier": 1,
+      "targetUrl": "/airport-reviews/",
+      "searchIntent": "客观评测与方法核验",
+      "tier2Keywords": [
+        {
+          "keyword": "机场品牌测评",
+          "tier": 2,
+          "sectionId": "05",
+          "targetUrl": "/airport-reviews/#sec-05",
+          "tier3Keywords": [
+            {
+              "keyword": "怎么核验机场节点入口是否真实",
+              "tier": 3,
+              "articleSlug": "airport-brand-review-template",
+              "collection": "reviews",
+              "targetUrl": "/reviews/airport-brand-review-template/"
+            },
+            {
+              "keyword": "稳定运行三年以上的老牌机场特征",
+              "tier": 3,
+              "articleSlug": "veteran-airport-brand-characteristics",
+              "collection": "reviews",
+              "targetUrl": "/reviews/veteran-airport-brand-characteristics/"
+            },
+            {
+              "keyword": "新锐机场有什么优势和风险",
+              "tier": 3,
+              "articleSlug": "emerging-airport-brands-risk-review",
+              "collection": "reviews",
+              "targetUrl": "/reviews/emerging-airport-brands-risk-review/"
+            }
+          ]
+        },
+        {
+          "keyword": "机场深度评测",
+          "tier": 2,
+          "sectionId": "06",
+          "targetUrl": "/airport-reviews/#sec-06",
+          "tier3Keywords": [
+            {
+              "keyword": "电信联通移动三网机场怎么测",
+              "tier": 3,
+              "articleSlug": "three-isp-deep-benchmark-methodology",
+              "collection": "reviews",
+              "targetUrl": "/reviews/three-isp-deep-benchmark-methodology/"
+            },
+            {
+              "keyword": "为什么多线程快但单线程下载慢",
+              "tier": 3,
+              "articleSlug": "single-thread-and-youtube-4k-benchmark",
+              "collection": "reviews",
+              "targetUrl": "/reviews/single-thread-and-youtube-4k-benchmark/"
+            },
+            {
+              "keyword": "原生IP和机房IP解锁有什么区别",
+              "tier": 3,
+              "articleSlug": "streaming-and-ai-unlock-deep-review",
+              "collection": "reviews",
+              "targetUrl": "/reviews/streaming-and-ai-unlock-deep-review/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "keyword": "机场价格",
+      "tier": 1,
+      "targetUrl": "/airport-pricing/",
+      "searchIntent": "套餐定价与成本估算",
+      "tier2Keywords": [
+        {
+          "keyword": "机场套餐价格",
+          "tier": 2,
+          "sectionId": "07",
+          "targetUrl": "/airport-pricing/#sec-07",
+          "tier3Keywords": [
+            {
+              "keyword": "机场套餐各价格档位有什么差异",
+              "tier": 3,
+              "articleSlug": "airport-pricing-tiers-overview-2026",
+              "collection": "articles",
+              "targetUrl": "/articles/airport-pricing-tiers-overview-2026/"
+            },
+            {
+              "keyword": "一个月用100GB还是200GB流量够用",
+              "tier": 3,
+              "articleSlug": "monthly-traffic-estimation-guide",
+              "collection": "articles",
+              "targetUrl": "/articles/monthly-traffic-estimation-guide/"
+            },
+            {
+              "keyword": "机场节点倍率0.5x和3x是什么意思",
+              "tier": 3,
+              "articleSlug": "node-multiplier-pricing-explained",
+              "collection": "articles",
+              "targetUrl": "/articles/node-multiplier-pricing-explained/"
+            }
+          ]
+        },
+        {
+          "keyword": "机场优惠与成本分析",
+          "tier": 2,
+          "sectionId": "08",
+          "targetUrl": "/airport-pricing/#sec-08",
+          "tier3Keywords": [
+            {
+              "keyword": "IEPL专线机场的运维成本构成",
+              "tier": 3,
+              "articleSlug": "true-cost-of-iepl-airport-operation",
+              "collection": "articles",
+              "targetUrl": "/articles/true-cost-of-iepl-airport-operation/"
+            },
+            {
+              "keyword": "机场月付季付年付怎么选最划算",
+              "tier": 3,
+              "articleSlug": "airport-discount-and-billing-cycle-strategy",
+              "collection": "articles",
+              "targetUrl": "/articles/airport-discount-and-billing-cycle-strategy/"
+            },
+            {
+              "keyword": "一元机场超低价背后为什么容易拥堵",
+              "tier": 3,
+              "articleSlug": "overselling-economics-of-ultra-cheap-airports",
+              "collection": "articles",
+              "targetUrl": "/articles/overselling-economics-of-ultra-cheap-airports/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "keyword": "机场线路",
+      "tier": 1,
+      "targetUrl": "/airport-technology/",
+      "searchIntent": "专线拓扑与稳定性评估",
+      "tier2Keywords": [
+        {
+          "keyword": "IEPL与IPLC专线",
+          "tier": 2,
+          "sectionId": "09",
+          "targetUrl": "/airport-technology/#sec-09",
+          "tier3Keywords": [
+            {
+              "keyword": "IEPL和IPLC专线技术原理区别",
+              "tier": 3,
+              "articleSlug": "iepl-vs-iplc-technical-architecture",
+              "collection": "articles",
+              "targetUrl": "/articles/iepl-vs-iplc-technical-architecture/"
+            },
+            {
+              "keyword": "直连中转BGP和专线延迟差多少",
+              "tier": 3,
+              "articleSlug": "direct-vs-relay-vs-bgp-vs-iepl",
+              "collection": "articles",
+              "targetUrl": "/articles/direct-vs-relay-vs-bgp-vs-iepl/"
+            },
+            {
+              "keyword": "为什么专线机场还要看国内BGP入口",
+              "tier": 3,
+              "articleSlug": "why-domestic-bgp-entry-matters-for-iepl",
+              "collection": "articles",
+              "targetUrl": "/articles/why-domestic-bgp-entry-matters-for-iepl/"
+            }
+          ]
+        },
+        {
+          "keyword": "机场稳定性分析",
+          "tier": 2,
+          "sectionId": "12",
+          "targetUrl": "/airport-technology/#sec-12",
+          "tier3Keywords": [
+            {
+              "keyword": "机场晚高峰断流怎么逐段排查原因",
+              "tier": 3,
+              "articleSlug": "peak-hour-disconnection-root-cause-analysis",
+              "collection": "articles",
+              "targetUrl": "/articles/peak-hour-disconnection-root-cause-analysis/"
+            },
+            {
+              "keyword": "Clash怎么设置节点自动故障切换",
+              "tier": 3,
+              "articleSlug": "client-fallback-and-load-balance-practice",
+              "collection": "articles",
+              "targetUrl": "/articles/client-fallback-and-load-balance-practice/"
+            },
+            {
+              "keyword": "Fake-IP和Redir-Host模式怎么选",
+              "tier": 3,
+              "articleSlug": "dns-optimization-and-fake-ip-mode",
+              "collection": "articles",
+              "targetUrl": "/articles/dns-optimization-and-fake-ip-mode/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "keyword": "机场测速",
+      "tier": 1,
+      "targetUrl": "/airport-technology/#sec-11",
+      "searchIntent": "测速工具与指标解读",
+      "tier2Keywords": [
+        {
+          "keyword": "机场测速指南",
+          "tier": 2,
+          "sectionId": "11",
+          "targetUrl": "/airport-technology/#sec-11",
+          "tier3Keywords": [
+            {
+              "keyword": "为什么面板延迟低但网页打开慢",
+              "tier": 3,
+              "articleSlug": "scientific-airport-speedtest-guide",
+              "collection": "articles",
+              "targetUrl": "/articles/scientific-airport-speedtest-guide/"
+            },
+            {
+              "keyword": "怎么用Cloudflare Speedtest测机场真实带宽",
+              "tier": 3,
+              "articleSlug": "cloudflare-speedtest-and-fast-benchmark",
+              "collection": "articles",
+              "targetUrl": "/articles/cloudflare-speedtest-and-fast-benchmark/"
+            },
+            {
+              "keyword": "怎么检测机场落地IP纯净度和欺诈度",
+              "tier": 3,
+              "articleSlug": "streaming-unlock-and-ip-fraud-check-tools",
+              "collection": "articles",
+              "targetUrl": "/articles/streaming-unlock-and-ip-fraud-check-tools/"
+            }
+          ]
+        },
+        {
+          "keyword": "机场技术知识百科",
+          "tier": 2,
+          "sectionId": "15",
+          "targetUrl": "/airport-knowledge/#sec-15",
+          "tier3Keywords": [
+            {
+              "keyword": "机场和节点到底是怎么工作的",
+              "tier": 3,
+              "articleSlug": "what-is-airport-proxy-architecture",
+              "collection": "knowledge",
+              "targetUrl": "/knowledge/what-is-airport-proxy-architecture/"
+            },
+            {
+              "keyword": "机场订阅链接自动更新节点是什么原理",
+              "tier": 3,
+              "articleSlug": "how-airport-subscription-links-work",
+              "collection": "knowledge",
+              "targetUrl": "/knowledge/how-airport-subscription-links-work/"
+            },
+            {
+              "keyword": "为什么机场会限制BT下载和部分端口",
+              "tier": 3,
+              "articleSlug": "airport-audit-rules-explained",
+              "collection": "knowledge",
+              "targetUrl": "/knowledge/airport-audit-rules-explained/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "keyword": "机场教程",
+      "tier": 1,
+      "targetUrl": "/airport-tutorials/",
+      "searchIntent": "客户端安装与规则配置",
+      "tier2Keywords": [
+        {
+          "keyword": "客户端使用教程",
+          "tier": 2,
+          "sectionId": "13",
+          "targetUrl": "/airport-tutorials/#sec-13",
+          "tier3Keywords": [
+            {
+              "keyword": "Clash Verge Rev电脑端怎么安装导入订阅",
+              "tier": 3,
+              "articleSlug": "clash-verge-rev-setup-tutorial",
+              "collection": "tutorials",
+              "targetUrl": "/tutorials/clash-verge-rev-setup-tutorial/"
+            },
+            {
+              "keyword": "Sing-box通用代理内核怎么入门配置",
+              "tier": 3,
+              "articleSlug": "sing-box-beginner-configuration-guide",
+              "collection": "tutorials",
+              "targetUrl": "/tutorials/sing-box-beginner-configuration-guide/"
+            },
+            {
+              "keyword": "怎么设置国内外分流规则让国内网站直连",
+              "tier": 3,
+              "articleSlug": "proxy-routing-rule-set-tutorial",
+              "collection": "tutorials",
+              "targetUrl": "/tutorials/proxy-routing-rule-set-tutorial/"
+            }
+          ]
+        },
+        {
+          "keyword": "手机与电脑配置教程",
+          "tier": 2,
+          "sectionId": "14",
+          "targetUrl": "/airport-tutorials/#sec-14",
+          "tier3Keywords": [
+            {
+              "keyword": "苹果手机Shadowrocket小火箭怎么配置",
+              "tier": 3,
+              "articleSlug": "ios-shadowrocket-setup-tutorial",
+              "collection": "tutorials",
+              "targetUrl": "/tutorials/ios-shadowrocket-setup-tutorial/"
+            },
+            {
+              "keyword": "安卓手机Clash Meta怎么设置分应用代理",
+              "tier": 3,
+              "articleSlug": "android-clash-meta-setup-guide",
+              "collection": "tutorials",
+              "targetUrl": "/tutorials/android-clash-meta-setup-guide/"
+            },
+            {
+              "keyword": "系统代理和TUN虚拟网卡模式有什么区别",
+              "tier": 3,
+              "articleSlug": "system-proxy-vs-tun-mode-guide",
+              "collection": "tutorials",
+              "targetUrl": "/tutorials/system-proxy-vs-tun-mode-guide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "keyword": "机场技术",
+      "tier": 1,
+      "targetUrl": "/airport-technology/#sec-10",
+      "searchIntent": "协议原理与术语科普",
+      "tier2Keywords": [
+        {
+          "keyword": "机场协议与网络技术",
+          "tier": 2,
+          "sectionId": "10",
+          "targetUrl": "/airport-technology/#sec-10",
+          "tier3Keywords": [
+            {
+              "keyword": "Shadowsocks、Trojan、VLESS和Hysteria2对比",
+              "tier": 3,
+              "articleSlug": "proxy-protocols-comparison-2026",
+              "collection": "articles",
+              "targetUrl": "/articles/proxy-protocols-comparison-2026/"
+            },
+            {
+              "keyword": "Hysteria2在弱网丢包环境下为什么更快",
+              "tier": 3,
+              "articleSlug": "quic-and-hysteria2-weak-network-acceleration",
+              "collection": "articles",
+              "targetUrl": "/articles/quic-and-hysteria2-weak-network-acceleration/"
+            },
+            {
+              "keyword": "VLESS Reality无证书伪装是什么原理",
+              "tier": 3,
+              "articleSlug": "xtls-and-reality-protocol-overview",
+              "collection": "articles",
+              "targetUrl": "/articles/xtls-and-reality-protocol-overview/"
+            }
+          ]
+        },
+        {
+          "keyword": "网络代理术语大全",
+          "tier": 2,
+          "sectionId": "16",
+          "targetUrl": "/airport-knowledge/#sec-16",
+          "tier3Keywords": [
+            {
+              "keyword": "BGP、CN2 GIA、IEPL、Anycast名词解释",
+              "tier": 3,
+              "articleSlug": "network-infrastructure-glossary",
+              "collection": "knowledge",
+              "targetUrl": "/knowledge/network-infrastructure-glossary/"
+            },
+            {
+              "keyword": "原生IP、广播IP和家宽住宅IP是什么意思",
+              "tier": 3,
+              "articleSlug": "ip-quality-and-asn-glossary",
+              "collection": "knowledge",
+              "targetUrl": "/knowledge/ip-quality-and-asn-glossary/"
+            },
+            {
+              "keyword": "SOCKS5、HTTP代理和TUN模式术语解释",
+              "tier": 3,
+              "articleSlug": "proxy-client-core-glossary",
+              "collection": "knowledge",
+              "targetUrl": "/knowledge/proxy-client-core-glossary/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "keyword": "机场避坑",
+      "tier": 1,
+      "targetUrl": "/airport-knowledge/#sec-17",
+      "searchIntent": "风险识别与隐私防护",
+      "tier2Keywords": [
+        {
+          "keyword": "机场购买避坑指南",
+          "tier": 2,
+          "sectionId": "17",
+          "targetUrl": "/airport-knowledge/#sec-17",
+          "tier3Keywords": [
+            {
+              "keyword": "买机场有哪些常见避坑陷阱",
+              "tier": 3,
+              "articleSlug": "top-10-airport-buying-pitfalls",
+              "collection": "knowledge",
+              "targetUrl": "/knowledge/top-10-airport-buying-pitfalls/"
+            },
+            {
+              "keyword": "怎么辨别仿冒机场官网和篡改客户端",
+              "tier": 3,
+              "articleSlug": "how-to-verify-official-airport-domain",
+              "collection": "knowledge",
+              "targetUrl": "/knowledge/how-to-verify-official-airport-domain/"
+            },
+            {
+              "keyword": "机场跑路前通常有哪些异常征兆",
+              "tier": 3,
+              "articleSlug": "early-warning-signs-of-airport-exit-scam",
+              "collection": "knowledge",
+              "targetUrl": "/knowledge/early-warning-signs-of-airport-exit-scam/"
+            }
+          ]
+        },
+        {
+          "keyword": "网络隐私与安全",
+          "tier": 2,
+          "sectionId": "18",
+          "targetUrl": "/airport-knowledge/#sec-18",
+          "tier3Keywords": [
+            {
+              "keyword": "代理环境下怎么检测和防止DNS与WebRTC泄漏",
+              "tier": 3,
+              "articleSlug": "dns-and-webrtc-leak-prevention",
+              "collection": "knowledge",
+              "targetUrl": "/knowledge/dns-and-webrtc-leak-prevention/"
+            },
+            {
+              "keyword": "注册机场账号为什么不能用常用密码",
+              "tier": 3,
+              "articleSlug": "airport-account-credential-isolation",
+              "collection": "knowledge",
+              "targetUrl": "/knowledge/airport-account-credential-isolation/"
+            },
+            {
+              "keyword": "机场订阅链接泄漏了怎么办如何重置",
+              "tier": 3,
+              "articleSlug": "subscription-link-leak-and-token-reset",
+              "collection": "knowledge",
+              "targetUrl": "/knowledge/subscription-link-leak-and-token-reset/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "keyword": "VPN推荐",
+      "tier": 1,
+      "targetUrl": "/vpn-guide/",
+      "searchIntent": "VPN架构对比与合规组网",
+      "tier2Keywords": [
+        {
+          "keyword": "VPN与机场对比",
+          "tier": 2,
+          "sectionId": "19",
+          "targetUrl": "/vpn-guide/#sec-19",
+          "tier3Keywords": [
+            {
+              "keyword": "传统商业VPN和分流机场有什么区别",
+              "tier": 3,
+              "articleSlug": "commercial-vpn-vs-airport-proxy",
+              "collection": "knowledge",
+              "targetUrl": "/knowledge/commercial-vpn-vs-airport-proxy/"
+            },
+            {
+              "keyword": "跨境办公为什么常用分流机场而不是全局VPN",
+              "tier": 3,
+              "articleSlug": "why-split-tunnel-airport-fits-cross-border-work",
+              "collection": "knowledge",
+              "targetUrl": "/knowledge/why-split-tunnel-airport-fits-cross-border-work/"
+            },
+            {
+              "keyword": "什么场景下更适合用商业VPN",
+              "tier": 3,
+              "articleSlug": "when-traditional-vpn-is-still-needed",
+              "collection": "knowledge",
+              "targetUrl": "/knowledge/when-traditional-vpn-is-still-needed/"
+            }
+          ]
+        },
+        {
+          "keyword": "VPN产品与使用指南",
+          "tier": 2,
+          "sectionId": "20",
+          "targetUrl": "/vpn-guide/#sec-20",
+          "tier3Keywords": [
+            {
+              "keyword": "WireGuard协议原理与跨平台组网怎么用",
+              "tier": 3,
+              "articleSlug": "wireguard-protocol-and-networking-guide",
+              "collection": "knowledge",
+              "targetUrl": "/knowledge/wireguard-protocol-and-networking-guide/"
+            },
+            {
+              "keyword": "海外商业VPN无日志审计和Kill Switch是什么",
+              "tier": 3,
+              "articleSlug": "overseas-commercial-vpn-selection-guide",
+              "collection": "knowledge",
+              "targetUrl": "/knowledge/overseas-commercial-vpn-selection-guide/"
+            },
+            {
+              "keyword": "Tailscale和ZeroTier异地组网怎么选",
+              "tier": 3,
+              "articleSlug": "tailscale-and-zerotier-mesh-vpn-guide",
+              "collection": "knowledge",
+              "targetUrl": "/knowledge/tailscale-and-zerotier-mesh-vpn-guide/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+---
+export interface AiToolItem {
+  slug: string;
+  toolName: string;
+  officialName: string;
+  categoryId: string;
+  categoryName: string;
+  officialUrl: string;
+  platforms: string[];
+  coreFeatures: string;
+  pricingModel: string;
+  priceInfo: string;
+  lastVerifiedAt: string;
+  articleUrl: string;
+  articleTitle: string;
+  keywords: string[];
+  articleStatus: string;
+  isFeatured: boolean;
+  isHot: boolean;
+  updatedAt: string;
+}
+
+export interface Props {
+  tool: AiToolItem;
+}
+
+const { tool } = Astro.props;
+---
+
+<article
+  data-ai-card
+  data-category={tool.categoryId}
+  data-platforms={tool.platforms.join(',')}
+  data-search={`${tool.toolName} ${tool.officialName} ${tool.articleTitle} ${tool.coreFeatures} ${tool.categoryName} ${tool.keywords.join(' ')}`.toLowerCase()}
+  class="brand-card flex flex-col justify-between p-5 safe-text-wrap"
+>
+  <div>
+    <div class="flex items-center justify-between gap-2 mb-2.5 flex-wrap">
+      <span class="px-2.5 py-0.5 rounded-md text-xs font-bold bg-[var(--brand-secondary)] text-white shrink-0">
+        {tool.categoryId}
+      </span>
+      <span class="px-2 py-0.5 rounded-md text-xs font-medium bg-[var(--active-surface)] text-[var(--brand-primary)] truncate max-w-[200px]">
+        {tool.categoryName}
+      </span>
+    </div>
+
+    <div class="flex items-center justify-between gap-2 mb-1.5">
+      <span class="text-base font-extrabold text-[var(--brand-primary)]">{tool.toolName}</span>
+      <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 shrink-0">
+        {tool.pricingModel}
+      </span>
+    </div>
+
+    <h3 class="text-sm sm:text-base font-bold text-[var(--text-primary)] mt-0 mb-2 leading-snug">
+      <a href={tool.articleUrl} class="text-[var(--text-primary)] hover:text-[var(--brand-primary)] no-underline">
+        {tool.articleTitle}
+      </a>
+    </h3>
+
+    <p class="text-xs sm:text-sm text-[var(--text-secondary)] mt-0 mb-3 leading-relaxed">
+      {tool.coreFeatures}
+    </p>
+
+    <div class="flex flex-wrap gap-1.5 mb-3">
+      {tool.platforms.map((platform) => (
+        <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-[var(--surface-background)] text-[var(--text-secondary)] border border-[var(--border-color)]">
+          {platform}
+        </span>
+      ))}
+    </div>
+  </div>
+
+  <div class="pt-3 border-t border-[var(--border-color)] flex items-center justify-between gap-2 text-xs">
+    <time datetime={tool.updatedAt} class="text-[var(--text-muted)] shrink-0">
+      更新：{tool.updatedAt}
+    </time>
+    <a
+      href={tool.articleUrl}
+      class="font-semibold text-[var(--brand-primary)] hover:underline no-underline shrink-0"
+    >
+      阅读文章 →
+    </a>
+  </div>
+</article>

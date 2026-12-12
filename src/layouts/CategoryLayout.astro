@@ -1,0 +1,64 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumb from '@/components/navigation/Breadcrumb.astro';
+import CategorySectionList from '@/components/category/CategorySectionList.astro';
+import type { ItemListEntry } from '@/components/seo/JsonLd.astro';
+import categoriesData from '@/data/categories.json';
+import sectionsData from '@/data/homepage-sections.json';
+
+export interface Props {
+  categorySlug: string;
+  itemListSchema?: ItemListEntry[];
+}
+
+const { categorySlug, itemListSchema = [] } = Astro.props;
+const category = categoriesData.find((c) => c.slug === categorySlug);
+
+if (!category) {
+  throw new Error(`Unknown categorySlug: ${categorySlug}`);
+}
+
+const categorySections = sectionsData.filter((s) => s.categorySlug === categorySlug);
+const canonicalPath = `/${categorySlug}/`;
+const breadcrumbs = [
+  { name: '首页', url: '/' },
+  { name: category.name, url: canonicalPath },
+];
+---
+
+<BaseLayout
+  title={`${category.title} | 机场信号站`}
+  description={category.description}
+  canonicalPath={canonicalPath}
+  keywords={category.keywords}
+  breadcrumbs={breadcrumbs}
+  itemListSchema={itemListSchema}
+>
+  <div class="site-container py-6 sm:py-10">
+    <Breadcrumb items={breadcrumbs} />
+
+    <section class="brand-hero text-white rounded-2xl p-6 sm:p-8 mb-8 border border-cyan-500/30 shadow-md">
+      <div class="action-button-group mb-3">
+        <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-cyan-500/20 text-cyan-200 border border-cyan-400/35">
+          {category.badge}
+        </span>
+        <span class="text-xs text-slate-300">包含 {categorySections.length} 个核心专题</span>
+      </div>
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-white mt-0 mb-3">{category.title}</h1>
+      <p class="text-sm sm:text-base text-slate-200/90 max-w-3xl m-0 leading-relaxed">
+        {category.description}
+      </p>
+      <div class="flex flex-wrap gap-2 mt-4">
+        {category.keywords.map((kw) => (
+          <span class="px-2.5 py-1 rounded-md text-xs bg-white/10 text-slate-200 border border-white/15">
+            #{kw}
+          </span>
+        ))}
+      </div>
+    </section>
+
+    <slot />
+
+    <CategorySectionList sections={categorySections} />
+  </div>
+</BaseLayout>

@@ -1,0 +1,181 @@
+/* 机场信号站 (jichangxhz.xyz) · 专属品牌视觉与设计 Token 系统
+ * 风格定位：Signal Horizon（信号视界）— 午夜深蓝 × 信号青蓝 × 雷达翠绿
+ */
+:root {
+  /* 品牌核心色 */
+  --brand-primary: #0b4f8a;
+  --brand-primary-hover: #083d6b;
+  --brand-secondary: #0f1e36;
+  --brand-accent: #0891b2;
+  --brand-accent-hover: #0e7490;
+  --brand-signal-green: #059669;
+
+  /* 层级背景色（页面底色 -> 侧栏/主区底色 -> 纯净卡片） */
+  --page-background: #ecf2f8;
+  --page-background-pattern: radial-gradient(circle at 12% 0%, rgba(8, 145, 178, 0.08), transparent 42%),
+    radial-gradient(circle at 88% 8%, rgba(11, 79, 138, 0.07), transparent 38%);
+  --surface-background: #f5f8fc;
+  --sidebar-background: #f9fbfd;
+  --card-background: #ffffff;
+  --hero-background: linear-gradient(135deg, #071326 0%, #0f2747 54%, #0b4f8a 100%);
+  --header-background: rgba(248, 251, 255, 0.94);
+  --footer-background: #071326;
+
+  /* 文字与对比度 */
+  --text-primary: #0f1e36;
+  --text-secondary: #3b506b;
+  --text-muted: #647892;
+
+  /* 边框、分割线与交互状态 */
+  --border-color: #d5e1ee;
+  --border-strong: #b8cbe0;
+  --border-hover: #0891b2;
+  --hover-surface: #e8f3fa;
+  --active-surface: #dff0fc;
+
+  /* 阴影与容器 */
+  --card-shadow: 0 2px 10px rgba(15, 30, 54, 0.045);
+  --card-shadow-hover: 0 10px 24px rgba(11, 79, 138, 0.1);
+  --container-max: 1280px;
+}
+
+/* 全局页面背景与细腻科技感氛围 */
+body {
+  background-color: var(--page-background);
+  background-image: var(--page-background-pattern);
+  background-attachment: fixed;
+  color: var(--text-primary);
+}
+
+/* 顶部导航栏 */
+.brand-header {
+  background-color: var(--header-background);
+  border-bottom: 1px solid var(--border-color);
+  backdrop-filter: blur(12px);
+}
+
+/* Hero 午夜信号渐变与轻量雷达网格纹理 */
+.brand-hero {
+  background: var(--hero-background);
+  position: relative;
+  border-bottom: 1px solid rgba(56, 189, 248, 0.22);
+}
+
+.brand-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(to right, rgba(56, 189, 248, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(56, 189, 248, 0.06) 1px, transparent 1px);
+  background-size: 36px 36px;
+  pointer-events: none;
+}
+
+.brand-hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* 中央主内容区容器 */
+.brand-portal-main {
+  background-color: var(--surface-background);
+  border: 1px solid var(--border-color);
+  border-radius: 1.25rem;
+  padding: 1rem;
+  box-shadow: 0 4px 20px rgba(15, 30, 54, 0.04);
+}
+
+@media (min-width: 640px) {
+  .brand-portal-main {
+    padding: 1.5rem;
+  }
+}
+
+/* 左右侧栏统一卡片 */
+.brand-sidebar-card {
+  background-color: var(--sidebar-background);
+  border: 1px solid var(--border-color);
+  border-radius: 1rem;
+  box-shadow: var(--card-shadow);
+}
+
+/* 统一交互卡片 */
+.brand-card {
+  background-color: var(--card-background);
+  border: 1px solid var(--border-color);
+  border-radius: 1rem;
+  box-shadow: var(--card-shadow);
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.brand-card:hover {
+  border-color: var(--border-hover);
+  box-shadow: var(--card-shadow-hover);
+  transform: translateY(-1px);
+}
+
+/* 专题/文章阅读主容器 */
+.brand-article-shell {
+  background-color: var(--card-background);
+  border: 1px solid var(--border-color);
+  border-radius: 1.125rem;
+  box-shadow: 0 4px 18px rgba(15, 30, 54, 0.05);
+}
+
+/* 区块分割带 */
+.brand-section-band {
+  background-color: rgba(255, 255, 255, 0.62);
+  border: 1px solid var(--border-color);
+  border-radius: 1.125rem;
+  padding: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .brand-section-band {
+    padding: 1.5rem;
+  }
+}
+
+/* 按钮与交互标签 */
+.brand-btn-primary {
+  background-color: var(--brand-primary);
+  color: #ffffff;
+  transition: background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.brand-btn-primary:hover {
+  background-color: var(--brand-primary-hover);
+  box-shadow: 0 4px 12px rgba(11, 79, 138, 0.28);
+}
+
+.brand-btn-accent {
+  background-color: var(--brand-accent);
+  color: #ffffff;
+  transition: background-color 0.15s ease;
+}
+
+.brand-btn-accent:hover {
+  background-color: var(--brand-accent-hover);
+}
+
+.brand-nav-link {
+  color: var(--text-secondary);
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.brand-nav-link:hover {
+  background-color: var(--hover-surface);
+  color: var(--brand-primary);
+}
+
+.brand-nav-link-active {
+  background-color: var(--active-surface);
+  color: var(--brand-primary);
+  font-weight: 600;
+}
+
+/* 页脚 */
+.brand-footer {
+  background-color: var(--footer-background);
+  border-top: 1px solid rgba(56, 189, 248, 0.18);
+}

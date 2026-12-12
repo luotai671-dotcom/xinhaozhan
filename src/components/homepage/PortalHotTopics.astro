@@ -1,0 +1,151 @@
+---
+import { getAllPublishedArticles } from '@/utils/content-loader';
+import { getRankedBrands } from '@/utils/brands';
+import aiToolsData from '@/data/ai-tools.json';
+import softwareTutorialsData from '@/data/software-tutorials.json';
+
+const allArticles = await getAllPublishedArticles();
+const rankedBrands = getRankedBrands();
+
+const byCategory = (slug: string) =>
+  allArticles
+    .filter((a) => a.category === slug)
+    .slice(0, 3)
+    .map((a) => ({ title: a.title, href: a.url, meta: a.updatedAt }));
+
+const hotTopicHubs = [
+  {
+    title: '机场推荐专题',
+    href: '/airport-recommendation/',
+    badge: '核心专题',
+    items: byCategory('airport-recommendation'),
+  },
+  {
+    title: '机场品牌深度测评',
+    href: '/airport-reviews/',
+    badge: '23家档案',
+    items: rankedBrands.slice(0, 3).map((b) => ({
+      title: `${b.name}独立测评（${b.startingPrice} · ${b.lineType}）`,
+      href: b.reviewUrl,
+      meta: `第${b.rank}名`,
+    })),
+  },
+  {
+    title: '机场价格比较',
+    href: '/airport-pricing/',
+    badge: '定价分析',
+    items: byCategory('airport-pricing'),
+  },
+  {
+    title: '机场线路技术',
+    href: '/airport-technology/',
+    badge: '专线协议',
+    items: byCategory('airport-technology'),
+  },
+  {
+    title: '机场客户端教程',
+    href: '/airport-tutorials/',
+    badge: '全端实操',
+    items: byCategory('airport-tutorials'),
+  },
+  {
+    title: '机场网络知识',
+    href: '/airport-knowledge/',
+    badge: '避坑百科',
+    items: byCategory('airport-knowledge'),
+  },
+  {
+    title: 'AI工具大全',
+    href: '/ai-tools/',
+    badge: `${aiToolsData.length}款工具`,
+    items: aiToolsData
+      .filter((t) => t.isFeatured)
+      .slice(0, 3)
+      .map((t) => ({
+        title: `${t.toolName}：${t.categoryName}`,
+        href: t.articleUrl,
+        meta: t.pricingModel.split('/')[0].trim(),
+      })),
+  },
+  {
+    title: '桌面端软件推荐',
+    href: '/software/windows/',
+    badge: 'Win/Mac/Linux',
+    items: softwareTutorialsData
+      .filter((s) => ['windows', 'macos', 'linux'].includes(s.platform))
+      .filter((_, idx) => idx % 5 === 0)
+      .slice(0, 3)
+      .map((s) => ({
+        title: s.title,
+        href: `/software/${s.platform}/${s.slug}/`,
+        meta: s.platformName,
+      })),
+  },
+  {
+    title: '手机应用教程',
+    href: '/software/ios/',
+    badge: 'iOS/Android/iPad',
+    items: softwareTutorialsData
+      .filter((s) => ['ios', 'android', 'ipados'].includes(s.platform))
+      .filter((_, idx) => idx % 5 === 0)
+      .slice(0, 3)
+      .map((s) => ({
+        title: s.title,
+        href: `/software/${s.platform}/${s.slug}/`,
+        meta: s.platformName,
+      })),
+  },
+].filter((hub) => hub.items.length > 0);
+---
+
+<section aria-labelledby="portal-hot-topics-title" class="py-8">
+  <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 mb-5">
+    <div>
+      <h2 id="portal-hot-topics-title" class="text-xl sm:text-2xl font-bold text-[var(--text-primary)] m-0">
+        首页热门内容聚合中心
+      </h2>
+      <p class="text-xs sm:text-sm text-[var(--text-muted)] mt-1 mb-0">
+        动态聚合机场推荐、品牌测评、价格比较、线路技术、客户端教程、AI 工具与多平台软件实操指南
+      </p>
+    </div>
+  </div>
+
+  <div class="responsive-card-grid-3">
+    {hotTopicHubs.map((hub) => (
+      <article class="brand-card flex flex-col justify-between p-5 safe-text-wrap">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-3 pb-2.5 border-b border-[var(--border-color)]">
+            <h3 class="text-base font-bold text-[var(--text-primary)] m-0 truncate">
+              <a href={hub.href} class="text-[var(--text-primary)] hover:text-[var(--brand-primary)] no-underline">
+                {hub.title}
+              </a>
+            </h3>
+            <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-[var(--active-surface)] text-[var(--brand-primary)] shrink-0">
+              {hub.badge}
+            </span>
+          </div>
+
+          <ul class="space-y-2.5 list-none p-0 m-0">
+            {hub.items.map((item) => (
+              <li>
+                <a
+                  href={item.href}
+                  class="flex items-start justify-between gap-2 text-xs text-[var(--text-secondary)] hover:text-[var(--brand-primary)] no-underline group"
+                >
+                  <span class="leading-snug group-hover:underline line-clamp-2">· {item.title}</span>
+                  <span class="text-[10px] text-[var(--text-muted)] shrink-0 mt-0.5">{item.meta}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div class="mt-4 pt-2.5 border-t border-[var(--border-color)] text-right">
+          <a href={hub.href} class="text-xs font-semibold text-[var(--brand-primary)] hover:underline no-underline">
+            浏览{hub.title} →
+          </a>
+        </div>
+      </article>
+    ))}
+  </div>
+</section>

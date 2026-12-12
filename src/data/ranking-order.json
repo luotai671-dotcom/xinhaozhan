@@ -1,0 +1,99 @@
+{
+  "version": "1.0",
+  "lockedAt": "2026-12-12",
+  "ruleSummary": "Rank 1 闪电鼠, Rank 2 大佬云, Rank 3-6 fixed shuffle, Rank 7 极连云, Rank 8-23 fixed shuffle",
+  "order": [
+    {
+      "rank": 1,
+      "name": "闪电鼠"
+    },
+    {
+      "rank": 2,
+      "name": "大佬云"
+    },
+    {
+      "rank": 3,
+      "name": "榴莲云"
+    },
+    {
+      "rank": 4,
+      "name": "云界线"
+    },
+    {
+      "rank": 5,
+      "name": "环球梯"
+    },
+    {
+      "rank": 6,
+      "name": "神行加速"
+    },
+    {
+      "rank": 7,
+      "name": "极连云"
+    },
+    {
+      "rank": 8,
+      "name": "瞬云"
+    },
+    {
+      "rank": 9,
+      "name": "浪网"
+    },
+    {
+      "rank": 10,
+      "name": "光速云"
+    },
+    {
+      "rank": 11,
+      "name": "梯子云"
+    },
+    {
+      "rank": 12,
+      "name": "飞V"
+    },
+    {
+      "rank": 13,
+      "name": "隐形人"
+    },
+    {
+      "rank": 14,
+      "name": "灵动云"
+    },
+    {
+      "rank": 15,
+      "name": "闪跃"
+    },
+    {
+      "rank": 16,
+      "name": "边缘节点"
+    },
+    {
+      "rank": 17,
+      "name": "鲲鹏加速"
+    },
+    {
+      "rank": 18,
+      "name": "速界"
+    },
+    {
+      "rank": 19,
+      "name": "二猫云"
+    },
+    {
+      "rank": 20,
+      "name": "星岛梦"
+    },
+    {
+      "rank": 21,
+      "name": "暮光加速"
+    },
+    {
+      "rank": 22,
+      "name": "云图"
+    },
+    {
+      "rank": 23,
+      "name": "光年梯"
+    }
+  ]
+}

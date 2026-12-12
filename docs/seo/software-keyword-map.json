@@ -1,0 +1,270 @@
+{
+  "version": "1.0",
+  "siteUrl": "https://jichangxhz.xyz",
+  "tier1Keywords": [
+    {
+      "keyword": "Windows软件",
+      "tier": 1,
+      "targetUrl": "/software/windows/",
+      "tier2Keywords": [
+        {
+          "keyword": "Windows软件与AI教程",
+          "categoryId": "Q-OS01",
+          "tier": 2,
+          "targetUrl": "/software/windows/",
+          "tier3Keywords": [
+            {
+              "keyword": "Windows AI软件安装指南：官方获取、Winget批量部署与环境准备",
+              "slug": "windows-ai-install-guide",
+              "tier": 3,
+              "targetUrl": "/software/windows/windows-ai-install-guide/"
+            },
+            {
+              "keyword": "Windows AI工具使用教程：快捷键呼出、代理分流协同与效率工作流",
+              "slug": "windows-ai-usage-guide",
+              "tier": 3,
+              "targetUrl": "/software/windows/windows-ai-usage-guide/"
+            },
+            {
+              "keyword": "Windows桌面端软件推荐：AI编辑器、启动器与开源实用工具清单",
+              "slug": "windows-desktop-software",
+              "tier": 3,
+              "targetUrl": "/software/windows/windows-desktop-software/"
+            },
+            {
+              "keyword": "Windows本地AI部署入门：Ollama、CUDA驱动与本地模型运行教程",
+              "slug": "windows-local-ai-setup",
+              "tier": 3,
+              "targetUrl": "/software/windows/windows-local-ai-setup/"
+            },
+            {
+              "keyword": "Windows软件卸载与故障排查：残留清理、端口冲突与闪退修复指南",
+              "slug": "windows-uninstall-troubleshoot",
+              "tier": 3,
+              "targetUrl": "/software/windows/windows-uninstall-troubleshoot/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "keyword": "Mac软件",
+      "tier": 1,
+      "targetUrl": "/software/macos/",
+      "tier2Keywords": [
+        {
+          "keyword": "macOS软件与AI教程",
+          "categoryId": "Q-OS02",
+          "tier": 2,
+          "targetUrl": "/software/macos/",
+          "tier3Keywords": [
+            {
+              "keyword": "Mac AI软件推荐：Apple Silicon 原生 AI 助手与高效率应用盘点",
+              "slug": "mac-ai-software-picks",
+              "tier": 3,
+              "targetUrl": "/software/macos/mac-ai-software-picks/"
+            },
+            {
+              "keyword": "Mac桌面端AI安装教程：Homebrew 命令行安装与 DMG 公证校验指南",
+              "slug": "mac-desktop-ai-install",
+              "tier": 3,
+              "targetUrl": "/software/macos/mac-desktop-ai-install/"
+            },
+            {
+              "keyword": "macOS本地AI工具：统一内存优势与 MLX/Ollama 本地模型实战",
+              "slug": "macos-local-ai-tools",
+              "tier": 3,
+              "targetUrl": "/software/macos/macos-local-ai-tools/"
+            },
+            {
+              "keyword": "Mac与iPhone协同使用：通用剪贴板、隔空投送与 AI 工作流联动",
+              "slug": "mac-iphone-continuity",
+              "tier": 3,
+              "targetUrl": "/software/macos/mac-iphone-continuity/"
+            },
+            {
+              "keyword": "Mac软件权限及隐私设置：辅助功能、屏幕录制与完全磁盘访问管理",
+              "slug": "mac-privacy-permissions",
+              "tier": 3,
+              "targetUrl": "/software/macos/mac-privacy-permissions/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "keyword": "Linux软件",
+      "tier": 1,
+      "targetUrl": "/software/linux/",
+      "tier2Keywords": [
+        {
+          "keyword": "Linux软件与AI教程",
+          "categoryId": "Q-OS03",
+          "tier": 2,
+          "targetUrl": "/software/linux/",
+          "tier3Keywords": [
+            {
+              "keyword": "Linux AI工具安装：AppImage、Flatpak 与终端 CLI 客户端部署指南",
+              "slug": "linux-ai-tools-install",
+              "tier": 3,
+              "targetUrl": "/software/linux/linux-ai-tools-install/"
+            },
+            {
+              "keyword": "Linux本地AI部署：Docker 容器化推理服务与 Systemd 守护进程配置",
+              "slug": "linux-local-ai-deploy",
+              "tier": 3,
+              "targetUrl": "/software/linux/linux-local-ai-deploy/"
+            },
+            {
+              "keyword": "Linux开发环境配置：Python/Node 多版本管理与 GPU 驱动排查",
+              "slug": "linux-dev-environment",
+              "tier": 3,
+              "targetUrl": "/software/linux/linux-dev-environment/"
+            },
+            {
+              "keyword": "Linux AI编程工具：终端 Agent、Cursor 与 Neovim AI 插件实战",
+              "slug": "linux-ai-coding-tools",
+              "tier": 3,
+              "targetUrl": "/software/linux/linux-ai-coding-tools/"
+            },
+            {
+              "keyword": "Linux常见问题排查：权限报错、依赖缺失与网络代理环境变量调试",
+              "slug": "linux-troubleshooting",
+              "tier": 3,
+              "targetUrl": "/software/linux/linux-troubleshooting/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "keyword": "iOS应用",
+      "tier": 1,
+      "targetUrl": "/software/ios/",
+      "tier2Keywords": [
+        {
+          "keyword": "iOS应用与AI教程",
+          "categoryId": "Q-OS04",
+          "tier": 2,
+          "targetUrl": "/software/ios/",
+          "tier3Keywords": [
+            {
+              "keyword": "iPhone AI应用推荐：官方正版 AI 助手、搜索与移动端效率工具清单",
+              "slug": "iphone-ai-apps",
+              "tier": 3,
+              "targetUrl": "/software/ios/iphone-ai-apps/"
+            },
+            {
+              "keyword": "iOS AI助手使用教程：操作按钮绑定、快捷指令联动与语音对话实战",
+              "slug": "ios-ai-assistant-guide",
+              "tier": 3,
+              "targetUrl": "/software/ios/ios-ai-assistant-guide/"
+            },
+            {
+              "keyword": "iPhone AI绘图工具：移动端网页版与原生修图 AI 应用使用指南",
+              "slug": "iphone-ai-drawing",
+              "tier": 3,
+              "targetUrl": "/software/ios/iphone-ai-drawing/"
+            },
+            {
+              "keyword": "iOS语音转文字：系统听写、会议录音转写与 AI 纪要整理教程",
+              "slug": "ios-voice-to-text",
+              "tier": 3,
+              "targetUrl": "/software/ios/ios-voice-to-text/"
+            },
+            {
+              "keyword": "iPhone与电脑协同：跨平台文件互传、网页接力与多端剪贴板同步",
+              "slug": "iphone-pc-collaboration",
+              "tier": 3,
+              "targetUrl": "/software/ios/iphone-pc-collaboration/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "keyword": "Android应用",
+      "tier": 1,
+      "targetUrl": "/software/android/",
+      "tier2Keywords": [
+        {
+          "keyword": "Android应用与AI教程",
+          "categoryId": "Q-OS05",
+          "tier": 2,
+          "targetUrl": "/software/android/",
+          "tier3Keywords": [
+            {
+              "keyword": "Android AI应用推荐：安卓端官方助手、开源工具与本地效率 App",
+              "slug": "android-ai-apps",
+              "tier": 3,
+              "targetUrl": "/software/android/android-ai-apps/"
+            },
+            {
+              "keyword": "安卓AI助手使用教程：桌面微件配置、后台保活与分应用网络优化",
+              "slug": "android-ai-assistant-guide",
+              "tier": 3,
+              "targetUrl": "/software/android/android-ai-assistant-guide/"
+            },
+            {
+              "keyword": "安卓AI绘图应用：移动端图像生成、AI 扩图与海报模板创作指南",
+              "slug": "android-ai-drawing",
+              "tier": 3,
+              "targetUrl": "/software/android/android-ai-drawing/"
+            },
+            {
+              "keyword": "安卓AI语音工具：实时录音转写、跨语种同传与语音笔记整理",
+              "slug": "android-ai-voice-tools",
+              "tier": 3,
+              "targetUrl": "/software/android/android-ai-voice-tools/"
+            },
+            {
+              "keyword": "安卓AI办公软件：移动文档批注、表格处理与 PPT 快速生成教程",
+              "slug": "android-ai-office",
+              "tier": 3,
+              "targetUrl": "/software/android/android-ai-office/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "keyword": "iPadOS应用",
+      "tier": 1,
+      "targetUrl": "/software/ipados/",
+      "tier2Keywords": [
+        {
+          "keyword": "iPadOS应用与AI教程",
+          "categoryId": "Q-OS06",
+          "tier": 2,
+          "targetUrl": "/software/ipados/",
+          "tier3Keywords": [
+            {
+              "keyword": "iPad AI应用推荐：大屏阅读、学术研究与多任务分屏效率软件清单",
+              "slug": "ipados-ai-apps",
+              "tier": 3,
+              "targetUrl": "/software/ipados/ipados-ai-apps/"
+            },
+            {
+              "keyword": "iPad绘图工具：Apple Pencil 手绘结合 AI 辅助上色与矢量设计指南",
+              "slug": "ipados-drawing-tools",
+              "tier": 3,
+              "targetUrl": "/software/ipados/ipados-drawing-tools/"
+            },
+            {
+              "keyword": "iPad生产力工具：台前调度分屏笔记、PDF 精读与外接键盘效率配置",
+              "slug": "ipados-productivity",
+              "tier": 3,
+              "targetUrl": "/software/ipados/ipados-productivity/"
+            },
+            {
+              "keyword": "iPad与Mac协同教程：随航（Sidecar）、通用控制与跨屏资料拖拽",
+              "slug": "ipados-mac-collaboration",
+              "tier": 3,
+              "targetUrl": "/software/ipados/ipados-mac-collaboration/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

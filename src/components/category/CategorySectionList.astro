@@ -1,0 +1,81 @@
+---
+export interface SectionArticle {
+  title: string;
+  slug: string;
+  collection: string;
+  url: string;
+  summary: string;
+  tag: string;
+  readTime: string;
+}
+
+export interface SectionItem {
+  id: string;
+  title: string;
+  description: string;
+  keywords: string[];
+  categorySlug: string;
+  sectionUrl: string;
+  viewAllUrl: string;
+  articles: SectionArticle[];
+}
+
+export interface Props {
+  sections: SectionItem[];
+}
+
+const { sections } = Astro.props;
+---
+
+<div class="space-y-8">
+  {sections.map((section) => (
+    <section
+      id={`sec-${section.id}`}
+      class="brand-card p-5 sm:p-7 scroll-mt-20"
+    >
+      <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-3 pb-4 border-b border-[var(--border-color)]">
+        <div class="min-w-0">
+          <div class="flex items-center gap-2 mb-1.5">
+            <span class="px-2 py-0.5 rounded-md text-xs font-bold bg-[var(--brand-secondary)] text-white">
+              Q{Number(section.id)}
+            </span>
+            <h2 class="text-xl font-bold text-[var(--text-primary)] m-0">{section.title}</h2>
+          </div>
+          <p class="text-sm text-[var(--text-secondary)] m-0 leading-relaxed">{section.description}</p>
+        </div>
+        <div class="flex flex-wrap gap-1.5 shrink-0">
+          {section.keywords.map((kw) => (
+            <span class="px-2.5 py-1 rounded-md text-xs font-medium bg-[var(--active-surface)] text-[var(--brand-primary)]">
+              {kw}
+            </span>
+          ))}
+        </div>
+      </div>
+
+      <div class="responsive-card-grid-3 mt-5">
+        {section.articles.map((article) => (
+          <a
+            href={article.url}
+            class="flex flex-col justify-between p-4 rounded-xl bg-[var(--surface-background)] border border-[var(--border-color)] hover:bg-[var(--card-background)] hover:border-[var(--brand-accent)] hover:shadow-sm transition-all no-underline safe-text-wrap"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="px-2 py-0.5 rounded text-xs font-medium bg-[var(--card-background)] text-[var(--brand-primary)] border border-[var(--border-color)]">
+                  {article.tag}
+                </span>
+                <span class="text-xs text-[var(--text-muted)]">{article.readTime}</span>
+              </div>
+              <h3 class="text-base font-bold text-[var(--text-primary)] mt-0 mb-2 leading-snug">
+                {article.title}
+              </h3>
+              <p class="text-xs sm:text-sm text-[var(--text-secondary)] mt-0 mb-3 leading-relaxed">
+                {article.summary}
+              </p>
+            </div>
+            <span class="text-xs font-semibold text-[var(--brand-primary)]">阅读文章 →</span>
+          </a>
+        ))}
+      </div>
+    </section>
+  ))}
+</div>

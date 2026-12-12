@@ -1,0 +1,32 @@
+---
+import PolicyLayout from '@/layouts/PolicyLayout.astro';
+---
+
+<PolicyLayout
+  title="内容更新政策"
+  description="说明机场信号站的内容核实周期、品牌价格与AI工具信息变更触发机制、时间戳规范及已停运工具下线处理流程。"
+  canonicalPath="/update-policy/"
+  badge="内容治理 · 更新规范"
+  keywords={['内容更新政策', '最后核实时间', '机场信号站']}
+>
+  <h2>一、双重时间标注规范</h2>
+  <p>
+    机场信号站所有专题文章、23 家机场独立测评、63 篇 AI 工具指南与 29 篇多平台软件教程，均在页面头部与结构化数据中同时标注：
+  </p>
+  <ul>
+    <li><strong>发布时间（publishedAt）：</strong>文章首次正式发布并纳入全站静态构建的日期。</li>
+    <li><strong>更新时间 / 最后核实时间（updatedAt / lastVerifiedAt）：</strong>编辑部最近一次核对价格、官网链接、功能变更或补充实测记录的真实日期。本站绝不通过脚本批量伪造虚假的每日更新时间。</li>
+  </ul>
+
+  <h2>二、触发内容修订的主要场景</h2>
+  <ol>
+    <li><strong>机场品牌资料变更：</strong>当收录品牌的起步价格、线路标注、优惠码或可用状态发生变动时，同步更新 <code>services.json</code> 与对应测评文章。</li>
+    <li><strong>AI 工具定价与模型迭代：</strong>AI 工具更新免费额度、订阅价格或发布新版本客户端时，依据官方定价页面进行核实修订；若工具停止运营，将明确标注停运或下线说明，不再作为正常在售工具推荐。</li>
+    <li><strong>客户端软件与系统升级：</strong>当 Windows、macOS、Linux、iOS、Android 或 iPadOS 系统权限机制或主流代理内核（如 Clash Meta / Sing-box）发生重大变更时，更新对应安装与排查步骤。</li>
+  </ol>
+
+  <h2>三、读者勘误反馈</h2>
+  <p>
+    如您发现任何页面存在价格过时、链接失效或技术描述偏差，欢迎通过 <a href="/contact/">联系我们</a> 页面发送勘误说明，编辑部将在核实官方来源后及时修正并更新核实时间。
+  </p>
+</PolicyLayout>

@@ -1,0 +1,30 @@
+{
+  "coreKeyword": "机场推荐",
+  "siteUrl": "https://jichangxhz.xyz",
+  "brandName": "机场信号站",
+  "primaryKeywords": [
+    "机场推荐",
+    "机场排行榜",
+    "机场测评",
+    "机场套餐价格",
+    "IEPL专线",
+    "IPLC专线",
+    "机场使用教程",
+    "VPN与机场对比"
+  ],
+  "secondaryKeywords": [
+    "高性价比机场推荐",
+    "稳定机场推荐",
+    "机场价格排行榜",
+    "机场测速指南",
+    "机场购买避坑指南",
+    "网络代理术语",
+    "Clash配置教程",
+    "Shadowrocket教程"
+  ],
+  "validationRules": {
+    "minKeywordsPerSection": 2,
+    "minDescriptionLength": 20,
+    "requireCoreKeywordOnHomepage": true
+  }
+}

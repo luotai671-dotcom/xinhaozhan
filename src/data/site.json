@@ -1,0 +1,177 @@
+{
+  "brandName": "机场信号站",
+  "brandEn": "Signal Station",
+  "domain": "https://jichangxhz.xyz",
+  "coreKeyword": "机场推荐",
+  "title": "机场信号站 — 专业机场推荐、测速评测与网络技术指南",
+  "description": "机场信号站（jichangxhz.xyz）专注机场推荐、机场排行榜、IEPL/IPLC专线技术解析、套餐价格对比与客户端配置教程，提供客观可信的网络代理评测与百科内容。",
+  "language": "zh-CN",
+  "email": "contact@jichangxhz.xyz",
+  "navigation": [
+    { "label": "首页", "href": "/" },
+    { "label": "机场推荐", "href": "/airport-recommendation/" },
+    { "label": "排行榜", "href": "/airport-ranking/" },
+    { "label": "深度测评", "href": "/airport-reviews/" },
+    { "label": "套餐价格", "href": "/airport-pricing/" },
+    { "label": "线路技术", "href": "/airport-technology/" },
+    { "label": "使用教程", "href": "/airport-tutorials/" },
+    { "label": "技术百科", "href": "/airport-knowledge/" },
+    { "label": "VPN指南", "href": "/vpn-guide/" },
+    { "label": "AI工具", "href": "/ai-tools/" }
+  ],
+  "hero": {
+    "badge": "独立测评 · 数据驱动 · 持续更新",
+    "heading": "机场推荐与网络信号评测中心",
+    "subheading": "围绕机场推荐、IEPL/IPLC 专线架构、晚高峰测速与客户端配置，建立可验证的评估体系，帮助用户高效甄别稳定、高性价比的跨境网络服务。",
+    "primaryCta": { "label": "查看机场推荐指南", "href": "/airport-recommendation/" },
+    "secondaryCta": { "label": "浏览综合排行榜", "href": "/airport-ranking/" }
+  },
+  "quickEntries": [
+    {
+      "title": "机场推荐核心指南",
+      "description": "按稳定性、线路类型、流媒体解锁与预算维度筛选适合的机场服务。",
+      "href": "/airport-recommendation/",
+      "tag": "核心入口"
+    },
+    {
+      "title": "机场综合排行榜",
+      "description": "基于晚高峰吞吐量、丢包率与在线率构建的周期性榜单索引。",
+      "href": "/airport-ranking/",
+      "tag": "实时榜单"
+    },
+    {
+      "title": "机场品牌深度测评",
+      "description": "从节点分布、协议支持、审计规则到客服响应的独立测评报告。",
+      "href": "/airport-reviews/",
+      "tag": "实测数据"
+    },
+    {
+      "title": "套餐价格与成本对比",
+      "description": "拆解月付、季付、年付及不限时按量套餐的真实单价与性价比。",
+      "href": "/airport-pricing/",
+      "tag": "价格参考"
+    }
+  ],
+  "pricingComparison": [
+    {
+      "tier": "轻量入门型",
+      "monthlyPrice": "¥12 - ¥25 / 月",
+      "traffic": "60GB - 150GB",
+      "lineType": "中转 + 部分专线",
+      "concurrency": "2 - 3 台设备",
+      "bestFor": "日常网页查阅、AI 工具与轻度办公"
+    },
+    {
+      "tier": "主力稳定型",
+      "monthlyPrice": "¥28 - ¥55 / 月",
+      "traffic": "200GB - 500GB",
+      "lineType": "IEPL / IPLC 专线为主",
+      "concurrency": "5 台设备",
+      "bestFor": "4K 流媒体、远程办公与多设备协同"
+    },
+    {
+      "tier": "团队高频型",
+      "monthlyPrice": "¥60 - ¥120 / 月",
+      "traffic": "600GB - 1.5TB",
+      "lineType": "多入口 BGP + 独享专线",
+      "concurrency": "8 - 10 台设备",
+      "bestFor": "研发团队、海外业务与高并发传输"
+    },
+    {
+      "tier": "按量不限时型",
+      "monthlyPrice": "¥30 - ¥99 / 一次性",
+      "traffic": "100GB - 500GB（不限时）",
+      "lineType": "中转 / 专线混合",
+      "concurrency": "不限或 3 - 5 台",
+      "bestFor": "备用线路、低频使用与临时出差"
+    }
+  ],
+  "homepageFaq": [
+    {
+      "question": "新手进行机场推荐筛选时，最应该关注哪几个指标？",
+      "answer": "建议优先关注三个核心指标：第一是晚高峰（20:00-23:00）的延迟抖动与丢包率；第二是传输线路类型，优先考虑具备 BGP 多线入口与 IEPL/IPLC 专线的服务；第三是运营年限、付款周期灵活性（优先支持月付试错）与客户端兼容性。"
+    },
+    {
+      "question": "IEPL、IPLC 专线机场和普通中转机场有什么实质区别？",
+      "answer": "普通中转机场依赖公网跨境出口，容易在晚高峰或特殊时期出现拥塞和波动；IEPL（国际以太网专线）与 IPLC（国际专线租用）走独立物理或虚拟专线通道，不过公网防火墙，具备低延迟、低丢包和高稳定性优势，但成本也相对更高。"
+    },
+    {
+      "question": "为什么不建议一上来就购买年付或永久套餐？",
+      "answer": "代理服务具有较强的动态变化特征，线路质量、运营稳定性以及个人使用场景都会随时间变化。首次使用建议选择月付或按量小额套餐进行 1-2 周的实际环境测速与流媒体测试，确认稳定后再考虑季付或年付优惠。"
+    },
+    {
+      "question": "机场信号站的所有评测数据是如何生成的？",
+      "answer": "机场信号站采用统一测试框架，对公开的协议标准、线路架构、客户端配置以及套餐定价结构进行标准化整理与交叉核验，不接受付费篡改榜单，所有评测均注明测试维度与参考范围。"
+    }
+  ],
+  "about": {
+    "title": "关于机场信号站",
+    "description": "机场信号站（jichangxhz.xyz）是一个专注于跨境网络基础设施、机场推荐评测、代理协议研究与客户端使用教程的独立技术博客。我们坚持以结构化数据、可复现的测速方法与清晰的术语百科，帮助读者在复杂多变的网络环境中做出理性、安全的技术选择。",
+    "principles": [
+      "独立中立：拒绝黑箱排名，明确展示评测维度与适用场景。",
+      "技术导向：深入解析 Shadowsocks、Trojan、VLESS、Hysteria2 与专线架构。",
+      "安全优先：强调客户端开源验证、订阅隐私保护与防跑路风险识别。"
+    ]
+  },
+  "footer": {
+    "brandSummary": "机场信号站专注于机场推荐、机场品牌资料评测、网络线路技术、客户端配置教程及AI工具应用，提供网络技术知识、软件使用指南和实用信息参考。",
+    "brandTags": ["机场推荐", "网络技术", "软件教程", "AI工具"],
+    "disclaimer": "本站内容仅供网络技术研究、信息参考与学习交流使用。部分推荐内容可能包含商业推广链接，请用户结合自身需求独立判断。",
+    "columns": [
+      {
+        "title": "机场推荐",
+        "links": [
+          { "label": "机场推荐指南", "href": "/airport-recommendation/" },
+          { "label": "机场排行榜", "href": "/airport-ranking/" },
+          { "label": "23家机场品牌测评", "href": "/airport-reviews/" },
+          { "label": "机场价格对比", "href": "/airport-pricing/" },
+          { "label": "机场线路分析", "href": "/airport-technology/" },
+          { "label": "机场购买指南", "href": "/airport-knowledge/#sec-17" },
+          { "label": "机场优惠信息", "href": "/airport-pricing/#sec-08" }
+        ]
+      },
+      {
+        "title": "技术与教程",
+        "links": [
+          { "label": "IEPL线路知识", "href": "/articles/iepl-vs-iplc-technical-architecture/" },
+          { "label": "IPLC线路知识", "href": "/articles/direct-vs-relay-vs-bgp-vs-iepl/" },
+          { "label": "VLESS协议", "href": "/articles/proxy-protocols-comparison-2026/" },
+          { "label": "Clash使用教程", "href": "/tutorials/clash-verge-rev-setup-tutorial/" },
+          { "label": "Sing-box教程", "href": "/tutorials/sing-box-beginner-configuration-guide/" },
+          { "label": "Windows配置教程", "href": "/software/windows/" },
+          { "label": "macOS软件教程", "href": "/software/macos/" },
+          { "label": "Linux教程", "href": "/software/linux/" },
+          { "label": "iOS应用教程", "href": "/software/ios/" },
+          { "label": "Android应用教程", "href": "/software/android/" }
+        ]
+      },
+      {
+        "title": "AI工具中心",
+        "links": [
+          { "label": "AI工具大全", "href": "/ai-tools/" },
+          { "label": "AI对话工具", "href": "/ai-tools/category/ai-chat-assistants/" },
+          { "label": "AI搜索工具", "href": "/ai-tools/category/ai-search-research/" },
+          { "label": "AI写作工具", "href": "/ai-tools/category/ai-writing-office/" },
+          { "label": "AI绘画工具", "href": "/ai-tools/category/ai-image-generation/" },
+          { "label": "AI视频工具", "href": "/ai-tools/category/ai-video-generation/" },
+          { "label": "AI编程工具", "href": "/ai-tools/category/ai-coding-dev/" },
+          { "label": "AI智能体", "href": "/ai-tools/category/ai-automation-agents/" },
+          { "label": "AI办公工具", "href": "/ai-tools/category/ai-productivity/" }
+        ]
+      },
+      {
+        "title": "关于与网站政策",
+        "links": [
+          { "label": "关于我们", "href": "/about/" },
+          { "label": "评测标准", "href": "/review-standards/" },
+          { "label": "内容更新政策", "href": "/update-policy/" },
+          { "label": "商业推广声明", "href": "/affiliate-disclosure/" },
+          { "label": "免责声明", "href": "/disclaimer/" },
+          { "label": "隐私政策", "href": "/privacy-policy/" },
+          { "label": "使用条款", "href": "/terms-of-service/" },
+          { "label": "联系我们", "href": "/contact/" }
+        ]
+      }
+    ]
+  }
+}

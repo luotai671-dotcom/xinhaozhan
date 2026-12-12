@@ -1,0 +1,166 @@
+@import "tailwindcss";
+@import "./theme.css";
+@import "./responsive.css";
+
+:root {
+  --bg-page: var(--page-background);
+  --bg-surface: var(--card-background);
+  --bg-muted: var(--surface-background);
+  --text-primary: #0f1e36;
+  --text-secondary: #3b506b;
+  --text-muted: #647892;
+  --brand-primary: #0b4f8a;
+  --brand-primary-hover: #083d6b;
+  --brand-accent: #0891b2;
+  --brand-dark: #0f1e36;
+  --border-subtle: var(--border-color);
+  --border-strong: #b8cbe0;
+  --status-success: #059669;
+  --status-warning: #d97706;
+  --container-max: 1280px;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: "Inter", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+/* Original Signal-Station brand lockup: never wrap vertically */
+.brand-wordmark {
+  white-space: nowrap;
+  flex-shrink: 0;
+  word-break: keep-all;
+}
+
+/* Container strictly capped at 1280px */
+.site-container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  box-sizing: border-box;
+}
+
+@media (min-width: 640px) {
+  .site-container {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .site-container {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+/* Article prose styling */
+.article-prose {
+  color: var(--text-secondary);
+  font-size: 1.025rem;
+  line-height: 1.8;
+  overflow-wrap: break-word;
+}
+
+.article-prose h2 {
+  color: var(--text-primary);
+  font-size: 1.45rem;
+  font-weight: 700;
+  margin-top: 2.25rem;
+  margin-bottom: 0.9rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--border-subtle);
+  scroll-margin-top: 5.5rem;
+}
+
+.article-prose h3 {
+  color: var(--text-primary);
+  font-size: 1.175rem;
+  font-weight: 600;
+  margin-top: 1.5rem;
+  margin-bottom: 0.65rem;
+  scroll-margin-top: 5.5rem;
+}
+
+.article-prose p {
+  margin-top: 0.9rem;
+  margin-bottom: 0.9rem;
+}
+
+.article-prose ul,
+.article-prose ol {
+  margin-top: 0.75rem;
+  margin-bottom: 1rem;
+  padding-left: 1.4rem;
+}
+
+.article-prose ul {
+  list-style-type: disc;
+}
+
+.article-prose ol {
+  list-style-type: decimal;
+}
+
+.article-prose li {
+  margin-bottom: 0.45rem;
+}
+
+.article-prose blockquote {
+  margin: 1.25rem 0;
+  padding: 0.85rem 1.1rem;
+  border-left: 4px solid var(--brand-primary);
+  background-color: #f0f9ff;
+  color: #0c4a6e;
+  border-radius: 0 0.5rem 0.5rem 0;
+}
+
+.article-prose code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.875em;
+  background-color: var(--bg-muted);
+  padding: 0.15rem 0.35rem;
+  border-radius: 0.25rem;
+}
+
+.article-prose pre {
+  padding: 1rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  margin: 1.25rem 0;
+}
+
+.article-prose pre code {
+  background: transparent;
+  padding: 0;
+}
+
+/* Focus ring */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--brand-primary);
+  outline-offset: 2px;
+}

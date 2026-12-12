@@ -1,0 +1,160 @@
+---
+import siteData from '@/data/site.json';
+
+export interface BreadcrumbItem {
+  name: string;
+  url: string;
+}
+
+export interface ArticleSchemaInput {
+  title: string;
+  description: string;
+  url: string;
+  publishedAt: string;
+  updatedAt: string;
+  author?: string;
+  keywords?: string[];
+}
+
+export interface FaqItem {
+  question: string;
+  answer: string;
+}
+
+export interface ItemListEntry {
+  name: string;
+  url: string;
+  position: number;
+}
+
+export interface SoftwareAppSchemaInput {
+  name: string;
+  applicationCategory: string;
+  operatingSystem: string;
+  url: string;
+  description: string;
+}
+
+export interface Props {
+  breadcrumbs?: BreadcrumbItem[];
+  article?: ArticleSchemaInput;
+  faq?: FaqItem[];
+  itemList?: ItemListEntry[];
+  softwareApp?: SoftwareAppSchemaInput;
+  includeSiteSchemas?: boolean;
+}
+
+const { breadcrumbs = [], article, faq = [], itemList = [], softwareApp, includeSiteSchemas = true } = Astro.props;
+const siteOrigin = (import.meta.env.SITE_URL || Astro.site?.toString() || siteData.domain).replace(/\/+$/, '');
+
+const toAbsoluteUrl = (pathOrUrl: string) =>
+  pathOrUrl.startsWith('http') ? pathOrUrl : `${siteOrigin}${pathOrUrl.startsWith('/') ? pathOrUrl : `/${pathOrUrl}`}`;
+
+const schemas: Record<string, unknown>[] = [];
+
+if (includeSiteSchemas) {
+  schemas.push({
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: siteData.brandName,
+    url: siteOrigin,
+    logo: `${siteOrigin}/favicon.svg`,
+    email: siteData.email,
+  });
+
+  schemas.push({
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: siteData.brandName,
+    url: siteOrigin,
+    inLanguage: siteData.language,
+    potentialAction: {
+      '@type': 'SearchAction',
+      target: `${siteOrigin}/?q={search_term_string}`,
+      'query-input': 'required name=search_term_string',
+    },
+  });
+}
+
+if (breadcrumbs.length > 0) {
+  schemas.push({
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: breadcrumbs.map((item, idx) => ({
+      '@type': 'ListItem',
+      position: idx + 1,
+      name: item.name,
+      item: toAbsoluteUrl(item.url),
+    })),
+  });
+}
+
+if (article) {
+  schemas.push({
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: article.title,
+    description: article.description,
+    mainEntityOfPage: toAbsoluteUrl(article.url),
+    datePublished: article.publishedAt,
+    dateModified: article.updatedAt,
+    author: {
+      '@type': 'Organization',
+      name: article.author || siteData.brandName,
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: siteData.brandName,
+      logo: {
+        '@type': 'ImageObject',
+        url: `${siteOrigin}/favicon.svg`,
+      },
+    },
+    keywords: article.keywords?.join(', ') || siteData.coreKeyword,
+  });
+}
+
+if (faq.length > 0) {
+  schemas.push({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faq.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: item.answer,
+      },
+    })),
+  });
+}
+
+if (itemList.length > 0) {
+  schemas.push({
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    itemListOrder: 'https://schema.org/ItemListOrderAscending',
+    numberOfItems: itemList.length,
+    itemListElement: itemList.map((item) => ({
+      '@type': 'ListItem',
+      position: item.position,
+      name: item.name,
+      url: toAbsoluteUrl(item.url),
+    })),
+  });
+}
+
+if (softwareApp) {
+  schemas.push({
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name: softwareApp.name,
+    applicationCategory: softwareApp.applicationCategory,
+    operatingSystem: softwareApp.operatingSystem,
+    url: softwareApp.url,
+    description: softwareApp.description,
+  });
+}
+---
+
+{schemas.map((schema) => <script type="application/ld+json" set:html={JSON.stringify(schema)} />)}

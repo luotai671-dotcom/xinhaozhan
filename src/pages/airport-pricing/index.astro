@@ -1,0 +1,12 @@
+---
+import CategoryLayout from '@/layouts/CategoryLayout.astro';
+import BrandPromotion from '@/components/brand/BrandPromotion.astro';
+import BrandComparison from '@/components/brand/BrandComparison.astro';
+---
+
+<CategoryLayout categorySlug="airport-pricing">
+  <div class="mb-10">
+    <BrandPromotion contextLabel="低门槛起步套餐参考" />
+    <BrandComparison />
+  </div>
+</CategoryLayout>

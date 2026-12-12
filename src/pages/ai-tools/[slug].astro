@@ -1,0 +1,38 @@
+---
+import { getCollection, render } from 'astro:content';
+import AiToolLayout from '@/layouts/AiToolLayout.astro';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('ai-tools');
+  return entries.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content, headings } = await render(entry);
+---
+
+<AiToolLayout
+  title={entry.data.title}
+  toolName={entry.data.toolName}
+  officialName={entry.data.officialName}
+  categoryId={entry.data.categoryId}
+  categoryName={entry.data.categoryName}
+  officialUrl={entry.data.officialUrl}
+  platforms={entry.data.platforms}
+  pricingModel={entry.data.pricingModel}
+  priceInfo={entry.data.priceInfo}
+  summary={entry.data.summary}
+  publishedAt={entry.data.publishedAt}
+  updatedAt={entry.data.updatedAt}
+  lastVerifiedAt={entry.data.lastVerifiedAt}
+  keywords={entry.data.keywords}
+  faq={entry.data.faq}
+  references={entry.data.references}
+  headings={headings}
+  canonicalPath={`/ai-tools/${entry.id}/`}
+>
+  <Content />
+</AiToolLayout>

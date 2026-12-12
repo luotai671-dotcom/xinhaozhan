@@ -1,0 +1,64 @@
+---
+import siteData from '@/data/site.json';
+---
+
+<section class="brand-hero text-white">
+  <div class="portal-container py-8 sm:py-12">
+    <div class="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_320px] gap-6 lg:gap-8 items-center">
+      <div>
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/15 border border-cyan-400/35 text-cyan-200 text-xs font-semibold mb-3">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 shrink-0"></span>
+          <span>{siteData.brandName} · {siteData.hero.badge}</span>
+        </div>
+
+        <h1 class="hero-heading text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white mt-0 mb-3 leading-tight">
+          {siteData.brandName}：机场推荐与网络技术评测中心
+        </h1>
+
+        <p class="text-sm sm:text-base lg:text-lg text-slate-200/90 leading-relaxed mt-0 mb-5 max-w-3xl">
+          {siteData.hero.subheading}
+        </p>
+
+        <div class="action-button-group">
+          <a
+            href="/airport-recommendation/"
+            class="brand-btn-accent inline-flex items-center justify-center px-5 py-2.5 rounded-xl font-semibold text-sm no-underline"
+          >
+            机场推荐指南入口
+          </a>
+          <a
+            href="/airport-ranking/"
+            class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/20 font-semibold text-sm transition-colors no-underline"
+          >
+            23家机场排行榜入口
+          </a>
+          <a
+            href="/airport-reviews/"
+            class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/20 font-semibold text-sm transition-colors no-underline"
+          >
+            机场品牌测评入口
+          </a>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 gap-3 bg-white/5 backdrop-blur-sm border border-white/15 rounded-2xl p-4">
+        <a href="/airport-ranking/" class="p-3 rounded-xl bg-slate-900/60 border border-white/10 hover:border-cyan-400/50 hover:bg-slate-900/80 no-underline transition-all">
+          <div class="text-xl font-extrabold text-cyan-300">23 家</div>
+          <div class="text-xs text-slate-200 mt-0.5">固定排名机场库</div>
+        </a>
+        <a href="/airport-recommendation/" class="p-3 rounded-xl bg-slate-900/60 border border-white/10 hover:border-cyan-400/50 hover:bg-slate-900/80 no-underline transition-all">
+          <div class="text-xl font-extrabold text-emerald-300">Q1–Q20</div>
+          <div class="text-xs text-slate-200 mt-0.5">60 篇深度技术专题</div>
+        </a>
+        <a href="/ai-tools/" class="p-3 rounded-xl bg-slate-900/60 border border-white/10 hover:border-cyan-400/50 hover:bg-slate-900/80 no-underline transition-all">
+          <div class="text-xl font-extrabold text-cyan-300">63 款</div>
+          <div class="text-xs text-slate-200 mt-0.5">主流 AI 工具独立评测</div>
+        </a>
+        <a href="/software/windows/" class="p-3 rounded-xl bg-slate-900/60 border border-white/10 hover:border-cyan-400/50 hover:bg-slate-900/80 no-underline transition-all">
+          <div class="text-xl font-extrabold text-emerald-300">6 大平台</div>
+          <div class="text-xs text-slate-200 mt-0.5">29 篇系统应用教程</div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

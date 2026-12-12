@@ -1,0 +1,101 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumb from '@/components/navigation/Breadcrumb.astro';
+import AiToolCard from '@/components/ai/AiToolCard.astro';
+import aiCategoriesData from '@/data/ai-categories.json';
+import aiToolsData from '@/data/ai-tools.json';
+
+export function getStaticPaths() {
+  const aiCats = aiCategoriesData.filter((c) => c.group === 'ai');
+  return aiCats.map((cat) => ({
+    params: { slug: cat.slug },
+    props: { category: cat },
+  }));
+}
+
+const { category } = Astro.props;
+const tools = aiToolsData.filter((t) => t.categoryId === category.id);
+const allAiCategories = aiCategoriesData.filter((c) => c.group === 'ai');
+const canonicalPath = `/ai-tools/category/${category.slug}/`;
+
+const breadcrumbs = [
+  { name: '首页', url: '/' },
+  { name: 'AI工具', url: '/ai-tools/' },
+  { name: `${category.id} ${category.name}`, url: canonicalPath },
+];
+
+const itemList = tools.map((tool, idx) => ({
+  position: idx + 1,
+  name: tool.toolName,
+  url: tool.articleUrl,
+}));
+---
+
+<BaseLayout
+  title={`${category.name}（${category.id}）工具大全与评测指南 | 机场信号站`}
+  description={`${category.description} 收录 ${tools.length} 款主流工具的官方资料、适用平台、定价方案与使用教程。`}
+  canonicalPath={canonicalPath}
+  keywords={[category.name, 'AI工具', 'AI工具大全', ...tools.slice(0, 5).map((t) => t.toolName)]}
+  breadcrumbs={breadcrumbs}
+  itemListSchema={itemList}
+>
+  <div class="site-container py-6 sm:py-10">
+    <Breadcrumb items={breadcrumbs} />
+
+    <section class="brand-hero text-white rounded-2xl p-6 sm:p-8 mb-8 border border-cyan-500/30 shadow-md">
+      <div class="action-button-group mb-3">
+        <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-cyan-500/20 text-cyan-200 border border-cyan-400/35">
+          {category.id} · AI 工具分类专题
+        </span>
+        <span class="text-xs text-slate-300">共收录 {tools.length} 款独立工具指南</span>
+      </div>
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-white mt-0 mb-3">
+        {category.name}工具大全与深度指南
+      </h1>
+      <p class="text-sm sm:text-base text-slate-200/90 max-w-3xl m-0 leading-relaxed">
+        {category.description}本页面汇总该分类下已核实的官方工具档案，每款工具均提供独立评测与操作步骤说明。
+      </p>
+    </section>
+
+    <section aria-labelledby="ai-category-tools-heading" class="mb-10">
+      <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 mb-5">
+        <h2 id="ai-category-tools-heading" class="text-xl font-bold text-[var(--text-primary)] m-0">
+          {category.name}收录清单（{tools.length} 款）
+        </h2>
+        <a
+          href="/ai-tools/"
+          class="text-xs sm:text-sm font-semibold text-[var(--brand-primary)] hover:underline no-underline"
+        >
+          返回 AI 工具全站筛选中心 →
+        </a>
+      </div>
+
+      <div class="responsive-card-grid-3">
+        {tools.map((tool) => (
+          <AiToolCard tool={tool} />
+        ))}
+      </div>
+    </section>
+
+    <section aria-labelledby="other-ai-cats-heading" class="brand-card p-6">
+      <h2 id="other-ai-cats-heading" class="text-base sm:text-lg font-bold text-[var(--text-primary)] mt-0 mb-4">
+        浏览其他 AI 工具分类（Q-AI01–Q-AI14）
+      </h2>
+      <div class="flex flex-wrap gap-2">
+        {allAiCategories.map((cat) => (
+          <a
+            href={`/ai-tools/category/${cat.slug}/`}
+            class:list={[
+              'px-3 py-1.5 rounded-lg text-xs font-semibold no-underline transition-colors border',
+              cat.slug === category.slug
+                ? 'bg-[var(--brand-primary)] text-white border-[var(--brand-primary)]'
+                : 'bg-[var(--surface-background)] text-[var(--text-secondary)] border-[var(--border-color)] hover:bg-[var(--hover-surface)] hover:text-[var(--brand-primary)]',
+            ]}
+          >
+            {cat.id} {cat.name}
+          </a>
+        ))}
+      </div>
+    </section>
+  </div>
+</BaseLayout>

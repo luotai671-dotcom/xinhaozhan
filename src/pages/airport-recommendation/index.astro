@@ -1,0 +1,175 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumb from '@/components/navigation/Breadcrumb.astro';
+import BrandPromotion from '@/components/brand/BrandPromotion.astro';
+import BrandRanking from '@/components/brand/BrandRanking.astro';
+import BrandComparison from '@/components/brand/BrandComparison.astro';
+import CategorySectionList from '@/components/category/CategorySectionList.astro';
+import FaqAccordion from '@/components/content/FaqAccordion.astro';
+import sectionsData from '@/data/homepage-sections.json';
+import siteData from '@/data/site.json';
+import { getRankedBrands } from '@/utils/brands';
+
+const categorySections = sectionsData.filter((s) => s.categorySlug === 'airport-recommendation');
+const rankedBrands = getRankedBrands();
+const brandItemList = rankedBrands.map((b) => ({
+  position: b.rank,
+  name: b.name,
+  url: b.reviewUrl,
+}));
+
+const breadcrumbs = [
+  { name: '首页', url: '/' },
+  { name: '机场推荐', url: '/airport-recommendation/' },
+];
+
+const recommendationFaq = [
+  ...siteData.homepageFaq,
+  {
+    question: '为什么 23 家机场目前全部标注为「资料型评测 · 待实测」？',
+    answer: '机场信号站坚持实证原则。在尚未完成跨电信、联通、移动三网的真实测速与截图归档前，本站如实披露已核实的起步价格、线路标注、VLESS协议与优惠码资料，绝不编造虚假下载速率或延迟数字。',
+  },
+];
+---
+
+<BaseLayout
+  title="机场推荐指南与23家机场排行榜对比（2026） | 机场信号站"
+  description="机场信号站（jichangxhz.xyz）机场推荐核心频道：提供机场推荐标准、23家机场完整固定排行榜、价格对比、IEPL/IPLC线路解析、VLESS协议说明、场景选型建议与避坑指南。"
+  canonicalPath="/airport-recommendation/"
+  keywords={['机场推荐', '机场推荐指南', '23家机场排行榜', 'IEPL专线', 'IPLC专线', 'VLESS机场']}
+  breadcrumbs={breadcrumbs}
+  faqSchema={recommendationFaq}
+  itemListSchema={brandItemList}
+>
+  <div class="site-container py-6 sm:py-10">
+    <Breadcrumb items={breadcrumbs} />
+
+    <!-- 1. 机场推荐指南核心头图 -->
+    <section class="brand-hero text-white rounded-2xl p-6 sm:p-8 mb-8 border border-cyan-500/30 shadow-md">
+      <div class="action-button-group mb-3">
+        <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-cyan-500/20 text-cyan-200 border border-cyan-400/35">
+          核心频道 · 机场推荐
+        </span>
+        <span class="text-xs text-slate-300">
+          最后核实与更新时间：<time datetime="2026-12-12">2026-12-12</time>
+        </span>
+      </div>
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-white mt-0 mb-3">
+        2026 年机场推荐指南：标准、23 家完整对比与选型策略
+      </h1>
+      <p class="text-sm sm:text-base text-slate-200/90 max-w-3xl m-0 leading-relaxed">
+        本页系统整合「机场推荐」核心评估标准、全站收录的 23 家机场固定排行榜与独立测评入口、起步价格与线路协议对比、不同场景选型建议以及消费避坑清单，帮助您在控制试错成本的前提下理性筛选。
+      </p>
+      <p class="text-xs text-amber-300 mt-4 mb-0">
+        商业推广声明：本站部分链接含商业推广，通过链接注册可能为本站带来佣金（均标注 rel="nofollow sponsored noopener"）。
+      </p>
+    </section>
+
+    <BrandPromotion contextLabel="第1名主推品牌 · 机场推荐参考" />
+
+    <!-- 2. 机场推荐标准 -->
+    <section class="brand-card p-6 sm:p-8 mb-8">
+      <h2 class="text-xl sm:text-2xl font-bold text-[var(--text-primary)] mt-0 mb-4">
+        机场推荐核心评估标准
+      </h2>
+      <div class="responsive-card-grid-3">
+        <div class="p-4 rounded-xl bg-[var(--surface-background)] border border-[var(--border-color)]">
+          <h3 class="text-base font-bold text-[var(--text-primary)] mt-0 mb-2">1. 传输线路架构</h3>
+          <p class="text-xs sm:text-sm text-[var(--text-secondary)] m-0 leading-relaxed">
+            优先关注明确采用 IEPL、IPLC 专线或内网专线转发的服务架构，配合国内多线 BGP 入口可有效降低晚高峰公网拥塞影响。
+          </p>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+          <h3 class="text-base font-bold text-slate-900 mt-0 mb-2">2. 起步门槛与试错成本</h3>
+          <p class="text-xs sm:text-sm text-slate-600 m-0 leading-relaxed">
+            全站收录品牌起步价涵盖 8元/月 至 30元/月。首次体验强烈建议从最短月付周期起步，在本地宽带完成验证后再考虑续费。
+          </p>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+          <h3 class="text-base font-bold text-slate-900 mt-0 mb-2">3. 协议兼容与安全边界</h3>
+          <p class="text-xs sm:text-sm text-slate-600 m-0 leading-relaxed">
+            23 家收录品牌统一采用现代 VLESS 协议，支持 Clash Verge Rev、Sing-box、Shadowrocket 等开源/正版客户端规则分流。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 & 4 & 5. 23家完整排行榜、独立测评入口与价格对比 -->
+    <BrandRanking
+      title="23 家机场推荐完整排行榜与独立测评入口"
+      subtitle="完整展示全部 23 家品牌固定排名、起步价格、线路标注、VLESS协议、优惠码与独立测评页面链接。"
+    />
+    <BrandComparison />
+
+    <!-- 6 & 7. 线路资料分析与VLESS协议说明 -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-6 my-8">
+      <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm">
+        <h2 class="text-lg sm:text-xl font-bold text-slate-900 mt-0 mb-3">
+          线路资料分析（IEPL / IPLC / 内网专线）
+        </h2>
+        <ul class="space-y-2.5 text-sm text-slate-600 pl-5 m-0">
+          <li><strong>IEPL + 内网专线 / IEPL</strong>：二层以太网国际专线，具备低封装开销与弹性扩容特性，避开公网国际出口拥塞。</li>
+          <li><strong>IPLC 专线</strong>：点对点专用跨境物理/虚拟电路通道，端到端时延特征稳定，适合对长连接不断线要求较高的场景。</li>
+          <li><strong>未提供标注</strong>：公开资料未说明具体链路类型时（如第 16 名边缘节点），务必通过单月小额试用自行验证晚高峰表现。</li>
+        </ul>
+      </div>
+      <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm">
+        <h2 class="text-lg sm:text-xl font-bold text-slate-900 mt-0 mb-3">
+          VLESS 协议技术说明
+        </h2>
+        <p class="text-sm text-slate-600 leading-relaxed mt-0 mb-3">
+          全站收录的 23 家品牌均标注支持 <strong>VLESS</strong> 协议。VLESS 是现代无状态轻量代理协议，将安全加密交由外层 TLS 1.3 或 XTLS/Reality 机制处理，有效减少冗余运算开销。
+        </p>
+        <p class="text-sm text-slate-600 leading-relaxed m-0">
+          配合 Mihomo（Clash Verge Rev）、Sing-box 与 Shadowrocket 客户端的 Rule-Set 分流规则，可实现国内网站直连、海外请求按需代理。
+        </p>
+      </div>
+    </section>
+
+    <!-- 8 & 9. 不同使用场景建议与购买避坑指南 -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-6 my-8">
+      <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm">
+        <h2 class="text-lg sm:text-xl font-bold text-slate-900 mt-0 mb-3">
+          不同使用场景的选择建议
+        </h2>
+        <ul class="space-y-2 text-sm text-slate-600 pl-5 m-0">
+          <li><strong>低预算入门 / 备用测试</strong>：可优先关注 8元/月 起步的闪电鼠、大佬云、榴莲云、环球梯或 10元/月 的光年梯完成首月验证。</li>
+          <li><strong>常规办公与学习检索</strong>：15元–20元/月 区间（神行加速、云界线、极连云、光速云、速界、灵动云、暮光加速等）具备较丰富选择。</li>
+          <li><strong>中高门槛专线需求</strong>：24元–30元/月 区间建议在核实节点倍率、设备并发数与月付试用表现后再做长期决策。</li>
+        </ul>
+      </div>
+      <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm">
+        <h2 class="text-lg sm:text-xl font-bold text-slate-900 mt-0 mb-3">
+          机场购买避坑指南
+        </h2>
+        <ul class="space-y-2 text-sm text-slate-600 pl-5 m-0">
+          <li><strong>坚持月付试错</strong>：未在本地宽带完成 1–2 周晚高峰验证前，不要直接购买季付或年付。</li>
+          <li><strong>核对倍率与并发数</strong>：部分节点可能存在 1.5x–3x 流量倍率及设备同时在线数量限制。</li>
+          <li><strong>坚持开源客户端</strong>：仅从 GitHub 官方仓库或正规应用商店下载客户端，不运行来历不明的安装包。</li>
+          <li><strong>区分资料与实测</strong>：当前 23 家品牌均标注为「资料型评测 · 待实测」，请理性看待未实测指标。</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 11. 相关技术文章（Q1 & Q2 专题） -->
+    <section class="my-8">
+      <h2 class="text-xl sm:text-2xl font-bold text-slate-900 mb-4">
+        机场推荐相关深度指南与场景文章
+      </h2>
+      <CategorySectionList sections={categorySections} />
+    </section>
+
+    <!-- 10. 常见问题 -->
+    <FaqAccordion items={recommendationFaq} title="机场推荐常见问题 FAQ" />
+
+    <!-- 12. 资料来源与更新时间 -->
+    <section class="mt-10 bg-white border border-slate-200 rounded-2xl p-6 shadow-sm">
+      <h2 class="text-lg font-bold text-slate-900 mt-0 mb-3">资料来源与核实说明</h2>
+      <ul class="space-y-1.5 text-sm text-slate-600 pl-5 m-0">
+        <li>全站 23 家品牌基础资料库（最后核实时间：2026-12-12）：<code>src/data/services.json</code> 与 <code>src/data/ranking-order.json</code></li>
+        <li>VLESS 与 XTLS 开源协议规范：<a href="https://github.com/XTLS/Xray-core" target="_blank" rel="noopener noreferrer" class="text-sky-700 hover:underline">Xray-core GitHub</a></li>
+        <li>Mihomo / Clash Meta 规则文档：<a href="https://wiki.metacubex.one/" target="_blank" rel="noopener noreferrer" class="text-sky-700 hover:underline">wiki.metacubex.one</a></li>
+      </ul>
+    </section>
+  </div>
+</BaseLayout>

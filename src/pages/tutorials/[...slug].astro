@@ -1,0 +1,39 @@
+---
+import { getCollection, render } from 'astro:content';
+import ArticleLayout from '@/layouts/ArticleLayout.astro';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('tutorials');
+  return entries.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content, headings } = await render(entry);
+---
+
+<ArticleLayout
+  title={entry.data.title}
+  summary={entry.data.summary}
+  publishedAt={entry.data.publishedAt}
+  updatedAt={entry.data.updatedAt}
+  category={entry.data.category}
+  sectionId={entry.data.sectionId}
+  sectionTitle={entry.data.sectionTitle}
+  primaryKeyword={entry.data.primaryKeyword}
+  secondaryKeyword={entry.data.secondaryKeyword}
+  tertiaryKeyword={entry.data.tertiaryKeyword}
+  keywords={entry.data.keywords}
+  tag={entry.data.tag}
+  readTime={entry.data.readTime}
+  author={entry.data.author}
+  coverAlt={entry.data.coverAlt}
+  faq={entry.data.faq}
+  references={entry.data.references}
+  headings={headings}
+  canonicalPath={`/tutorials/${entry.id}/`}
+>
+  <Content />
+</ArticleLayout>

@@ -1,0 +1,44 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="页面未找到 (404) | 机场信号站"
+  description="抱歉，您访问的页面不存在或已迁移。请返回机场信号站首页或浏览核心频道。"
+  canonicalPath="/404/"
+  noindex={true}
+>
+  <div class="site-container py-16 sm:py-24">
+    <div class="max-w-xl mx-auto brand-card p-8 text-center">
+      <div class="inline-flex items-center justify-center px-3 py-1 rounded-full bg-amber-50 text-amber-700 border border-amber-200 text-xs font-bold mb-4">
+        HTTP 404 · 页面未找到
+      </div>
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-[var(--text-primary)] mt-0 mb-3">
+        当前信号路径不存在
+      </h1>
+      <p class="text-sm sm:text-base text-[var(--text-secondary)] mb-6 leading-relaxed">
+        您访问的链接可能已调整或输入有误，可以通过下方入口返回首页、查看机场推荐指南或使用全站搜索。
+      </p>
+      <div class="action-button-group justify-center">
+        <a
+          href="/"
+          class="brand-btn-primary px-5 py-2.5 rounded-xl text-sm font-semibold no-underline"
+        >
+          返回首页
+        </a>
+        <a
+          href="/airport-recommendation/"
+          class="px-5 py-2.5 rounded-xl bg-[var(--surface-background)] hover:bg-[var(--hover-surface)] text-[var(--text-primary)] border border-[var(--border-color)] text-sm font-semibold no-underline transition-colors"
+        >
+          机场推荐指南
+        </a>
+        <a
+          href="/#search"
+          class="px-5 py-2.5 rounded-xl border border-[var(--border-color)] hover:bg-[var(--hover-surface)] text-[var(--text-secondary)] text-sm font-semibold no-underline transition-colors"
+        >
+          站内搜索
+        </a>
+      </div>
+    </div>
+  </div>
+</BaseLayout>

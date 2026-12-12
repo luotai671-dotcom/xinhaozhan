@@ -1,0 +1,128 @@
+[
+  {
+    "keyword": "机场推荐",
+    "category": "核心频道",
+    "searchIntent": "综合选型：筛选稳定、高性价比的跨境代理方案",
+    "targetUrl": "/airport-recommendation/",
+    "contentStatus": "已发布",
+    "dataStatus": "编辑精选",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "keyword": "机场哪个好",
+    "category": "Q1 机场推荐指南",
+    "searchIntent": "决策对比：建立稳定性、线路与售后三维度评估标尺",
+    "targetUrl": "/articles/airport-recommendation-framework-2026/",
+    "contentStatus": "已发布",
+    "dataStatus": "编辑精选",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "keyword": "便宜机场推荐",
+    "category": "Q4 机场价格排行榜",
+    "searchIntent": "预算筛选：对比低起步月付套餐并规避超售陷阱",
+    "targetUrl": "/reviews/budget-airport-price-ranking/",
+    "contentStatus": "已发布",
+    "dataStatus": "编辑精选",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "keyword": "稳定机场推荐",
+    "category": "Q2 不同场景机场推荐",
+    "searchIntent": "高可用需求：远程办公、SSH与AI工具的低抖动线路选择",
+    "targetUrl": "/articles/airport-for-remote-work-and-ai/",
+    "contentStatus": "已发布",
+    "dataStatus": "编辑精选",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "keyword": "机场排行榜",
+    "category": "榜单中心",
+    "searchIntent": "横向比较：查看23家收录机场固定排名与核心参数",
+    "targetUrl": "/airport-ranking/",
+    "contentStatus": "已发布",
+    "dataStatus": "编辑精选",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "keyword": "机场测评",
+    "category": "测评档案",
+    "searchIntent": "品牌核验：查看23家机场独立资料型评测与优缺点分析",
+    "targetUrl": "/airport-reviews/",
+    "contentStatus": "已发布",
+    "dataStatus": "编辑精选",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "keyword": "IEPL机场",
+    "category": "Q9 IEPL与IPLC线路专题",
+    "searchIntent": "专线解析：理解二层以太网专线与国内多线BGP入口原理",
+    "targetUrl": "/articles/iepl-vs-iplc-technical-architecture/",
+    "contentStatus": "已发布",
+    "dataStatus": "待验证热门词",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "keyword": "IPLC机场",
+    "category": "Q3 机场排行榜",
+    "searchIntent": "专线对比：了解IPLC与IEPL专线机场定位及起步门槛",
+    "targetUrl": "/reviews/iepl-iplc-tier1-ranking-comparison/",
+    "contentStatus": "已发布",
+    "dataStatus": "待验证热门词",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "keyword": "机场优惠码",
+    "category": "Q8 机场优惠与成本分析",
+    "searchIntent": "省钱策略：核对官方可用优惠码与月付/季付试错节奏",
+    "targetUrl": "/articles/airport-discount-and-billing-cycle-strategy/",
+    "contentStatus": "已发布",
+    "dataStatus": "待验证热门词",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "keyword": "Clash配置",
+    "category": "Q13 客户端使用教程",
+    "searchIntent": "实操教程：Windows/macOS端Clash Verge Rev安装与订阅导入",
+    "targetUrl": "/tutorials/clash-verge-rev-setup-tutorial/",
+    "contentStatus": "已发布",
+    "dataStatus": "编辑精选",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "keyword": "AI工具推荐",
+    "category": "AI工具中心",
+    "searchIntent": "工具检索：按分类与平台筛选63款主流AI工具与教程",
+    "targetUrl": "/ai-tools/",
+    "contentStatus": "已发布",
+    "dataStatus": "编辑精选",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "keyword": "2027便宜机场推荐",
+    "category": "Q7 机场套餐价格",
+    "searchIntent": "长尾预算：了解8元–18元低门槛起步套餐结构与注意事项",
+    "targetUrl": "/articles/airport-pricing-tiers-overview-2026/",
+    "contentStatus": "已发布",
+    "dataStatus": "待验证热门词",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "keyword": "月付机场推荐",
+    "category": "Q17 机场购买避坑指南",
+    "searchIntent": "风险控制：坚持月付试错以规避年付超售或跑路风险",
+    "targetUrl": "/knowledge/top-10-airport-buying-pitfalls/",
+    "contentStatus": "已发布",
+    "dataStatus": "待验证热门词",
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "keyword": "适合新手的机场",
+    "category": "Q1 机场推荐指南",
+    "searchIntent": "入门路径：手把手完成从账号注册到客户端分流验证",
+    "targetUrl": "/articles/beginner-airport-selection-roadmap/",
+    "contentStatus": "已发布",
+    "dataStatus": "待验证热门词",
+    "updatedAt": "2026-12-12"
+  }
+]

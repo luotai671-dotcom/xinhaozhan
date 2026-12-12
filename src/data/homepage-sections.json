@@ -1,0 +1,762 @@
+[
+  {
+    "id": "01",
+    "title": "机场推荐指南",
+    "description": "系统梳理机场推荐的核心评估标准，从专线资质、晚高峰带宽冗余到售后工单响应，建立可量化的选型框架。",
+    "keywords": ["机场推荐", "稳定机场推荐", "机场选型标准"],
+    "categorySlug": "airport-recommendation",
+    "sectionUrl": "/airport-recommendation/#sec-01",
+    "viewAllUrl": "/airport-recommendation/",
+    "articles": [
+      {
+        "title": "2026年机场推荐核心评估框架：稳定性、线路与售后三维度",
+        "slug": "airport-recommendation-framework-2026",
+        "collection": "articles",
+        "url": "/articles/airport-recommendation-framework-2026/",
+        "summary": "从线路SLA、晚高峰吞吐与运维透明度三个维度建立可验证的机场筛选模型。",
+        "tag": "选型框架",
+        "readTime": "8 分钟"
+      },
+      {
+        "title": "新手首次挑选机场推荐必看：从试用到主力套餐的完整路径",
+        "slug": "beginner-airport-selection-roadmap",
+        "collection": "articles",
+        "url": "/articles/beginner-airport-selection-roadmap/",
+        "summary": "避免盲目跟风，手把手演示如何通过月付小额套餐完成真实网络环境压测。",
+        "tag": "新手指南",
+        "readTime": "6 分钟"
+      },
+      {
+        "title": "如何判断一家机场是否值得长期作为主力线路使用",
+        "slug": "how-to-evaluate-long-term-airport",
+        "collection": "articles",
+        "url": "/articles/how-to-evaluate-long-term-airport/",
+        "summary": "解析运营年限、节点更新频率、入口冗余与公告透明度等长期稳定性信号。",
+        "tag": "长期评估",
+        "readTime": "7 分钟"
+      }
+    ]
+  },
+  {
+    "id": "02",
+    "title": "不同场景机场推荐",
+    "description": "针对远程办公、AI科研工具、4K流媒体解锁与低延迟游戏加速等细分需求，匹配最优节点与协议组合。",
+    "keywords": ["场景机场推荐", "流媒体机场", "办公稳定机场"],
+    "categorySlug": "airport-recommendation",
+    "sectionUrl": "/airport-recommendation/#sec-02",
+    "viewAllUrl": "/airport-recommendation/",
+    "articles": [
+      {
+        "title": "远程办公与AI工具场景机场推荐：纯净IP与低丢包要求解析",
+        "slug": "airport-for-remote-work-and-ai",
+        "collection": "articles",
+        "url": "/articles/airport-for-remote-work-and-ai/",
+        "summary": "重点分析家宽/原生IP对海外SaaS平台与开发接口稳定性的决定性影响。",
+        "tag": "办公与AI",
+        "readTime": "7 分钟"
+      },
+      {
+        "title": "4K流媒体解锁场景机场推荐：原生节点与CDN调度策略",
+        "slug": "airport-for-4k-streaming-unlock",
+        "collection": "articles",
+        "url": "/articles/airport-for-4k-streaming-unlock/",
+        "summary": "拆解Netflix、Disney+、YouTube 4K缓冲机制与流媒体解锁稳定性测试方法。",
+        "tag": "流媒体",
+        "readTime": "6 分钟"
+      },
+      {
+        "title": "多设备家庭与移动出差场景：并发数、按量包与备用方案搭配",
+        "slug": "airport-for-multi-device-and-travel",
+        "collection": "articles",
+        "url": "/articles/airport-for-multi-device-and-travel/",
+        "summary": "对比主力月付机场与不限时按量备用机场的组合方案，兼顾成本与容灾能力。",
+        "tag": "多设备",
+        "readTime": "5 分钟"
+      }
+    ]
+  },
+  {
+    "id": "03",
+    "title": "机场排行榜",
+    "description": "基于多运营商网络环境下的晚高峰测速、节点在线率与路由稳定性数据，输出透明可查的综合排行榜。",
+    "keywords": ["机场排行榜", "好用的机场排名", "稳定机场榜单"],
+    "categorySlug": "airport-ranking",
+    "sectionUrl": "/airport-ranking/#sec-03",
+    "viewAllUrl": "/airport-ranking/",
+    "articles": [
+      {
+        "title": "2026年机场综合稳定性排行榜评分细则与权重说明",
+        "slug": "airport-stability-ranking-methodology",
+        "collection": "reviews",
+        "url": "/reviews/airport-stability-ranking-methodology/",
+        "summary": "公开综合榜单的评分公式：晚高峰可用率占40%、吞吐量占30%、路由延迟占30%。",
+        "tag": "评分标准",
+        "readTime": "7 分钟"
+      },
+      {
+        "title": "IEPL/IPLC专线机场第一梯队综合表现对比榜",
+        "slug": "iepl-iplc-tier1-ranking-comparison",
+        "collection": "reviews",
+        "url": "/reviews/iepl-iplc-tier1-ranking-comparison/",
+        "summary": "横向对比主流专线机场在电信、联通、移动三网环境下的延迟与抖动表现。",
+        "tag": "专线榜单",
+        "readTime": "9 分钟"
+      },
+      {
+        "title": "晚高峰抗拥堵机场表现榜：20:00-23:00 实测数据汇总",
+        "slug": "peak-hour-anti-congestion-ranking",
+        "collection": "reviews",
+        "url": "/reviews/peak-hour-anti-congestion-ranking/",
+        "summary": "聚焦晚高峰时段国际出口拥堵问题，评估BGP入口冗余与带宽扩容能力。",
+        "tag": "晚高峰榜",
+        "readTime": "8 分钟"
+      }
+    ]
+  },
+  {
+    "id": "04",
+    "title": "机场价格排行榜",
+    "description": "按每100GB真实成本、月付门槛与年付折扣率进行横向排序，识别高性价比机场与虚标流量陷阱。",
+    "keywords": ["机场价格排行榜", "高性价比机场", "便宜机场排行"],
+    "categorySlug": "airport-ranking",
+    "sectionUrl": "/airport-ranking/#sec-04",
+    "viewAllUrl": "/airport-ranking/",
+    "articles": [
+      {
+        "title": "百元内高性价比机场价格排行榜：月付15-35元档位横评",
+        "slug": "budget-airport-price-ranking",
+        "collection": "reviews",
+        "url": "/reviews/budget-airport-price-ranking/",
+        "summary": "聚焦主流平价档位，计算单位GB成本与实际可用节点倍率后的真实性价比。",
+        "tag": "平价榜",
+        "readTime": "7 分钟"
+      },
+      {
+        "title": "高端专线机场价格与服务价值排行榜：贵在哪里？",
+        "slug": "premium-airport-value-ranking",
+        "collection": "reviews",
+        "url": "/reviews/premium-airport-value-ranking/",
+        "summary": "分析50-120元/月高端专线机场在SLA保障、原生IP与冷门地区节点上的溢价逻辑。",
+        "tag": "高端榜",
+        "readTime": "8 分钟"
+      },
+      {
+        "title": "按量付费不限时机场价格榜：低频备用用户的最优解",
+        "slug": "pay-as-you-go-airport-ranking",
+        "collection": "reviews",
+        "url": "/reviews/pay-as-you-go-airport-ranking/",
+        "summary": "盘点不限制使用周期的按量流量包计费模式，适合作为第二备用线路。",
+        "tag": "按量榜",
+        "readTime": "6 分钟"
+      }
+    ]
+  },
+  {
+    "id": "05",
+    "title": "机场品牌测评",
+    "description": "从品牌背景、节点规模、入口架构与用户口碑四个维度对主流机场品牌进行标准化建档与客观测评。",
+    "keywords": ["机场品牌测评", "机场评测", "机场口碑"],
+    "categorySlug": "airport-reviews",
+    "sectionUrl": "/airport-reviews/#sec-05",
+    "viewAllUrl": "/airport-reviews/",
+    "articles": [
+      {
+        "title": "机场品牌评测模板详解：我们如何核验节点真实性与入口类型",
+        "slug": "airport-brand-review-template",
+        "collection": "reviews",
+        "url": "/reviews/airport-brand-review-template/",
+        "summary": "介绍ASN查询、BGP路由追踪与IP纯净度检测等品牌测评基础工具链。",
+        "tag": "测评规范",
+        "readTime": "7 分钟"
+      },
+      {
+        "title": "老牌专线机场品牌运维特征分析：为何能稳定运行三年以上",
+        "slug": "veteran-airport-brand-characteristics",
+        "collection": "reviews",
+        "url": "/reviews/veteran-airport-brand-characteristics/",
+        "summary": "总结长寿机场在定价克制、风控合规、多域名容灾与客服体系上的共性。",
+        "tag": "品牌观察",
+        "readTime": "6 分钟"
+      },
+      {
+        "title": "新兴高性价比机场品牌观察：技术架构与潜在风险评估",
+        "slug": "emerging-airport-brands-risk-review",
+        "collection": "reviews",
+        "url": "/reviews/emerging-airport-brands-risk-review/",
+        "summary": "剖析新锐机场在Hysteria2等新协议普及上的优势，以及资金链与跑路风险边界。",
+        "tag": "新锐测评",
+        "readTime": "7 分钟"
+      }
+    ]
+  },
+  {
+    "id": "06",
+    "title": "机场深度评测",
+    "description": "覆盖单线程/多线程测速、TCPing延迟分布、流媒体解锁矩阵与24小时连续丢包监测的深度实测。",
+    "keywords": ["机场深度评测", "机场测速报告", "流媒体解锁实测"],
+    "categorySlug": "airport-reviews",
+    "sectionUrl": "/airport-reviews/#sec-06",
+    "viewAllUrl": "/airport-reviews/",
+    "articles": [
+      {
+        "title": "电信/联通/移动三网跨地区机场深度评测方法论",
+        "slug": "three-isp-deep-benchmark-methodology",
+        "collection": "reviews",
+        "url": "/reviews/three-isp-deep-benchmark-methodology/",
+        "summary": "为什么同一家机场在电信与移动宽带上体验截然不同？三网测试标准全解析。",
+        "tag": "三网实测",
+        "readTime": "8 分钟"
+      },
+      {
+        "title": "单线程下载与YouTube 4K码率实测：看清带宽限制真相",
+        "slug": "single-thread-and-youtube-4k-benchmark",
+        "collection": "reviews",
+        "url": "/reviews/single-thread-and-youtube-4k-benchmark/",
+        "summary": "揭秘多线程跑满千兆但单线程拉跨的现象，提供更贴近真实浏览的测速指标。",
+        "tag": "吞吐测试",
+        "readTime": "6 分钟"
+      },
+      {
+        "title": "流媒体与AI平台解锁深度评测：家宽IP与机房IP差异实录",
+        "slug": "streaming-and-ai-unlock-deep-review",
+        "collection": "reviews",
+        "url": "/reviews/streaming-and-ai-unlock-deep-review/",
+        "summary": "实测不同IP类型在流媒体风控与高频验证码触发率上的显著差异。",
+        "tag": "IP质量",
+        "readTime": "7 分钟"
+      }
+    ]
+  },
+  {
+    "id": "07",
+    "title": "机场套餐价格",
+    "description": "全面梳理月付、季付、年付及定制企业套餐的定价结构，帮助用户根据月均流量精准匹配档位。",
+    "keywords": ["机场套餐价格", "机场月付套餐", "流量档位选择"],
+    "categorySlug": "airport-pricing",
+    "sectionUrl": "/airport-pricing/#sec-07",
+    "viewAllUrl": "/airport-pricing/",
+    "articles": [
+      {
+        "title": "2026年机场套餐价格全景图：10元到100元档位能买到什么配置",
+        "slug": "airport-pricing-tiers-overview-2026",
+        "collection": "articles",
+        "url": "/articles/airport-pricing-tiers-overview-2026/",
+        "summary": "按价格区间拆解线路成本构成，解释为什么低于成本价的专线套餐不可持续。",
+        "tag": "定价全景",
+        "readTime": "7 分钟"
+      },
+      {
+        "title": "月流量需求估算指南：100GB、200GB还是500GB才够用？",
+        "slug": "monthly-traffic-estimation-guide",
+        "collection": "articles",
+        "url": "/articles/monthly-traffic-estimation-guide/",
+        "summary": "统计网页办公、4K视频、云端同步与节点倍率对实际流量消耗的影响。",
+        "tag": "流量规划",
+        "readTime": "5 分钟"
+      },
+      {
+        "title": "节点倍率机制详解：为什么0.5x和3x节点会让套餐流量差6倍",
+        "slug": "node-multiplier-pricing-explained",
+        "collection": "articles",
+        "url": "/articles/node-multiplier-pricing-explained/",
+        "summary": "看懂机场面板中的倍率标识，避免因误用高倍率专线节点导致流量提前耗尽。",
+        "tag": "倍率机制",
+        "readTime": "5 分钟"
+      }
+    ]
+  },
+  {
+    "id": "08",
+    "title": "机场优惠与成本分析",
+    "description": "剖析节点成本、专线带宽采购价格与促销折扣逻辑，教你识别真实优惠码与低价超售陷阱。",
+    "keywords": ["机场优惠", "机场成本分析", "机场优惠码"],
+    "categorySlug": "airport-pricing",
+    "sectionUrl": "/airport-pricing/#sec-08",
+    "viewAllUrl": "/airport-pricing/",
+    "articles": [
+      {
+        "title": "一条IEPL专线机场的真实运维成本是多少？",
+        "slug": "true-cost-of-iepl-airport-operation",
+        "collection": "articles",
+        "url": "/articles/true-cost-of-iepl-airport-operation/",
+        "summary": "从国内BGP入口、跨境专线租赁费到落地VPS带宽，拆解机场定价底线。",
+        "tag": "成本拆解",
+        "readTime": "8 分钟"
+      },
+      {
+        "title": "机场季付、年付折扣与优惠码使用策略：如何降低试错成本",
+        "slug": "airport-discount-and-billing-cycle-strategy",
+        "collection": "articles",
+        "url": "/articles/airport-discount-and-billing-cycle-strategy/",
+        "summary": "制定科学的续费节奏：月付验证、季付过渡、节假日活动节点锁定长期折扣。",
+        "tag": "省钱策略",
+        "readTime": "6 分钟"
+      },
+      {
+        "title": "警惕“一元机场”与“永久不限流量”背后的超售经济学",
+        "slug": "overselling-economics-of-ultra-cheap-airports",
+        "collection": "articles",
+        "url": "/articles/overselling-economics-of-ultra-cheap-airports/",
+        "summary": "分析超低价机场如何通过极高复用率与低质公网中转维持运转，以及其脆弱性。",
+        "tag": "超售警示",
+        "readTime": "6 分钟"
+      }
+    ]
+  },
+  {
+    "id": "09",
+    "title": "IEPL与IPLC线路专题",
+    "description": "深入解读 IEPL、IPLC、AIA、BGP 中转与直连线路的网络拓扑差异，理解专线低延迟的底层原因。",
+    "keywords": ["IEPL专线", "IPLC专线", "BGP中转线路"],
+    "categorySlug": "airport-technology",
+    "sectionUrl": "/airport-technology/#sec-09",
+    "viewAllUrl": "/airport-technology/",
+    "articles": [
+      {
+        "title": "IEPL与IPLC专线技术原理对比：二层以太网与传统专线的演进",
+        "slug": "iepl-vs-iplc-technical-architecture",
+        "collection": "articles",
+        "url": "/articles/iepl-vs-iplc-technical-architecture/",
+        "summary": "从OSI模型层级、封装开销与运营商传输网角度，讲透IEPL与IPLC的核心区别。",
+        "tag": "专线原理",
+        "readTime": "8 分钟"
+      },
+      {
+        "title": "直连、普通中转、BGP多线与IEPL专线延迟与丢包全对比",
+        "slug": "direct-vs-relay-vs-bgp-vs-iepl",
+        "collection": "articles",
+        "url": "/articles/direct-vs-relay-vs-bgp-vs-iepl/",
+        "summary": "通过典型路由跳数与晚高峰丢包曲线，直观展示四代传输架构的体验鸿沟。",
+        "tag": "架构演进",
+        "readTime": "7 分钟"
+      },
+      {
+        "title": "为什么专线机场仍可能受本地入口波动影响？国内BGP入口解析",
+        "slug": "why-domestic-bgp-entry-matters-for-iepl",
+        "collection": "articles",
+        "url": "/articles/why-domestic-bgp-entry-matters-for-iepl/",
+        "summary": "专线只负责跨境段，用户到入口服务器的“最后一公里”同样决定连接体验。",
+        "tag": "入口优化",
+        "readTime": "6 分钟"
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "title": "机场协议与网络技术",
+    "description": "全面解析 Shadowsocks、Trojan、VLESS Reality 与 Hysteria2 等主流代理协议的加密、伪装与性能特性。",
+    "keywords": ["机场协议", "VLESS Reality", "Hysteria2", "Trojan"],
+    "categorySlug": "airport-technology",
+    "sectionUrl": "/airport-technology/#sec-10",
+    "viewAllUrl": "/airport-technology/",
+    "articles": [
+      {
+        "title": "2026主流代理协议对比：Shadowsocks、Trojan、VLESS与Hysteria2",
+        "slug": "proxy-protocols-comparison-2026",
+        "collection": "articles",
+        "url": "/articles/proxy-protocols-comparison-2026/",
+        "summary": "从握手延迟、TLS指纹抗特征识别、移动端耗电与UDP支持度全面对比主流协议。",
+        "tag": "协议横评",
+        "readTime": "9 分钟"
+      },
+      {
+        "title": "QUIC与Hysteria2协议在弱网高丢包环境下的加速原理",
+        "slug": "quic-and-hysteria2-weak-network-acceleration",
+        "collection": "articles",
+        "url": "/articles/quic-and-hysteria2-weak-network-acceleration/",
+        "summary": "解析基于UDP的拥塞控制算法如何克服TCP队头阻塞，以及运营商UDP QoS限制。",
+        "tag": "UDP加速",
+        "readTime": "7 分钟"
+      },
+      {
+        "title": "XTLS与Reality无证书TLS伪装技术浅析",
+        "slug": "xtls-and-reality-protocol-overview",
+        "collection": "articles",
+        "url": "/articles/xtls-and-reality-protocol-overview/",
+        "summary": "了解Reality如何消除服务端TLS指纹特征，减少中间人探测风险。",
+        "tag": "协议安全",
+        "readTime": "7 分钟"
+      }
+    ]
+  },
+  {
+    "id": "11",
+    "title": "机场测速指南",
+    "description": "提供标准化的测速工具使用教程与指标解读，教你辨别虚假测速图，建立自己的节点测速工作流。",
+    "keywords": ["机场测速指南", "Speedtest测速", "延迟测试"],
+    "categorySlug": "airport-technology",
+    "sectionUrl": "/airport-technology/#sec-11",
+    "viewAllUrl": "/airport-technology/",
+    "articles": [
+      {
+        "title": "科学测速指南：为什么面板延迟低不代表实际网页打开快",
+        "slug": "scientific-airport-speedtest-guide",
+        "collection": "articles",
+        "url": "/articles/scientific-airport-speedtest-guide/",
+        "summary": "区分ICMP Ping、TCPing与HTTP URL-Test的本质差异，避免被表面延迟误导。",
+        "tag": "测速原理",
+        "readTime": "6 分钟"
+      },
+      {
+        "title": "使用Cloudflare Speedtest与Fast.com评估节点真实可用带宽",
+        "slug": "cloudflare-speedtest-and-fast-benchmark",
+        "collection": "articles",
+        "url": "/articles/cloudflare-speedtest-and-fast-benchmark/",
+        "summary": "通过多工具交叉验证下载速率、上传速率、抖动与空闲/负载延迟。",
+        "tag": "实操工具",
+        "readTime": "6 分钟"
+      },
+      {
+        "title": "流媒体解锁与IP欺诈度检测常用工具汇总",
+        "slug": "streaming-unlock-and-ip-fraud-check-tools",
+        "collection": "articles",
+        "url": "/articles/streaming-unlock-and-ip-fraud-check-tools/",
+        "summary": "介绍IPinfo、Ping0及开源解锁检测脚本，快速定位节点落地IP质量。",
+        "tag": "IP检测",
+        "readTime": "5 分钟"
+      }
+    ]
+  },
+  {
+    "id": "12",
+    "title": "机场稳定性分析",
+    "description": "从路由抖动、DNS解析延迟、节点负载均衡与故障切换机制出发，深入剖析影响长期稳定性的核心因素。",
+    "keywords": ["机场稳定性分析", "路由抖动", "故障切换"],
+    "categorySlug": "airport-technology",
+    "sectionUrl": "/airport-technology/#sec-12",
+    "viewAllUrl": "/airport-technology/",
+    "articles": [
+      {
+        "title": "什么导致机场在晚高峰断流？从入口拥堵到落地机超载全链路排查",
+        "slug": "peak-hour-disconnection-root-cause-analysis",
+        "collection": "articles",
+        "url": "/articles/peak-hour-disconnection-root-cause-analysis/",
+        "summary": "逐段排查本地Wi-Fi、运营商国际出口、中转服务器与落地机CPU瓶颈。",
+        "tag": "故障排查",
+        "readTime": "8 分钟"
+      },
+      {
+        "title": "客户端自动故障转移（Fallback）与负载均衡组配置实践",
+        "slug": "client-fallback-and-load-balance-practice",
+        "collection": "articles",
+        "url": "/articles/client-fallback-and-load-balance-practice/",
+        "summary": "利用Mihomo内核的url-test与fallback策略组，实现无感秒级节点切换。",
+        "tag": "高可用",
+        "readTime": "7 分钟"
+      },
+      {
+        "title": "DNS解析优化与Fake-IP模式如何提升网页首屏响应速度",
+        "slug": "dns-optimization-and-fake-ip-mode",
+        "collection": "articles",
+        "url": "/articles/dns-optimization-and-fake-ip-mode/",
+        "summary": "解析Redir-Host与Fake-IP的工作原理，减少本地DNS往返延迟与污染问题。",
+        "tag": "DNS优化",
+        "readTime": "6 分钟"
+      }
+    ]
+  },
+  {
+    "id": "13",
+    "title": "客户端使用教程",
+    "description": "精选开源可信的代理客户端，提供 Clash Verge Rev、Mihomo Party 与 Sing-box 的下载安装与分流规则教程。",
+    "keywords": ["客户端使用教程", "Clash Verge", "Sing-box"],
+    "categorySlug": "airport-tutorials",
+    "sectionUrl": "/airport-tutorials/#sec-13",
+    "viewAllUrl": "/airport-tutorials/",
+    "articles": [
+      {
+        "title": "Clash Verge Rev 完整安装与订阅导入教程（Windows / macOS）",
+        "slug": "clash-verge-rev-setup-tutorial",
+        "collection": "tutorials",
+        "url": "/tutorials/clash-verge-rev-setup-tutorial/",
+        "summary": "从GitHub官方源下载安装、开启TUN虚拟网卡模式到配置自启动的完整步骤。",
+        "tag": "桌面客户端",
+        "readTime": "7 分钟"
+      },
+      {
+        "title": "Sing-box 通用内核入门：轻量高并发规则分流配置指南",
+        "slug": "sing-box-beginner-configuration-guide",
+        "collection": "tutorials",
+        "url": "/tutorials/sing-box-beginner-configuration-guide/",
+        "summary": "介绍新一代通用代理平台Sing-box的配置文件结构与多协议兼容优势。",
+        "tag": "内核教程",
+        "readTime": "8 分钟"
+      },
+      {
+        "title": "如何编写与订阅国内外分流规则（Rule-Set），避免国内网站走代理",
+        "slug": "proxy-routing-rule-set-tutorial",
+        "collection": "tutorials",
+        "url": "/tutorials/proxy-routing-rule-set-tutorial/",
+        "summary": "详解GeoIP、GeoSite与Rule-Provider的匹配顺序，确保国内直连低延迟。",
+        "tag": "分流规则",
+        "readTime": "7 分钟"
+      }
+    ]
+  },
+  {
+    "id": "14",
+    "title": "手机与电脑配置教程",
+    "description": "覆盖 iOS Shadowrocket、Android Clash Meta、Windows 系统代理与 macOS 增强模式的跨平台配置指南。",
+    "keywords": ["手机配置教程", "Shadowrocket教程", "电脑代理配置"],
+    "categorySlug": "airport-tutorials",
+    "sectionUrl": "/airport-tutorials/#sec-14",
+    "viewAllUrl": "/airport-tutorials/",
+    "articles": [
+      {
+        "title": "iOS Shadowrocket（小火箭）从零配置与按场景分流教程",
+        "slug": "ios-shadowrocket-setup-tutorial",
+        "collection": "tutorials",
+        "url": "/tutorials/ios-shadowrocket-setup-tutorial/",
+        "summary": "涵盖订阅添加、自动更新、连通性测试方式选择以及常用分流模块配置。",
+        "tag": "iOS教程",
+        "readTime": "6 分钟"
+      },
+      {
+        "title": "Android Clash Meta（Mihomo）手机端安装与省电优化指南",
+        "slug": "android-clash-meta-setup-guide",
+        "collection": "tutorials",
+        "url": "/tutorials/android-clash-meta-setup-guide/",
+        "summary": "讲解安卓端分应用代理（绕过国内银行与本地App）以及后台保活设置。",
+        "tag": "Android教程",
+        "readTime": "6 分钟"
+      },
+      {
+        "title": "Windows 与 macOS 系统代理 vs TUN 模式：何时该开启全局虚拟网卡",
+        "slug": "system-proxy-vs-tun-mode-guide",
+        "collection": "tutorials",
+        "url": "/tutorials/system-proxy-vs-tun-mode-guide/",
+        "summary": "解决终端命令行、桌面软件与游戏客户端不走系统代理的常见痛点。",
+        "tag": "桌面进阶",
+        "readTime": "6 分钟"
+      }
+    ]
+  },
+  {
+    "id": "15",
+    "title": "机场技术知识百科",
+    "description": "用通俗易懂的语言科普订阅链接机制、节点负载均衡、中转服务器与机场面板的工作原理。",
+    "keywords": ["机场技术百科", "机场工作原理", "订阅链接原理"],
+    "categorySlug": "airport-knowledge",
+    "sectionUrl": "/airport-knowledge/#sec-15",
+    "viewAllUrl": "/airport-knowledge/",
+    "articles": [
+      {
+        "title": "什么是“机场”与“节点”？网络代理服务基础架构科普",
+        "slug": "what-is-airport-proxy-architecture",
+        "collection": "knowledge",
+        "url": "/knowledge/what-is-airport-proxy-architecture/",
+        "summary": "从客户端、订阅服务器、国内入口中转到海外落地VPS的完整数据链路图解。",
+        "tag": "基础科普",
+        "readTime": "6 分钟"
+      },
+      {
+        "title": "机场订阅链接（Subscription）是如何自动下发与更新节点配置的",
+        "slug": "how-airport-subscription-links-work",
+        "collection": "knowledge",
+        "url": "/knowledge/how-airport-subscription-links-work/",
+        "summary": "解析Base64订阅、Clash YAML订阅与User-Agent适配响应头的工作机制。",
+        "tag": "订阅机制",
+        "readTime": "5 分钟"
+      },
+      {
+        "title": "机场审计规则是什么？为什么部分端口与BT下载会被限制",
+        "slug": "airport-audit-rules-explained",
+        "collection": "knowledge",
+        "url": "/knowledge/airport-audit-rules-explained/",
+        "summary": "理解机场为防止落地IP被版权投诉或邮件封禁而设置的SMTP与P2P审计策略。",
+        "tag": "运维规则",
+        "readTime": "5 分钟"
+      }
+    ]
+  },
+  {
+    "id": "16",
+    "title": "网络代理术语大全",
+    "description": "系统收录 BGP、Anycast、ASN、RTT、TUN、SOCKS5、原生 IP 与家宽等高频专业术语词典。",
+    "keywords": ["网络代理术语", "BGP含义", "原生IP解释"],
+    "categorySlug": "airport-knowledge",
+    "sectionUrl": "/airport-knowledge/#sec-16",
+    "viewAllUrl": "/airport-knowledge/",
+    "articles": [
+      {
+        "title": "线路与网络基础设施术语：BGP、CN2 GIA、IEPL、IPLC、Anycast 全解",
+        "slug": "network-infrastructure-glossary",
+        "collection": "knowledge",
+        "url": "/knowledge/network-infrastructure-glossary/",
+        "summary": "一文读懂机场宣传页中最常见的跨境传输与运营商线路缩写名词。",
+        "tag": "线路术语",
+        "readTime": "8 分钟"
+      },
+      {
+        "title": "IP质量与风控术语：原生IP、广播IP、家宽住宅IP与ASN详解",
+        "slug": "ip-quality-and-asn-glossary",
+        "collection": "knowledge",
+        "url": "/knowledge/ip-quality-and-asn-glossary/",
+        "summary": "厘清IP归属地、注册广播与住宅ISP属性对流媒体和账号风控的实际意义。",
+        "tag": "IP术语",
+        "readTime": "7 分钟"
+      },
+      {
+        "title": "代理客户端核心术语：SOCKS5、HTTP代理、TUN、Fake-IP与分流规则",
+        "slug": "proxy-client-core-glossary",
+        "collection": "knowledge",
+        "url": "/knowledge/proxy-client-core-glossary/",
+        "summary": "掌握客户端设置界面中的每个技术开关，告别盲目勾选。",
+        "tag": "客户端术语",
+        "readTime": "6 分钟"
+      }
+    ]
+  },
+  {
+    "id": "17",
+    "title": "机场购买避坑指南",
+    "description": "总结虚假宣传、跑路前兆、假冒官网、强制年付与恶意修改客户端等常见消费陷阱与识别清单。",
+    "keywords": ["机场购买避坑指南", "机场防跑路", "假冒机场识别"],
+    "categorySlug": "airport-knowledge",
+    "sectionUrl": "/airport-knowledge/#sec-17",
+    "viewAllUrl": "/airport-knowledge/",
+    "articles": [
+      {
+        "title": "机场购买十大避坑清单：如何识别虚假专线与超低价跑路盘",
+        "slug": "top-10-airport-buying-pitfalls",
+        "collection": "knowledge",
+        "url": "/knowledge/top-10-airport-buying-pitfalls/",
+        "summary": "总结“永久套餐”“全员IEPL仅售5元”“大额充值返现”等高危信号特征。",
+        "tag": "避坑清单",
+        "readTime": "8 分钟"
+      },
+      {
+        "title": "如何核验机场官网真伪，防范仿冒钓鱼网站与恶意客户端",
+        "slug": "how-to-verify-official-airport-domain",
+        "collection": "knowledge",
+        "url": "/knowledge/how-to-verify-official-airport-domain/",
+        "summary": "警惕搜索引擎竞价广告中的高仿站与篡改版安装包，坚持使用开源官方客户端。",
+        "tag": "安全核验",
+        "readTime": "6 分钟"
+      },
+      {
+        "title": "机场跑路前的常见征兆与用户自保止损策略",
+        "slug": "early-warning-signs-of-airport-exit-scam",
+        "collection": "knowledge",
+        "url": "/knowledge/early-warning-signs-of-airport-exit-scam/",
+        "summary": "观察工单停摆、节点大面积离线却突然推出超低价年付促销等异常信号。",
+        "tag": "风险识别",
+        "readTime": "6 分钟"
+      }
+    ]
+  },
+  {
+    "id": "18",
+    "title": "网络隐私与安全",
+    "description": "关注代理使用过程中的 DNS 泄漏、WebRTC 暴露、订阅链接保护与账号密码隔离等安全实践。",
+    "keywords": ["网络隐私与安全", "DNS防泄漏", "WebRTC防护"],
+    "categorySlug": "airport-knowledge",
+    "sectionUrl": "/airport-knowledge/#sec-18",
+    "viewAllUrl": "/airport-knowledge/",
+    "articles": [
+      {
+        "title": "什么是DNS泄漏与WebRTC泄漏？代理环境下的隐私检测与修复",
+        "slug": "dns-and-webrtc-leak-prevention",
+        "collection": "knowledge",
+        "url": "/knowledge/dns-and-webrtc-leak-prevention/",
+        "summary": "解释为什么开启了代理依然可能暴露真实本地DNS或内网IP，并提供排查方法。",
+        "tag": "泄漏防护",
+        "readTime": "7 分钟"
+      },
+      {
+        "title": "为什么绝不要使用机场面板注册时的常用邮箱和密码组合",
+        "slug": "airport-account-credential-isolation",
+        "collection": "knowledge",
+        "url": "/knowledge/airport-account-credential-isolation/",
+        "summary": "建立独立密码与别名邮箱习惯，防范第三方订阅面板数据库泄漏带来的连锁风险。",
+        "tag": "账号安全",
+        "readTime": "5 分钟"
+      },
+      {
+        "title": "订阅链接泄漏的后果及重置订阅Token的正确操作",
+        "slug": "subscription-link-leak-and-token-reset",
+        "collection": "knowledge",
+        "url": "/knowledge/subscription-link-leak-and-token-reset/",
+        "summary": "订阅链接等同于节点钥匙，切勿在公开论坛截图或使用来历不明的在线订阅转换。",
+        "tag": "订阅安全",
+        "readTime": "5 分钟"
+      }
+    ]
+  },
+  {
+    "id": "19",
+    "title": "VPN与机场对比",
+    "description": "从底层协议、分流灵活性、多设备兼容与跨境穿透能力出发，客观对比传统商业 VPN 与专业机场。",
+    "keywords": ["VPN与机场对比", "VPN和机场区别", "分流代理"],
+    "categorySlug": "vpn-guide",
+    "sectionUrl": "/vpn-guide/#sec-19",
+    "viewAllUrl": "/vpn-guide/",
+    "articles": [
+      {
+        "title": "传统商业VPN与现代机场深度对比：架构、速度与分流体验差异",
+        "slug": "commercial-vpn-vs-airport-proxy",
+        "collection": "knowledge",
+        "url": "/knowledge/commercial-vpn-vs-airport-proxy/",
+        "summary": "从OpenVPN/WireGuard全局隧道到规则分流代理，全面比较两类工具的适用边界。",
+        "tag": "核心对比",
+        "readTime": "8 分钟"
+      },
+      {
+        "title": "为什么多数国内跨境办公用户更倾向选择分流机场而非传统VPN",
+        "slug": "why-split-tunnel-airport-fits-cross-border-work",
+        "collection": "knowledge",
+        "url": "/knowledge/why-split-tunnel-airport-fits-cross-border-work/",
+        "summary": "分析国内网站直连不降速、晚高峰专线抗干扰以及多节点毫秒级切换的优势。",
+        "tag": "场景分析",
+        "readTime": "6 分钟"
+      },
+      {
+        "title": "哪些场景下传统商业VPN依然具有不可替代的价值",
+        "slug": "when-traditional-vpn-is-still-needed",
+        "collection": "knowledge",
+        "url": "/knowledge/when-traditional-vpn-is-still-needed/",
+        "summary": "探讨海外合规审计、公共Wi-Fi全局加密与企业内网组网中商业VPN的优势。",
+        "tag": "VPN优势",
+        "readTime": "6 分钟"
+      }
+    ]
+  },
+  {
+    "id": "20",
+    "title": "VPN产品与使用指南",
+    "description": "介绍主流开源及商业 VPN 协议（WireGuard、OpenVPN、Tailscale）的合规部署与安全使用规范。",
+    "keywords": ["VPN产品指南", "WireGuard教程", "企业VPN"],
+    "categorySlug": "vpn-guide",
+    "sectionUrl": "/vpn-guide/#sec-20",
+    "viewAllUrl": "/vpn-guide/",
+    "articles": [
+      {
+        "title": "WireGuard 协议原理与跨平台轻量组网使用指南",
+        "slug": "wireguard-protocol-and-networking-guide",
+        "collection": "knowledge",
+        "url": "/knowledge/wireguard-protocol-and-networking-guide/",
+        "summary": "剖析现代内核级VPN协议WireGuard的极简加密设计与低功耗移动漫游特性。",
+        "tag": "WireGuard",
+        "readTime": "7 分钟"
+      },
+      {
+        "title": "海外商业VPN选型参考：无日志审计、Kill Switch与多跳节点解读",
+        "slug": "overseas-commercial-vpn-selection-guide",
+        "collection": "knowledge",
+        "url": "/knowledge/overseas-commercial-vpn-selection-guide/",
+        "summary": "看懂商业VPN评测中的独立安全审计报告、RAM服务器与断网保护开关。",
+        "tag": "选型参考",
+        "readTime": "6 分钟"
+      },
+      {
+        "title": "Tailscale 与 ZeroTier：个人与小团队异地安全组网实战",
+        "slug": "tailscale-and-zerotier-mesh-vpn-guide",
+        "collection": "knowledge",
+        "url": "/knowledge/tailscale-and-zerotier-mesh-vpn-guide/",
+        "summary": "介绍基于WireGuard的Mesh组网工具，实现NAS、办公电脑与云服务器的点对点互联。",
+        "tag": "组网实战",
+        "readTime": "7 分钟"
+      }
+    ]
+  }
+]

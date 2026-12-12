@@ -1,0 +1,43 @@
+---
+export interface RelatedArticleItem {
+  title: string;
+  url: string;
+  summary: string;
+  tag: string;
+  readTime: string;
+}
+
+export interface Props {
+  articles: RelatedArticleItem[];
+  title?: string;
+}
+
+const { articles, title = '相关文章' } = Astro.props;
+---
+
+{articles.length > 0 && (
+  <section class="mt-10 pt-8 border-t border-[var(--border-color)]">
+    <h2 class="text-xl font-bold text-[var(--text-primary)] mb-4">{title}</h2>
+    <div class="responsive-card-grid-3">
+      {articles.map((article) => (
+        <a
+          href={article.url}
+          class="brand-card flex flex-col justify-between p-4 no-underline safe-text-wrap"
+        >
+          <div>
+            <span class="inline-block px-2 py-0.5 text-xs font-medium rounded-md bg-[var(--active-surface)] text-[var(--brand-primary)] mb-2">
+              {article.tag}
+            </span>
+            <h3 class="text-sm sm:text-base font-bold text-[var(--text-primary)] mt-0 mb-2 leading-snug">
+              {article.title}
+            </h3>
+            <p class="text-xs text-[var(--text-secondary)] mt-0 mb-3 leading-relaxed">
+              {article.summary}
+            </p>
+          </div>
+          <span class="text-xs font-medium text-[var(--brand-primary)]">阅读全文 · {article.readTime} →</span>
+        </a>
+      ))}
+    </div>
+  </section>
+)}

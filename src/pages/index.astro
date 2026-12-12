@@ -1,0 +1,58 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import HeroSection from '@/components/homepage/HeroSection.astro';
+import LeftSidebar from '@/components/homepage/LeftSidebar.astro';
+import RightSidebar from '@/components/homepage/RightSidebar.astro';
+import PagefindSearch from '@/components/search/PagefindSearch.astro';
+import QuickEntryGrid from '@/components/homepage/QuickEntryGrid.astro';
+import PortalHotTopics from '@/components/homepage/PortalHotTopics.astro';
+import BrandPromotion from '@/components/brand/BrandPromotion.astro';
+import BrandRanking from '@/components/brand/BrandRanking.astro';
+import BrandComparison from '@/components/brand/BrandComparison.astro';
+import TwentySectionsGrid from '@/components/homepage/TwentySectionsGrid.astro';
+import HomepageAiShowcase from '@/components/ai/HomepageAiShowcase.astro';
+import LatestArticlesSection from '@/components/homepage/LatestArticlesSection.astro';
+import FaqAccordion from '@/components/content/FaqAccordion.astro';
+import AboutSection from '@/components/homepage/AboutSection.astro';
+import siteData from '@/data/site.json';
+import { getRankedBrands } from '@/utils/brands';
+
+const brandItemList = getRankedBrands().map((b) => ({
+  position: b.rank,
+  name: b.name,
+  url: b.reviewUrl,
+}));
+---
+
+<BaseLayout
+  title={siteData.title}
+  description={siteData.description}
+  canonicalPath="/"
+  keywords={[siteData.coreKeyword, '机场排行榜', '机场测评', 'IEPL专线', 'IPLC专线', '闪电鼠', 'AI工具', '机场信号站']}
+  faqSchema={siteData.homepageFaq}
+  itemListSchema={brandItemList}
+>
+  <HeroSection />
+
+  <div class="portal-container py-6 sm:py-8">
+    <div class="portal-grid">
+      <LeftSidebar />
+
+      <div class="portal-main brand-portal-main min-w-0 space-y-2">
+        <PagefindSearch />
+        <QuickEntryGrid />
+        <PortalHotTopics />
+        <BrandPromotion />
+        <BrandRanking />
+        <BrandComparison />
+        <TwentySectionsGrid />
+        <HomepageAiShowcase />
+        <LatestArticlesSection />
+        <FaqAccordion items={siteData.homepageFaq} title="机场推荐常见问题 FAQ" />
+        <AboutSection />
+      </div>
+
+      <RightSidebar />
+    </div>
+  </div>
+</BaseLayout>

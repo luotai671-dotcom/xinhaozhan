@@ -1,0 +1,103 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumb from '@/components/navigation/Breadcrumb.astro';
+
+export interface Props {
+  title: string;
+  description: string;
+  canonicalPath: string;
+  badge: string;
+  updatedAt?: string;
+  keywords?: string[];
+}
+
+const {
+  title,
+  description,
+  canonicalPath,
+  badge,
+  updatedAt = '2026-12-12',
+  keywords = ['机场信号站', '网站政策', '评测标准'],
+} = Astro.props;
+
+const breadcrumbs = [
+  { name: '首页', url: '/' },
+  { name: title, url: canonicalPath },
+];
+
+const policyLinks = [
+  { label: '关于我们', href: '/about/' },
+  { label: '评测标准', href: '/review-standards/' },
+  { label: '内容更新政策', href: '/update-policy/' },
+  { label: '商业推广声明', href: '/affiliate-disclosure/' },
+  { label: '免责声明', href: '/disclaimer/' },
+  { label: '隐私政策', href: '/privacy-policy/' },
+  { label: '使用条款', href: '/terms-of-service/' },
+  { label: '联系我们', href: '/contact/' },
+];
+---
+
+<BaseLayout
+  title={`${title} | 机场信号站`}
+  description={description}
+  canonicalPath={canonicalPath}
+  keywords={keywords}
+  breadcrumbs={breadcrumbs}
+  ogType="article"
+  updatedAt={updatedAt}
+>
+  <div class="site-container py-6 sm:py-10">
+    <Breadcrumb items={breadcrumbs} />
+
+    <section class="brand-hero text-white rounded-2xl p-6 sm:p-8 mb-8 border border-cyan-500/30 shadow-md">
+      <div class="action-button-group mb-3">
+        <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-cyan-500/20 text-cyan-200 border border-cyan-400/35">
+          {badge}
+        </span>
+        <span class="text-xs text-slate-300">
+          最后核实与更新：<time datetime={updatedAt}>{updatedAt}</time>
+        </span>
+      </div>
+      <h1 class="text-2xl sm:text-3xl font-extrabold text-white mt-0 mb-3">
+        {title}
+      </h1>
+      <p class="text-sm sm:text-base text-slate-200/90 max-w-3xl m-0 leading-relaxed">
+        {description}
+      </p>
+    </section>
+
+    <div class="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_270px] gap-8 items-start">
+      <article class="brand-article-shell p-6 sm:p-8 min-w-0 article-prose">
+        <slot />
+      </article>
+
+      <aside class="lg:sticky lg:top-24 space-y-5">
+        <div class="brand-sidebar-card p-5">
+          <h2 class="text-sm font-extrabold text-[var(--text-primary)] mt-0 mb-3 pb-2 border-b border-[var(--border-color)]">
+            关于与网站政策导航
+          </h2>
+          <ul class="space-y-1.5 list-none p-0 m-0">
+            {policyLinks.map((item) => {
+              const isCurrent = canonicalPath === item.href;
+              return (
+                <li>
+                  <a
+                    href={item.href}
+                    class:list={[
+                      'block px-3 py-2 rounded-lg text-xs font-semibold no-underline transition-colors',
+                      isCurrent
+                        ? 'brand-nav-link-active'
+                        : 'text-[var(--text-secondary)] hover:bg-[var(--hover-surface)] hover:text-[var(--brand-primary)]',
+                    ]}
+                  >
+                    {item.label}
+                  </a>
+                </li>
+              );
+            })}
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+</BaseLayout>

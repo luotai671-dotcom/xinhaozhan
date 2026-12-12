@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "airport-recommendation",
+    "name": "机场推荐",
+    "title": "机场推荐与场景选购指南",
+    "description": "围绕不同网络环境、预算区间与使用场景，提供系统化的机场推荐选型建议与避坑标准。",
+    "keywords": ["机场推荐", "稳定机场推荐", "高性价比机场", "场景机场推荐"],
+    "collection": "articles",
+    "badge": "核心频道"
+  },
+  {
+    "slug": "airport-ranking",
+    "name": "机场排行榜",
+    "title": "机场排行榜与综合性能榜单",
+    "description": "汇总综合稳定性排行榜、价格性价比排行榜与专线速度榜，提供清晰的量化对比维度。",
+    "keywords": ["机场排行榜", "机场价格排行榜", "好用的机场排名", "机场速度榜"],
+    "collection": "reviews",
+    "badge": "榜单中心"
+  },
+  {
+    "slug": "airport-reviews",
+    "name": "机场测评",
+    "title": "机场品牌测评与深度实测报告",
+    "description": "针对主流机场品牌的节点架构、晚高峰速度、流媒体解锁与售后体验进行独立测评。",
+    "keywords": ["机场测评", "机场深度评测", "机场测速", "流媒体解锁测试"],
+    "collection": "reviews",
+    "badge": "实测报告"
+  },
+  {
+    "slug": "airport-pricing",
+    "name": "套餐价格",
+    "title": "机场套餐价格与成本效益分析",
+    "description": "拆解各档位机场套餐定价模型、流量单价计算、优惠周期策略与按量计费对比。",
+    "keywords": ["机场套餐价格", "便宜机场", "机场优惠", "按量付费机场"],
+    "collection": "articles",
+    "badge": "价格对比"
+  },
+  {
+    "slug": "airport-technology",
+    "name": "线路技术",
+    "title": "IEPL/IPLC 专线与代理协议技术解析",
+    "description": "深入剖析 IEPL/IPLC 专线、BGP 中转、主流代理协议、测速方法论与链路稳定性原理。",
+    "keywords": ["IEPL专线", "IPLC专线", "机场协议", "机场测速指南", "稳定性分析"],
+    "collection": "articles",
+    "badge": "技术专题"
+  },
+  {
+    "slug": "airport-tutorials",
+    "name": "使用教程",
+    "title": "全平台客户端与设备配置教程",
+    "description": "涵盖 Clash Verge、Mihomo、Sing-box、Shadowrocket 等客户端的安装与分流规则配置教程。",
+    "keywords": ["机场使用教程", "Clash教程", "Shadowrocket配置", "代理客户端"],
+    "collection": "tutorials",
+    "badge": "实操教程"
+  },
+  {
+    "slug": "airport-knowledge",
+    "name": "技术百科",
+    "title": "机场技术百科、术语大全与安全指南",
+    "description": "系统整理网络代理术语、机场购买避坑要点、DNS 防泄漏与网络隐私安全常识。",
+    "keywords": ["机场百科", "网络代理术语", "机场避坑指南", "网络隐私安全"],
+    "collection": "knowledge",
+    "badge": "百科词典"
+  },
+  {
+    "slug": "vpn-guide",
+    "name": "VPN 指南",
+    "title": "VPN 与机场对比及产品使用指南",
+    "description": "客观对比传统商业 VPN 与分流机场的架构差异，提供主流 VPN 产品特性与合规使用指南。",
+    "keywords": ["VPN与机场对比", "VPN指南", "商业VPN评测", "VPN协议对比"],
+    "collection": "knowledge",
+    "badge": "VPN 专题"
+  }
+]

@@ -1,0 +1,72 @@
+---
+import { getRankedBrands } from '@/utils/brands';
+
+const rankedBrands = getRankedBrands();
+---
+
+<section aria-labelledby="brand-comparison-title" class="py-8">
+  <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 mb-4">
+    <div>
+      <h2 id="brand-comparison-title" class="text-xl sm:text-2xl font-bold text-[var(--text-primary)] m-0">
+        23 家机场核心参数横向对比表
+      </h2>
+      <p class="text-xs sm:text-sm text-[var(--text-muted)] mt-1 mb-0">
+        一表对比 23 家品牌的固定排名、起步价格、专线类型、协议与优惠码信息（窄屏支持左右滑动）
+      </p>
+    </div>
+  </div>
+
+  <div class="table-scroll-wrapper">
+    <table>
+      <thead class="bg-[var(--surface-background)] border-b border-[var(--border-color)] text-xs font-bold text-[var(--text-primary)] uppercase">
+        <tr>
+          <th scope="col">排名</th>
+          <th scope="col">品牌名称</th>
+          <th scope="col">起步价格</th>
+          <th scope="col">线路类型</th>
+          <th scope="col">协议</th>
+          <th scope="col">优惠码</th>
+          <th scope="col">独立测评</th>
+          <th scope="col">官方推广入口</th>
+        </tr>
+      </thead>
+      <tbody class="divide-y divide-[var(--border-color)] text-sm text-[var(--text-secondary)]">
+        {rankedBrands.map((brand) => {
+          const couponText = brand.coupon && brand.coupon.trim() !== '' ? brand.coupon : '暂无提供';
+          return (
+            <tr class="hover:bg-[var(--hover-surface)] transition-colors">
+              <td class="font-bold text-[var(--text-primary)]">#{brand.rank}</td>
+              <td class="font-bold text-[var(--text-primary)]">
+                {brand.name}
+                {brand.isFeatured && (
+                  <span class="ml-1.5 px-1.5 py-0.5 rounded text-[10px] font-bold bg-[var(--active-surface)] text-[var(--brand-primary)]">
+                    主推
+                  </span>
+                )}
+              </td>
+              <td class="font-semibold text-[var(--brand-primary)]">{brand.startingPrice}</td>
+              <td>{brand.lineType}</td>
+              <td>{brand.protocol}</td>
+              <td class="font-medium text-emerald-700">{couponText}</td>
+              <td>
+                <a href={brand.reviewUrl} class="text-xs font-semibold text-[var(--text-secondary)] hover:text-[var(--brand-primary)]">
+                  查看测评
+                </a>
+              </td>
+              <td>
+                <a
+                  href={brand.goUrl}
+                  target="_blank"
+                  rel="nofollow sponsored noopener noreferrer"
+                  class="text-xs font-semibold text-[var(--brand-primary)] hover:underline"
+                >
+                  推广入口 →
+                </a>
+              </td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+</section>

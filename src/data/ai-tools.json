@@ -1,0 +1,1853 @@
+[
+  {
+    "slug": "chatgpt",
+    "toolName": "ChatGPT",
+    "officialName": "ChatGPT (OpenAI)",
+    "developer": "OpenAI",
+    "categoryId": "Q-AI01",
+    "categoryName": "AI对话与智能助手",
+    "officialUrl": "https://chatgpt.com/",
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android",
+      "iPadOS"
+    ],
+    "coreFeatures": "通用多模态对话、联网检索、代码解释执行、语音对话与自定义 GPTs 任务协作。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "提供免费基础使用；Plus、Pro 与 Team 付费方案以官网实时页面为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/chatgpt/",
+    "articleTitle": "ChatGPT深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "ChatGPT",
+      "ChatGPT教程",
+      "AI对话与智能助手"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": true,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "claude",
+    "toolName": "Claude",
+    "officialName": "Claude (Anthropic)",
+    "developer": "Anthropic",
+    "categoryId": "Q-AI01",
+    "categoryName": "AI对话与智能助手",
+    "officialUrl": "https://claude.ai/",
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android",
+      "iPadOS"
+    ],
+    "coreFeatures": "长上下文文档深度理解、代码工程辅助、Artifacts 实时预览与结构化写作。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "基础版免费可用；Pro 与 Team 订阅价格及额度以官网最新页面为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/claude/",
+    "articleTitle": "Claude深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Claude",
+      "Claude教程",
+      "AI对话与智能助手"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": true,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "gemini",
+    "toolName": "Gemini",
+    "officialName": "Google Gemini",
+    "developer": "Google",
+    "categoryId": "Q-AI01",
+    "categoryName": "AI对话与智能助手",
+    "officialUrl": "https://gemini.google.com/",
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android",
+      "iPadOS"
+    ],
+    "coreFeatures": "原生多模态理解、超长上下文窗口分析、Google Workspace 生态联动。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "基础版免费使用；Gemini Advanced 随 Google One AI 方案提供，以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/gemini/",
+    "articleTitle": "Gemini深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Gemini",
+      "Gemini教程",
+      "AI对话与智能助手"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": true,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "microsoft-copilot",
+    "toolName": "Microsoft Copilot",
+    "officialName": "Microsoft Copilot",
+    "developer": "Microsoft",
+    "categoryId": "Q-AI01",
+    "categoryName": "AI对话与智能助手",
+    "officialUrl": "https://copilot.microsoft.com/",
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android",
+      "iPadOS"
+    ],
+    "coreFeatures": "结合 Bing 实时搜索的对话问答、Windows 系统集成与 Microsoft 365 协同。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "基础对话免费；Copilot Pro 及企业版订阅以微软官网实时定价为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/microsoft-copilot/",
+    "articleTitle": "Microsoft Copilot深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Microsoft Copilot",
+      "Microsoft Copilot教程",
+      "AI对话与智能助手"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "grok",
+    "toolName": "Grok",
+    "officialName": "Grok (xAI)",
+    "developer": "xAI",
+    "categoryId": "Q-AI01",
+    "categoryName": "AI对话与智能助手",
+    "officialUrl": "https://grok.com/",
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android"
+    ],
+    "coreFeatures": "结合实时社交媒体信息流的对话检索、代码生成与多模态图像理解。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "提供基础试用；完整额度随官方订阅及 X 平台会员方案提供，以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/grok/",
+    "articleTitle": "Grok深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Grok",
+      "Grok教程",
+      "AI对话与智能助手"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "deepseek",
+    "toolName": "DeepSeek",
+    "officialName": "DeepSeek 深度求索",
+    "developer": "DeepSeek",
+    "categoryId": "Q-AI01",
+    "categoryName": "AI对话与智能助手",
+    "officialUrl": "https://chat.deepseek.com/",
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android"
+    ],
+    "coreFeatures": "深度思考推理模式（R1）、联网搜索、代码生成与高性价比开放 API。",
+    "pricingModel": "网页端免费 / API 按量计费",
+    "priceInfo": "网页与移动端对话目前免费开放；开发者 API 按 token 计费以官网文档为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/deepseek/",
+    "articleTitle": "DeepSeek深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "DeepSeek",
+      "DeepSeek教程",
+      "AI对话与智能助手"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": true,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "doubao",
+    "toolName": "豆包",
+    "officialName": "豆包 (字节跳动)",
+    "developer": "字节跳动",
+    "categoryId": "Q-AI01",
+    "categoryName": "AI对话与智能助手",
+    "officialUrl": "https://www.doubao.com/",
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android",
+      "iPadOS"
+    ],
+    "coreFeatures": "中文日常问答、网页划词摘要、文档解析、语音通话与轻量图像生成。",
+    "pricingModel": "免费使用",
+    "priceInfo": "桌面端与移动端个人基础功能以官方免费提供为主，具体以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/doubao/",
+    "articleTitle": "豆包深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "豆包",
+      "豆包教程",
+      "AI对话与智能助手"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "kimi",
+    "toolName": "Kimi",
+    "officialName": "Kimi 智能助手 (月之暗面)",
+    "developer": "月之暗面 (Moonshot AI)",
+    "categoryId": "Q-AI01",
+    "categoryName": "AI对话与智能助手",
+    "officialUrl": "https://kimi.moonshot.cn/",
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android"
+    ],
+    "coreFeatures": "超长中文文本与 PDF 批量解析、联网溯源搜索与学术资料整理。",
+    "pricingModel": "免费增值 / 付费服务",
+    "priceInfo": "基础对话与长文档解析免费开放；增值服务与 API 定价以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/kimi/",
+    "articleTitle": "Kimi深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Kimi",
+      "Kimi教程",
+      "AI对话与智能助手"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "qwen",
+    "toolName": "通义千问",
+    "officialName": "通义千问 (阿里云)",
+    "developer": "阿里巴巴 / 阿里云",
+    "categoryId": "Q-AI01",
+    "categoryName": "AI对话与智能助手",
+    "officialUrl": "https://tongyi.aliyun.com/",
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android"
+    ],
+    "coreFeatures": "多文档阅读、音视频会议转写（通义听悟联动）、代码辅助与多模态对话。",
+    "pricingModel": "免费增值 / API 计费",
+    "priceInfo": "个人网页与 App 基础版免费；企业百炼 API 计费标准以阿里云官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/qwen/",
+    "articleTitle": "通义千问深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "通义千问",
+      "通义千问教程",
+      "AI对话与智能助手"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": false,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "yuanbao",
+    "toolName": "腾讯元宝",
+    "officialName": "腾讯元宝",
+    "developer": "腾讯",
+    "categoryId": "Q-AI01",
+    "categoryName": "AI对话与智能助手",
+    "officialUrl": "https://yuanbao.tencent.com/",
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android"
+    ],
+    "coreFeatures": "结合微信公众号及全网生态的联网检索、长文档解析与多模型切换。",
+    "pricingModel": "免费使用",
+    "priceInfo": "个人端基础功能免费开放，具体使用规则以腾讯元宝官网说明为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/yuanbao/",
+    "articleTitle": "腾讯元宝深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "腾讯元宝",
+      "腾讯元宝教程",
+      "AI对话与智能助手"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": false,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "ernie-bot",
+    "toolName": "文心一言",
+    "officialName": "文心一言 (百度)",
+    "developer": "百度",
+    "categoryId": "Q-AI01",
+    "categoryName": "AI对话与智能助手",
+    "officialUrl": "https://yiyan.baidu.com/",
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android"
+    ],
+    "coreFeatures": "中文百科问答、文案创作、长文档总结与多模态插件生态调用。",
+    "pricingModel": "免费增值 / 付费会员",
+    "priceInfo": "基础版免费使用；高阶模型与会员权益以官网最新页面为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/ernie-bot/",
+    "articleTitle": "文心一言深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "文心一言",
+      "文心一言教程",
+      "AI对话与智能助手"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": false,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "chatglm",
+    "toolName": "智谱清言",
+    "officialName": "智谱清言 (智谱AI)",
+    "developer": "智谱 AI",
+    "categoryId": "Q-AI01",
+    "categoryName": "AI对话与智能助手",
+    "officialUrl": "https://chatglm.cn/",
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android"
+    ],
+    "coreFeatures": "GLM 系列大模型对话、智能体广场、长文档分析与视频/图像生成联动。",
+    "pricingModel": "免费增值 / 付费会员",
+    "priceInfo": "基础对话免费；会员权益与开放平台 API 计费以官网说明为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/chatglm/",
+    "articleTitle": "智谱清言深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "智谱清言",
+      "智谱清言教程",
+      "AI对话与智能助手"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": false,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "mistral-le-chat",
+    "toolName": "Le Chat",
+    "officialName": "Mistral Le Chat",
+    "developer": "Mistral AI",
+    "categoryId": "Q-AI01",
+    "categoryName": "AI对话与智能助手",
+    "officialUrl": "https://chat.mistral.ai/",
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android"
+    ],
+    "coreFeatures": "欧洲开源生态代表性高速对话助手，支持联网检索、代码解释与 Canvas 协同。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "提供免费基础额度；Pro 与企业版定价以 Mistral AI 官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/mistral-le-chat/",
+    "articleTitle": "Le Chat深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Le Chat",
+      "Le Chat教程",
+      "AI对话与智能助手"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": false,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "perplexity",
+    "toolName": "Perplexity",
+    "officialName": "Perplexity AI",
+    "developer": "Perplexity AI",
+    "categoryId": "Q-AI02",
+    "categoryName": "AI搜索与研究工具",
+    "officialUrl": "https://www.perplexity.ai/",
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android",
+      "iPadOS"
+    ],
+    "coreFeatures": "实时联网搜索、逐句出处引用标注、Deep Research 深度调研与多模型切换。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "标准搜索免费；Pro 无限文件上传与高阶模型次数以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/perplexity/",
+    "articleTitle": "Perplexity深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Perplexity",
+      "Perplexity教程",
+      "AI搜索与研究工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": true,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "notebooklm",
+    "toolName": "NotebookLM",
+    "officialName": "NotebookLM (Google)",
+    "developer": "Google",
+    "categoryId": "Q-AI02",
+    "categoryName": "AI搜索与研究工具",
+    "officialUrl": "https://notebooklm.google.com/",
+    "platforms": [
+      "Web"
+    ],
+    "coreFeatures": "基于个人上传 PDF/网页/文档的严格引用问答、思维导图与音频概览生成。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "个人基础版免费提供；NotebookLM Plus 高配额方案以官方说明为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/notebooklm/",
+    "articleTitle": "NotebookLM深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "NotebookLM",
+      "NotebookLM教程",
+      "AI搜索与研究工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": true,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "you-com",
+    "toolName": "You.com",
+    "officialName": "You.com AI Search",
+    "developer": "You.com",
+    "categoryId": "Q-AI02",
+    "categoryName": "AI搜索与研究工具",
+    "officialUrl": "https://you.com/",
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android"
+    ],
+    "coreFeatures": "多研究模式切换（Smart/Research/Genius）、实时网页引用与自定义研究助手。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "免费版含基础每日查询额度；Pro 与团队方案以官网定价为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/you-com/",
+    "articleTitle": "You.com深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "You.com",
+      "You.com教程",
+      "AI搜索与研究工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": false,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "felo",
+    "toolName": "Felo",
+    "officialName": "Felo Search",
+    "developer": "Felo Inc.",
+    "categoryId": "Q-AI02",
+    "categoryName": "AI搜索与研究工具",
+    "officialUrl": "https://felo.ai/",
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android"
+    ],
+    "coreFeatures": "跨语言全球实时搜索（中文提问检索外文源并翻译汇总）与一键生成演示大纲。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "基础跨语言搜索免费；Pro 高阶模型额度以官网实时页面为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/felo/",
+    "articleTitle": "Felo深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Felo",
+      "Felo教程",
+      "AI搜索与研究工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "metaso",
+    "toolName": "秘塔AI搜索",
+    "officialName": "秘塔 AI 搜索",
+    "developer": "秘塔科技",
+    "categoryId": "Q-AI02",
+    "categoryName": "AI搜索与研究工具",
+    "officialUrl": "https://metaso.cn/",
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android"
+    ],
+    "coreFeatures": "无广告直达结果的中文深度搜索、学术文献模式、大纲脑图与来源追溯。",
+    "pricingModel": "免费使用 / 增值服务",
+    "priceInfo": "网页端基础搜索与学术检索功能免费开放，具体以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/metaso/",
+    "articleTitle": "秘塔AI搜索深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "秘塔AI搜索",
+      "秘塔AI搜索教程",
+      "AI搜索与研究工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "midjourney",
+    "toolName": "Midjourney",
+    "officialName": "Midjourney",
+    "developer": "Midjourney, Inc.",
+    "categoryId": "Q-AI04",
+    "categoryName": "AI绘画与图像生成",
+    "officialUrl": "https://www.midjourney.com/",
+    "platforms": [
+      "Web"
+    ],
+    "coreFeatures": "高美学水准文生图、风格参考（--sref）、角色一致性控制与局部编辑。",
+    "pricingModel": "付费订阅",
+    "priceInfo": "需订阅官方套餐使用，Basic/Standard/Pro 各档 GPU 时长以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/midjourney/",
+    "articleTitle": "Midjourney深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Midjourney",
+      "Midjourney教程",
+      "AI绘画与图像生成"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": true,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "adobe-firefly",
+    "toolName": "Adobe Firefly",
+    "officialName": "Adobe Firefly",
+    "developer": "Adobe",
+    "categoryId": "Q-AI04",
+    "categoryName": "AI绘画与图像生成",
+    "officialUrl": "https://firefly.adobe.com/",
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS"
+    ],
+    "coreFeatures": "商业授权合规训练图像生成、Photoshop 创成式填充与矢量重新着色。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "提供基础免费生成积分；Creative Cloud 与独立点数套餐以 Adobe 官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/adobe-firefly/",
+    "articleTitle": "Adobe Firefly深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Adobe Firefly",
+      "Adobe Firefly教程",
+      "AI绘画与图像生成"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "stable-diffusion",
+    "toolName": "Stable Diffusion",
+    "officialName": "Stable Diffusion (Stability AI)",
+    "developer": "Stability AI & 开源社区",
+    "categoryId": "Q-AI04",
+    "categoryName": "AI绘画与图像生成",
+    "officialUrl": "https://stability.ai/",
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "coreFeatures": "支持本地开源部署（ComfyUI/WebUI）、ControlNet 精准控图与 LoRA 微调。",
+    "pricingModel": "开源本地免费 / 云端 API 计费",
+    "priceInfo": "开源权重遵循对应社区/商业许可协议；官方云端 API 按点数计费。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/stable-diffusion/",
+    "articleTitle": "Stable Diffusion深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Stable Diffusion",
+      "Stable Diffusion教程",
+      "AI绘画与图像生成"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "flux",
+    "toolName": "FLUX",
+    "officialName": "FLUX (Black Forest Labs)",
+    "developer": "Black Forest Labs",
+    "categoryId": "Q-AI04",
+    "categoryName": "AI绘画与图像生成",
+    "officialUrl": "https://blackforestlabs.ai/",
+    "platforms": [
+      "Web",
+      "Windows",
+      "Linux"
+    ],
+    "coreFeatures": "高质量图像生成、极佳的画面文字排版准确度与开放权重本地推理支持。",
+    "pricingModel": "开源权重 / API 按量计费",
+    "priceInfo": "Schnell 权重开源；Dev 与 Pro 模型授权及 API 价格以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/flux/",
+    "articleTitle": "FLUX深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "FLUX",
+      "FLUX教程",
+      "AI绘画与图像生成"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "ideogram",
+    "toolName": "Ideogram",
+    "officialName": "Ideogram",
+    "developer": "Ideogram AI",
+    "categoryId": "Q-AI04",
+    "categoryName": "AI绘画与图像生成",
+    "officialUrl": "https://ideogram.ai/",
+    "platforms": [
+      "Web",
+      "iOS"
+    ],
+    "coreFeatures": "海报级精准英文字体渲染、Magic Prompt 提示词扩展与平面设计板式生成。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "提供免费慢速生成额度；Plus/Pro 优先队列与私有生成以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/ideogram/",
+    "articleTitle": "Ideogram深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Ideogram",
+      "Ideogram教程",
+      "AI绘画与图像生成"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": false,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "leonardo-ai",
+    "toolName": "Leonardo AI",
+    "officialName": "Leonardo.Ai",
+    "developer": "Leonardo Interactive (Canva)",
+    "categoryId": "Q-AI04",
+    "categoryName": "AI绘画与图像生成",
+    "officialUrl": "https://leonardo.ai/",
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android"
+    ],
+    "coreFeatures": "游戏美术资产生成、实时画布（Realtime Canvas）与自定义模型微调训练。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "每日提供免费基础代币；Apprentice/Artisan 等套餐以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/leonardo-ai/",
+    "articleTitle": "Leonardo AI深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Leonardo AI",
+      "Leonardo AI教程",
+      "AI绘画与图像生成"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": false,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "canva-ai",
+    "toolName": "Canva AI",
+    "officialName": "Canva Magic Studio",
+    "developer": "Canva",
+    "categoryId": "Q-AI08",
+    "categoryName": "AI设计与建模工具",
+    "officialUrl": "https://www.canva.com/",
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android",
+      "iPadOS"
+    ],
+    "coreFeatures": "魔力工作室一站式海报/PPT 排版、背景移除、图像扩展与品牌模板套用。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "基础设计与有限 AI 试用免费；Canva Pro 完整 AI 工具包以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/canva-ai/",
+    "articleTitle": "Canva AI深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Canva AI",
+      "Canva AI教程",
+      "AI设计与建模工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "figma-ai",
+    "toolName": "Figma AI",
+    "officialName": "Figma",
+    "developer": "Figma, Inc.",
+    "categoryId": "Q-AI08",
+    "categoryName": "AI设计与建模工具",
+    "officialUrl": "https://www.figma.com/",
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS",
+      "iPadOS"
+    ],
+    "coreFeatures": "UI 界面原型初稿生成、图层自动规范命名、交互连线与设计系统检索。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "Starter 个人版免费；Professional 与 Organization 席位以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/figma-ai/",
+    "articleTitle": "Figma AI深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Figma AI",
+      "Figma AI教程",
+      "AI设计与建模工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": false,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "sora",
+    "toolName": "Sora",
+    "officialName": "Sora (OpenAI)",
+    "developer": "OpenAI",
+    "categoryId": "Q-AI05",
+    "categoryName": "AI视频生成工具",
+    "officialUrl": "https://sora.com/",
+    "platforms": [
+      "Web"
+    ],
+    "coreFeatures": "高连贯性文生视频、图生视频、故事板（Storyboard）分段编排与视频混剪。",
+    "pricingModel": "付费订阅包含",
+    "priceInfo": "随 OpenAI 指定付费订阅方案提供对应生成额度与分辨率，以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/sora/",
+    "articleTitle": "Sora深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Sora",
+      "Sora教程",
+      "AI视频生成工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": true,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "runway",
+    "toolName": "Runway",
+    "officialName": "Runway Gen-3 / Gen-4",
+    "developer": "RunwayML",
+    "categoryId": "Q-AI05",
+    "categoryName": "AI视频生成工具",
+    "officialUrl": "https://runwayml.com/",
+    "platforms": [
+      "Web",
+      "iOS"
+    ],
+    "coreFeatures": "影视级文生视频、运动笔刷（Motion Brush）、镜头推拉控制与视频智能抠像。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "注册赠一次性试用点数；Standard/Pro/Unlimited 订阅以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/runway/",
+    "articleTitle": "Runway深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Runway",
+      "Runway教程",
+      "AI视频生成工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "kling-ai",
+    "toolName": "Kling AI",
+    "officialName": "可灵 AI (Kling AI)",
+    "developer": "快手",
+    "categoryId": "Q-AI05",
+    "categoryName": "AI视频生成工具",
+    "officialUrl": "https://klingai.com/",
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android"
+    ],
+    "coreFeatures": "物理规律拟真视频生成、首尾帧控制、运镜调节与口型同步配音。",
+    "pricingModel": "免费增值 / 付费会员",
+    "priceInfo": "每日登录或基础试用提供有限灵感值；高画质与长时长需会员点数，以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/kling-ai/",
+    "articleTitle": "Kling AI深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Kling AI",
+      "Kling AI教程",
+      "AI视频生成工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "jimeng-ai",
+    "toolName": "即梦AI",
+    "officialName": "即梦 AI (Dreamina)",
+    "developer": "字节跳动",
+    "categoryId": "Q-AI05",
+    "categoryName": "AI视频生成工具",
+    "officialUrl": "https://jimeng.jianying.com/",
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android"
+    ],
+    "coreFeatures": "中文语义图像与视频生成、智能画布局部改图、对口型与剪映生态联动。",
+    "pricingModel": "免费增值 / 付费会员",
+    "priceInfo": "提供每日基础体验积分；高优先级队列与进阶权益以官网说明为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/jimeng-ai/",
+    "articleTitle": "即梦AI深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "即梦AI",
+      "即梦AI教程",
+      "AI视频生成工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "veo",
+    "toolName": "Veo",
+    "officialName": "Google Veo (VideoFX / Vertex)",
+    "developer": "Google DeepMind",
+    "categoryId": "Q-AI05",
+    "categoryName": "AI视频生成工具",
+    "officialUrl": "https://deepmind.google/technologies/veo/",
+    "platforms": [
+      "Web"
+    ],
+    "coreFeatures": "高分辨率电影感视频生成、自然物理运动理解与特定视觉风格指令控制。",
+    "pricingModel": "平台集成 / 按量计费",
+    "priceInfo": "通过 Google Labs 实验平台或 Vertex AI 云端接口提供，定价以 Google Cloud 为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/veo/",
+    "articleTitle": "Veo深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Veo",
+      "Veo教程",
+      "AI视频生成工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": false,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "pika",
+    "toolName": "Pika",
+    "officialName": "Pika Labs",
+    "developer": "Pika",
+    "categoryId": "Q-AI05",
+    "categoryName": "AI视频生成工具",
+    "officialUrl": "https://pika.art/",
+    "platforms": [
+      "Web",
+      "iOS"
+    ],
+    "coreFeatures": "快速文生/图生短视频、创意特效（Pikaffects）与画面局部修改（Modify Region）。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "提供基础免费每月点数；无水印与高阶生成档位以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/pika/",
+    "articleTitle": "Pika深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Pika",
+      "Pika教程",
+      "AI视频生成工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": false,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "heygen",
+    "toolName": "HeyGen",
+    "officialName": "HeyGen",
+    "developer": "HeyGen",
+    "categoryId": "Q-AI05",
+    "categoryName": "AI视频生成工具",
+    "officialUrl": "https://www.heygen.com/",
+    "platforms": [
+      "Web"
+    ],
+    "coreFeatures": "数字人口播视频生成、多语种视频翻译与唇形同步（Video Translate）。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "提供有限免费测试时长；Creator/Team 套餐按分钟数或订阅计费，以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/heygen/",
+    "articleTitle": "HeyGen深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "HeyGen",
+      "HeyGen教程",
+      "AI视频生成工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": false,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "synthesia",
+    "toolName": "Synthesia",
+    "officialName": "Synthesia",
+    "developer": "Synthesia",
+    "categoryId": "Q-AI05",
+    "categoryName": "AI视频生成工具",
+    "officialUrl": "https://www.synthesia.io/",
+    "platforms": [
+      "Web"
+    ],
+    "coreFeatures": "企业级多语种虚拟讲师培训视频生成、PPT 转口播视频与品牌模板定制。",
+    "pricingModel": "免费演示 / 付费订阅",
+    "priceInfo": "支持免费生成基础演示片段；Starter/Creator/Enterprise 套餐以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/synthesia/",
+    "articleTitle": "Synthesia深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Synthesia",
+      "Synthesia教程",
+      "AI视频生成工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": false,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "elevenlabs",
+    "toolName": "ElevenLabs",
+    "officialName": "ElevenLabs",
+    "developer": "ElevenLabs",
+    "categoryId": "Q-AI07",
+    "categoryName": "AI音乐与语音工具",
+    "officialUrl": "https://elevenlabs.io/",
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android"
+    ],
+    "coreFeatures": "高拟真多语种文本转语音、声音克隆、长篇有声书制作与视频自动配音。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "免费版含基础字符配额；商业配音授权与更高字符额度以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/elevenlabs/",
+    "articleTitle": "ElevenLabs深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "ElevenLabs",
+      "ElevenLabs教程",
+      "AI音乐与语音工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "suno",
+    "toolName": "Suno",
+    "officialName": "Suno AI",
+    "developer": "Suno",
+    "categoryId": "Q-AI07",
+    "categoryName": "AI音乐与语音工具",
+    "officialUrl": "https://suno.com/",
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android"
+    ],
+    "coreFeatures": "输入提示词或自填歌词一键生成完整人声歌曲、编曲风格控制与片段续写。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "每日提供免费体验点数（非商用）；Pro/Premier 商用授权以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/suno/",
+    "articleTitle": "Suno深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Suno",
+      "Suno教程",
+      "AI音乐与语音工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": true,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "udio",
+    "toolName": "Udio",
+    "officialName": "Udio",
+    "developer": "Udio",
+    "categoryId": "Q-AI07",
+    "categoryName": "AI音乐与语音工具",
+    "officialUrl": "https://www.udio.com/",
+    "platforms": [
+      "Web"
+    ],
+    "coreFeatures": "高音质 AI 音乐创作、精细段落延长（Extend）、音频混音与风格标签控制。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "提供免费基础额度；Standard/Pro 套餐定价与商业权限以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/udio/",
+    "articleTitle": "Udio深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Udio",
+      "Udio教程",
+      "AI音乐与语音工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": false,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "whisper",
+    "toolName": "Whisper",
+    "officialName": "OpenAI Whisper",
+    "developer": "OpenAI (开源)",
+    "categoryId": "Q-AI07",
+    "categoryName": "AI音乐与语音工具",
+    "officialUrl": "https://github.com/openai/whisper",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "coreFeatures": "开源多语种高精度自动语音识别（ASR）、离线本地转录与字幕时间轴生成。",
+    "pricingModel": "开源免费 / API 计费",
+    "priceInfo": "本地部署模型代码遵循 MIT 开源协议免费；OpenAI 云端 API 按分钟计费。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/whisper/",
+    "articleTitle": "Whisper深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Whisper",
+      "Whisper教程",
+      "AI音乐与语音工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "iflyrec",
+    "toolName": "讯飞听见",
+    "officialName": "讯飞听见 (科大讯飞)",
+    "developer": "科大讯飞",
+    "categoryId": "Q-AI07",
+    "categoryName": "AI音乐与语音工具",
+    "officialUrl": "https://www.iflyrec.com/",
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android"
+    ],
+    "coreFeatures": "中文及方言高精度会议录音转文字、多语种实时字幕翻译与会议纪要提炼。",
+    "pricingModel": "免费增值 / 按时长或会员计费",
+    "priceInfo": "提供基础试用时长；专业转写时长包与会员方案以讯飞听见官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/iflyrec/",
+    "articleTitle": "讯飞听见深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "讯飞听见",
+      "讯飞听见教程",
+      "AI音乐与语音工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": false,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "cursor",
+    "toolName": "Cursor",
+    "officialName": "Cursor (Anysphere)",
+    "developer": "Anysphere",
+    "categoryId": "Q-AI06",
+    "categoryName": "AI编程与开发工具",
+    "officialUrl": "https://www.cursor.com/",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "coreFeatures": "AI 原生代码编辑器、全仓库语义索引、Composer 多文件协同重构与 Tab 预测补全。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "Hobby 基础版免费；Pro/Business 订阅及快速请求次数以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/cursor/",
+    "articleTitle": "Cursor深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Cursor",
+      "Cursor教程",
+      "AI编程与开发工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": true,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "github-copilot",
+    "toolName": "GitHub Copilot",
+    "officialName": "GitHub Copilot",
+    "developer": "GitHub / Microsoft",
+    "categoryId": "Q-AI06",
+    "categoryName": "AI编程与开发工具",
+    "officialUrl": "https://github.com/features/copilot",
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "coreFeatures": "VS Code / JetBrains / Xcode 行内代码补全、Copilot Chat、PR 摘要与 Agent 模式。",
+    "pricingModel": "免费版 / 付费订阅",
+    "priceInfo": "提供 Copilot Free 有限额度；Pro/Business/Enterprise 定价以 GitHub 官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/github-copilot/",
+    "articleTitle": "GitHub Copilot深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "GitHub Copilot",
+      "GitHub Copilot教程",
+      "AI编程与开发工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "windsurf",
+    "toolName": "Windsurf",
+    "officialName": "Windsurf Editor (Codeium)",
+    "developer": "Codeium",
+    "categoryId": "Q-AI06",
+    "categoryName": "AI编程与开发工具",
+    "officialUrl": "https://codeium.com/windsurf",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "coreFeatures": "Cascade 深度上下文感知智能体、跨文件自动修改、终端命令协同与实时预览。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "基础版免费可用；Pro/Teams 订阅与模型点数以官网最新说明为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/windsurf/",
+    "articleTitle": "Windsurf深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Windsurf",
+      "Windsurf教程",
+      "AI编程与开发工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "claude-code",
+    "toolName": "Claude Code",
+    "officialName": "Claude Code (Anthropic)",
+    "developer": "Anthropic",
+    "categoryId": "Q-AI06",
+    "categoryName": "AI编程与开发工具",
+    "officialUrl": "https://docs.anthropic.com/en/docs/claude-code/overview",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "coreFeatures": "终端原生 Agent 编程工具，直接理解本地代码库、执行测试、修复 Bug 与提交 Git。",
+    "pricingModel": "按 API 用量 / 指定订阅包含",
+    "priceInfo": "通过 Anthropic API 按量计费或配合指定 Claude 订阅使用，以官方文档为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/claude-code/",
+    "articleTitle": "Claude Code深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Claude Code",
+      "Claude Code教程",
+      "AI编程与开发工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "openai-codex",
+    "toolName": "OpenAI Codex",
+    "officialName": "OpenAI Codex (CLI / Cloud Agent)",
+    "developer": "OpenAI",
+    "categoryId": "Q-AI06",
+    "categoryName": "AI编程与开发工具",
+    "officialUrl": "https://openai.com/index/introducing-codex/",
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "coreFeatures": "云端沙盒异步软件工程智能体及开源本地 Codex CLI，并行编写功能与跑通测试。",
+    "pricingModel": "开源 CLI + 订阅/API 计费",
+    "priceInfo": "Codex CLI 开源；云端智能体随指定 ChatGPT 付费方案提供，API 按量计费。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/openai-codex/",
+    "articleTitle": "OpenAI Codex深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "OpenAI Codex",
+      "OpenAI Codex教程",
+      "AI编程与开发工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "replit",
+    "toolName": "Replit",
+    "officialName": "Replit & Replit Agent",
+    "developer": "Replit",
+    "categoryId": "Q-AI06",
+    "categoryName": "AI编程与开发工具",
+    "officialUrl": "https://replit.com/",
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android"
+    ],
+    "coreFeatures": "浏览器零配置云端 IDE、Replit Agent 自然语言全栈建站与一键托管上线。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "Starter 免费版可体验基础环境；Replit Core 与部署算力按官网方案计费。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/replit/",
+    "articleTitle": "Replit深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Replit",
+      "Replit教程",
+      "AI编程与开发工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": false,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "lingma",
+    "toolName": "通义灵码",
+    "officialName": "通义灵码 (阿里云)",
+    "developer": "阿里云",
+    "categoryId": "Q-AI06",
+    "categoryName": "AI编程与开发工具",
+    "officialUrl": "https://lingma.aliyun.com/",
+    "platforms": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "coreFeatures": "IDE 插件（VS Code/JetBrains）、行级/函数级中文代码生成、单元测试编写与排错。",
+    "pricingModel": "个人免费 / 企业付费",
+    "priceInfo": "个人基础版目前免费提供；企业专属版定价以阿里云官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/lingma/",
+    "articleTitle": "通义灵码深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "通义灵码",
+      "通义灵码教程",
+      "AI编程与开发工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": false,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "notion-ai",
+    "toolName": "Notion AI",
+    "officialName": "Notion (Notion Labs)",
+    "developer": "Notion Labs",
+    "categoryId": "Q-AI03",
+    "categoryName": "AI写作与办公工具",
+    "officialUrl": "https://www.notion.so/",
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android",
+      "iPadOS"
+    ],
+    "coreFeatures": "全工作区知识库问答、文档起草润色、会议纪要提取与数据库属性自动填充。",
+    "pricingModel": "免费增值 / 付费附加",
+    "priceInfo": "Notion 个人基础版免费；AI 功能按官网订阅套餐或附加组件计费。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/notion-ai/",
+    "articleTitle": "Notion AI深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Notion AI",
+      "Notion AI教程",
+      "AI写作与办公工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "grammarly",
+    "toolName": "Grammarly",
+    "officialName": "Grammarly",
+    "developer": "Grammarly, Inc.",
+    "categoryId": "Q-AI03",
+    "categoryName": "AI写作与办公工具",
+    "officialUrl": "https://www.grammarly.com/",
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android",
+      "iPadOS"
+    ],
+    "coreFeatures": "英文语法拼写实时纠错、学术/商务语气改写与跨浏览器/Office 全局写作辅助。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "基础拼写与语法检查免费；Pro 语气改写与查重功能以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/grammarly/",
+    "articleTitle": "Grammarly深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Grammarly",
+      "Grammarly教程",
+      "AI写作与办公工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": false,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "gamma",
+    "toolName": "Gamma",
+    "officialName": "Gamma App",
+    "developer": "Gamma Tech",
+    "categoryId": "Q-AI03",
+    "categoryName": "AI写作与办公工具",
+    "officialUrl": "https://gamma.app/",
+    "platforms": [
+      "Web"
+    ],
+    "coreFeatures": "输入主题或大纲一键生成排版精美的演示文稿（PPT）、网页与长图文卡片。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "注册赠初始 AI 生成点数；Plus/Pro 无限 AI 创建与去水印以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/gamma/",
+    "articleTitle": "Gamma深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Gamma",
+      "Gamma教程",
+      "AI写作与办公工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "jasper",
+    "toolName": "Jasper",
+    "officialName": "Jasper AI",
+    "developer": "Jasper",
+    "categoryId": "Q-AI03",
+    "categoryName": "AI写作与办公工具",
+    "officialUrl": "https://www.jasper.ai/",
+    "platforms": [
+      "Web"
+    ],
+    "coreFeatures": "企业品牌语调库（Brand Voice）、多渠道营销长文工作流与团队协作审校。",
+    "pricingModel": "免费试用 / 付费订阅",
+    "priceInfo": "提供短期试用；Creator/Pro/Business 按席位订阅定价以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/jasper/",
+    "articleTitle": "Jasper深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Jasper",
+      "Jasper教程",
+      "AI写作与办公工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": false,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "copy-ai",
+    "toolName": "Copy.ai",
+    "officialName": "Copy.ai",
+    "developer": "Copy.ai",
+    "categoryId": "Q-AI03",
+    "categoryName": "AI写作与办公工具",
+    "officialUrl": "https://www.copy.ai/",
+    "platforms": [
+      "Web"
+    ],
+    "coreFeatures": "GTM（Go-To-Market）营销与销售文案自动化工作流、多语言内容批处理。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "提供基础免费字数体验；Pro 与企业自动化工作流以官网方案为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/copy-ai/",
+    "articleTitle": "Copy.ai深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Copy.ai",
+      "Copy.ai教程",
+      "AI写作与办公工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": false,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "sparkdesk",
+    "toolName": "讯飞星火",
+    "officialName": "讯飞星火认知大模型",
+    "developer": "科大讯飞",
+    "categoryId": "Q-AI03",
+    "categoryName": "AI写作与办公工具",
+    "officialUrl": "https://xinghuo.xfyun.cn/",
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android"
+    ],
+    "coreFeatures": "中文公文与长文写作、星火 PPT 一键生成、科研文献总结与语音输入联动。",
+    "pricingModel": "免费增值 / API 计费",
+    "priceInfo": "个人基础对话与写作功能免费开放；API 与企业版以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/sparkdesk/",
+    "articleTitle": "讯飞星火深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "讯飞星火",
+      "讯飞星火教程",
+      "AI写作与办公工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": false,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "wps-ai",
+    "toolName": "WPS AI",
+    "officialName": "WPS AI (金山办公)",
+    "developer": "金山办公",
+    "categoryId": "Q-AI03",
+    "categoryName": "AI写作与办公工具",
+    "officialUrl": "https://ai.wps.cn/",
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS",
+      "Linux",
+      "iOS",
+      "Android",
+      "iPadOS"
+    ],
+    "coreFeatures": "深度嵌入文字/表格/演示套件，支持文档续写排版、表格公式生成与 PDF 摘要。",
+    "pricingModel": "免费体验 / 会员订阅",
+    "priceInfo": "提供基础体验次数；WPS AI 会员及大会员权益以金山办公官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/wps-ai/",
+    "articleTitle": "WPS AI深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "WPS AI",
+      "WPS AI教程",
+      "AI写作与办公工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "n8n",
+    "toolName": "n8n",
+    "officialName": "n8n",
+    "developer": "n8n GmbH",
+    "categoryId": "Q-AI09",
+    "categoryName": "AI自动化与智能体",
+    "officialUrl": "https://n8n.io/",
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "coreFeatures": "可视化节点工作流编排、400+ 应用连接器、AI Agent 节点与 Docker 私有化自托管。",
+    "pricingModel": "开源自托管免费 / 云端付费",
+    "priceInfo": "社区自托管版本开源可用；官方 Cloud 托管按工作流执行次数计费。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/n8n/",
+    "articleTitle": "n8n深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "n8n",
+      "n8n教程",
+      "AI自动化与智能体"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": true,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "dify",
+    "toolName": "Dify",
+    "officialName": "Dify.AI",
+    "developer": "LangGenius (Dify)",
+    "categoryId": "Q-AI09",
+    "categoryName": "AI自动化与智能体",
+    "officialUrl": "https://dify.ai/",
+    "platforms": [
+      "Web",
+      "Linux",
+      "macOS",
+      "Windows"
+    ],
+    "coreFeatures": "开源 LLM 应用开发平台，内置可视化 Agent 编排、RAG 知识库管道与多模型管理。",
+    "pricingModel": "开源自托管免费 / 云端付费",
+    "priceInfo": "GitHub 社区版支持私有部署免费使用；Dify Cloud 套餐以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/dify/",
+    "articleTitle": "Dify深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Dify",
+      "Dify教程",
+      "AI自动化与智能体"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": true,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "coze",
+    "toolName": "Coze",
+    "officialName": "Coze 扣子",
+    "developer": "字节跳动",
+    "categoryId": "Q-AI09",
+    "categoryName": "AI自动化与智能体",
+    "officialUrl": "https://www.coze.cn/",
+    "platforms": [
+      "Web"
+    ],
+    "coreFeatures": "零代码搭建 AI Bot 与多节点工作流、内置丰富插件市场并可一键发布至社交平台。",
+    "pricingModel": "免费增值 / 资源点计费",
+    "priceInfo": "基础搭建免费体验；高阶模型调用与资源点计费标准以官方说明为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/coze/",
+    "articleTitle": "Coze深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Coze",
+      "Coze教程",
+      "AI自动化与智能体"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "make",
+    "toolName": "Make",
+    "officialName": "Make (原 Integromat)",
+    "developer": "Make (Celonis)",
+    "categoryId": "Q-AI09",
+    "categoryName": "AI自动化与智能体",
+    "officialUrl": "https://www.make.com/",
+    "platforms": [
+      "Web"
+    ],
+    "coreFeatures": "可视化拖拽式多分支自动化场景编排、HTTP/Webhook 集成与 AI 模块串联。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "Free 方案含每月基础操作次数；Core/Pro/Teams 套餐以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/make/",
+    "articleTitle": "Make深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Make",
+      "Make教程",
+      "AI自动化与智能体"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": false,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "zapier",
+    "toolName": "Zapier",
+    "officialName": "Zapier & Zapier Central",
+    "developer": "Zapier, Inc.",
+    "categoryId": "Q-AI09",
+    "categoryName": "AI自动化与智能体",
+    "officialUrl": "https://zapier.com/",
+    "platforms": [
+      "Web"
+    ],
+    "coreFeatures": "连接 7000+ 海外 SaaS 应用的自动化触发器（Zaps）与无代码 AI 助手编排。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "基础两步 Zap 免费；多步复杂工作流与高任务额度以官网定价为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/zapier/",
+    "articleTitle": "Zapier深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Zapier",
+      "Zapier教程",
+      "AI自动化与智能体"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": false,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "flowise",
+    "toolName": "Flowise",
+    "officialName": "FlowiseAI",
+    "developer": "FlowiseAI (开源)",
+    "categoryId": "Q-AI09",
+    "categoryName": "AI自动化与智能体",
+    "officialUrl": "https://flowiseai.com/",
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "coreFeatures": "基于 LangChain/LangGraph 的开源低代码拖拽式 LLM 流程与多智能体构建工具。",
+    "pricingModel": "开源免费 / 云端托管",
+    "priceInfo": "遵循 Apache-2.0 开源协议可免费本地自部署；云端版以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/flowise/",
+    "articleTitle": "Flowise深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Flowise",
+      "Flowise教程",
+      "AI自动化与智能体"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": false,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "raycast",
+    "toolName": "Raycast",
+    "officialName": "Raycast",
+    "developer": "Raycast",
+    "categoryId": "Q-AI10",
+    "categoryName": "AI生产力工具",
+    "officialUrl": "https://www.raycast.com/",
+    "platforms": [
+      "macOS",
+      "Windows",
+      "iOS"
+    ],
+    "coreFeatures": "桌面键盘快捷启动器、剪贴板历史、自定义 AI 命令脚本与窗口管理效率套件。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "核心启动器与社区扩展免费；内置 Raycast AI Pro 需官网订阅。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/raycast/",
+    "articleTitle": "Raycast深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Raycast",
+      "Raycast教程",
+      "AI生产力工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "deepl",
+    "toolName": "DeepL",
+    "officialName": "DeepL Translator",
+    "developer": "DeepL SE",
+    "categoryId": "Q-AI11",
+    "categoryName": "AI翻译与语言学习",
+    "officialUrl": "https://www.deepl.com/",
+    "platforms": [
+      "Web",
+      "Windows",
+      "macOS",
+      "iOS",
+      "Android",
+      "iPadOS"
+    ],
+    "coreFeatures": "高精度神经机器翻译、整份文档格式保留翻译、术语表定制与 DeepL Write 润色。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "网页与桌面基础翻译免费；无限全文翻译与 API 额度以官网为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/deepl/",
+    "articleTitle": "DeepL深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "DeepL",
+      "DeepL教程",
+      "AI翻译与语言学习"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": true,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "julius-ai",
+    "toolName": "Julius AI",
+    "officialName": "Julius AI",
+    "developer": "Julius AI",
+    "categoryId": "Q-AI12",
+    "categoryName": "AI数据分析工具",
+    "officialUrl": "https://julius.ai/",
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android"
+    ],
+    "coreFeatures": "上传 CSV/Excel 表格通过自然语言清洗数据、生成 Python/R 统计图表与回归分析。",
+    "pricingModel": "免费增值 / 付费订阅",
+    "priceInfo": "提供有限免费分析消息；高频大文件处理以官网付费方案为准。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/julius-ai/",
+    "articleTitle": "Julius AI深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "Julius AI",
+      "Julius AI教程",
+      "AI数据分析工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": false,
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "slug": "hubspot-ai",
+    "toolName": "HubSpot AI",
+    "officialName": "HubSpot Breeze AI",
+    "developer": "HubSpot",
+    "categoryId": "Q-AI14",
+    "categoryName": "AI商业与营销工具",
+    "officialUrl": "https://www.hubspot.com/",
+    "platforms": [
+      "Web",
+      "iOS",
+      "Android"
+    ],
+    "coreFeatures": "CRM 客户线索评分、营销邮件辅助撰写、着陆页内容优化与客服对话摘要。",
+    "pricingModel": "免费增值 / 企业订阅",
+    "priceInfo": "提供免费 CRM 基础模块；营销与 AI 高级自动化按官网套餐计费。",
+    "lastVerifiedAt": "2026-12-12",
+    "articleUrl": "/ai-tools/hubspot-ai/",
+    "articleTitle": "HubSpot AI深度解析与使用指南：核心功能、平台支持与官网定价说明",
+    "keywords": [
+      "HubSpot AI",
+      "HubSpot AI教程",
+      "AI商业与营销工具"
+    ],
+    "articleStatus": "已发布",
+    "isFeatured": false,
+    "isHot": false,
+    "updatedAt": "2026-12-12"
+  }
+]

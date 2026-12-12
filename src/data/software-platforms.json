@@ -1,0 +1,9 @@
+[
+  { "id": "Web", "name": "Web 网页端", "description": "无需安装客户端，通过现代浏览器即可直接访问的云端服务" },
+  { "id": "Windows", "name": "Windows", "description": "Windows 10 / 11 桌面操作系统客户端与原生软件" },
+  { "id": "macOS", "name": "macOS", "description": "Apple Silicon / Intel Mac 原生桌面应用与命令行生态" },
+  { "id": "Linux", "name": "Linux", "description": "Ubuntu / Debian / Arch 等桌面及服务器 Linux 发行版" },
+  { "id": "iOS", "name": "iOS", "description": "iPhone 移动端应用生态与快捷指令集成" },
+  { "id": "Android", "name": "Android", "description": "安卓智能手机端应用与开源 APK 生态" },
+  { "id": "iPadOS", "name": "iPadOS", "description": "iPad 平板大屏多任务与触控笔生产力生态" }
+]

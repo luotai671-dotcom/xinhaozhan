@@ -1,0 +1,352 @@
+{
+  "version": "2.0",
+  "totalBrands": 23,
+  "totalBrandKeywords": 161,
+  "brands": [
+    {
+      "brandName": "闪电鼠",
+      "slug": "shandianshu",
+      "rank": 1,
+      "targetUrl": "/airport-reviews/shandianshu/",
+      "keywords": [
+        "闪电鼠机场",
+        "闪电鼠机场评测",
+        "闪电鼠机场价格",
+        "闪电鼠机场优惠码",
+        "闪电鼠机场线路",
+        "闪电鼠机场套餐",
+        "闪电鼠机场优缺点"
+      ]
+    },
+    {
+      "brandName": "大佬云",
+      "slug": "dalaoyun",
+      "rank": 2,
+      "targetUrl": "/airport-reviews/dalaoyun/",
+      "keywords": [
+        "大佬云机场",
+        "大佬云机场评测",
+        "大佬云机场价格",
+        "大佬云机场优惠码",
+        "大佬云机场线路",
+        "大佬云机场套餐",
+        "大佬云机场优缺点"
+      ]
+    },
+    {
+      "brandName": "榴莲云",
+      "slug": "liulianyun",
+      "rank": 3,
+      "targetUrl": "/airport-reviews/liulianyun/",
+      "keywords": [
+        "榴莲云机场",
+        "榴莲云机场评测",
+        "榴莲云机场价格",
+        "榴莲云机场优惠码",
+        "榴莲云机场线路",
+        "榴莲云机场套餐",
+        "榴莲云机场优缺点"
+      ]
+    },
+    {
+      "brandName": "云界线",
+      "slug": "yunjiexian",
+      "rank": 4,
+      "targetUrl": "/airport-reviews/yunjiexian/",
+      "keywords": [
+        "云界线机场",
+        "云界线机场评测",
+        "云界线机场价格",
+        "云界线机场优惠码",
+        "云界线机场线路",
+        "云界线机场套餐",
+        "云界线机场优缺点"
+      ]
+    },
+    {
+      "brandName": "环球梯",
+      "slug": "huanqiuti",
+      "rank": 5,
+      "targetUrl": "/airport-reviews/huanqiuti/",
+      "keywords": [
+        "环球梯机场",
+        "环球梯机场评测",
+        "环球梯机场价格",
+        "环球梯机场优惠码",
+        "环球梯机场线路",
+        "环球梯机场套餐",
+        "环球梯机场优缺点"
+      ]
+    },
+    {
+      "brandName": "神行加速",
+      "slug": "shenxing",
+      "rank": 6,
+      "targetUrl": "/airport-reviews/shenxing/",
+      "keywords": [
+        "神行加速机场",
+        "神行加速机场评测",
+        "神行加速机场价格",
+        "神行加速机场优惠码",
+        "神行加速机场线路",
+        "神行加速机场套餐",
+        "神行加速机场优缺点"
+      ]
+    },
+    {
+      "brandName": "极连云",
+      "slug": "jilianyun",
+      "rank": 7,
+      "targetUrl": "/airport-reviews/jilianyun/",
+      "keywords": [
+        "极连云机场",
+        "极连云机场评测",
+        "极连云机场价格",
+        "极连云机场优惠码",
+        "极连云机场线路",
+        "极连云机场套餐",
+        "极连云机场优缺点"
+      ]
+    },
+    {
+      "brandName": "瞬云",
+      "slug": "shunyun",
+      "rank": 8,
+      "targetUrl": "/airport-reviews/shunyun/",
+      "keywords": [
+        "瞬云机场",
+        "瞬云机场评测",
+        "瞬云机场价格",
+        "瞬云机场优惠码",
+        "瞬云机场线路",
+        "瞬云机场套餐",
+        "瞬云机场优缺点"
+      ]
+    },
+    {
+      "brandName": "浪网",
+      "slug": "langwang",
+      "rank": 9,
+      "targetUrl": "/airport-reviews/langwang/",
+      "keywords": [
+        "浪网机场",
+        "浪网机场评测",
+        "浪网机场价格",
+        "浪网机场优惠码",
+        "浪网机场线路",
+        "浪网机场套餐",
+        "浪网机场优缺点"
+      ]
+    },
+    {
+      "brandName": "光速云",
+      "slug": "guangsuyun",
+      "rank": 10,
+      "targetUrl": "/airport-reviews/guangsuyun/",
+      "keywords": [
+        "光速云机场",
+        "光速云机场评测",
+        "光速云机场价格",
+        "光速云机场优惠码",
+        "光速云机场线路",
+        "光速云机场套餐",
+        "光速云机场优缺点"
+      ]
+    },
+    {
+      "brandName": "梯子云",
+      "slug": "tiziyun",
+      "rank": 11,
+      "targetUrl": "/airport-reviews/tiziyun/",
+      "keywords": [
+        "梯子云机场",
+        "梯子云机场评测",
+        "梯子云机场价格",
+        "梯子云机场优惠码",
+        "梯子云机场线路",
+        "梯子云机场套餐",
+        "梯子云机场优缺点"
+      ]
+    },
+    {
+      "brandName": "飞V",
+      "slug": "flyv",
+      "rank": 12,
+      "targetUrl": "/airport-reviews/flyv/",
+      "keywords": [
+        "飞V机场",
+        "飞V机场评测",
+        "飞V机场价格",
+        "飞V机场优惠码",
+        "飞V机场线路",
+        "飞V机场套餐",
+        "飞V机场优缺点"
+      ]
+    },
+    {
+      "brandName": "隐形人",
+      "slug": "yinxingren",
+      "rank": 13,
+      "targetUrl": "/airport-reviews/yinxingren/",
+      "keywords": [
+        "隐形人机场",
+        "隐形人机场评测",
+        "隐形人机场价格",
+        "隐形人机场优惠码",
+        "隐形人机场线路",
+        "隐形人机场套餐",
+        "隐形人机场优缺点"
+      ]
+    },
+    {
+      "brandName": "灵动云",
+      "slug": "lingdongyun",
+      "rank": 14,
+      "targetUrl": "/airport-reviews/lingdongyun/",
+      "keywords": [
+        "灵动云机场",
+        "灵动云机场评测",
+        "灵动云机场价格",
+        "灵动云机场优惠码",
+        "灵动云机场线路",
+        "灵动云机场套餐",
+        "灵动云机场优缺点"
+      ]
+    },
+    {
+      "brandName": "闪跃",
+      "slug": "shanyue",
+      "rank": 15,
+      "targetUrl": "/airport-reviews/shanyue/",
+      "keywords": [
+        "闪跃机场",
+        "闪跃机场评测",
+        "闪跃机场价格",
+        "闪跃机场优惠码",
+        "闪跃机场线路",
+        "闪跃机场套餐",
+        "闪跃机场优缺点"
+      ]
+    },
+    {
+      "brandName": "边缘节点",
+      "slug": "bianyuanjiedian",
+      "rank": 16,
+      "targetUrl": "/airport-reviews/bianyuanjiedian/",
+      "keywords": [
+        "边缘节点机场",
+        "边缘节点机场评测",
+        "边缘节点机场价格",
+        "边缘节点机场优惠码",
+        "边缘节点机场线路",
+        "边缘节点机场套餐",
+        "边缘节点机场优缺点"
+      ]
+    },
+    {
+      "brandName": "鲲鹏加速",
+      "slug": "kunpeng",
+      "rank": 17,
+      "targetUrl": "/airport-reviews/kunpeng/",
+      "keywords": [
+        "鲲鹏加速机场",
+        "鲲鹏加速机场评测",
+        "鲲鹏加速机场价格",
+        "鲲鹏加速机场优惠码",
+        "鲲鹏加速机场线路",
+        "鲲鹏加速机场套餐",
+        "鲲鹏加速机场优缺点"
+      ]
+    },
+    {
+      "brandName": "速界",
+      "slug": "sujie",
+      "rank": 18,
+      "targetUrl": "/airport-reviews/sujie/",
+      "keywords": [
+        "速界机场",
+        "速界机场评测",
+        "速界机场价格",
+        "速界机场优惠码",
+        "速界机场线路",
+        "速界机场套餐",
+        "速界机场优缺点"
+      ]
+    },
+    {
+      "brandName": "二猫云",
+      "slug": "ermaoyun",
+      "rank": 19,
+      "targetUrl": "/airport-reviews/ermaoyun/",
+      "keywords": [
+        "二猫云机场",
+        "二猫云机场评测",
+        "二猫云机场价格",
+        "二猫云机场优惠码",
+        "二猫云机场线路",
+        "二猫云机场套餐",
+        "二猫云机场优缺点"
+      ]
+    },
+    {
+      "brandName": "星岛梦",
+      "slug": "xingdaomeng",
+      "rank": 20,
+      "targetUrl": "/airport-reviews/xingdaomeng/",
+      "keywords": [
+        "星岛梦机场",
+        "星岛梦机场评测",
+        "星岛梦机场价格",
+        "星岛梦机场优惠码",
+        "星岛梦机场线路",
+        "星岛梦机场套餐",
+        "星岛梦机场优缺点"
+      ]
+    },
+    {
+      "brandName": "暮光加速",
+      "slug": "muguang",
+      "rank": 21,
+      "targetUrl": "/airport-reviews/muguang/",
+      "keywords": [
+        "暮光加速机场",
+        "暮光加速机场评测",
+        "暮光加速机场价格",
+        "暮光加速机场优惠码",
+        "暮光加速机场线路",
+        "暮光加速机场套餐",
+        "暮光加速机场优缺点"
+      ]
+    },
+    {
+      "brandName": "云图",
+      "slug": "yuntu",
+      "rank": 22,
+      "targetUrl": "/airport-reviews/yuntu/",
+      "keywords": [
+        "云图机场",
+        "云图机场评测",
+        "云图机场价格",
+        "云图机场优惠码",
+        "云图机场线路",
+        "云图机场套餐",
+        "云图机场优缺点"
+      ]
+    },
+    {
+      "brandName": "光年梯",
+      "slug": "guangnianti",
+      "rank": 23,
+      "targetUrl": "/airport-reviews/guangnianti/",
+      "keywords": [
+        "光年梯机场",
+        "光年梯机场评测",
+        "光年梯机场价格",
+        "光年梯机场优惠码",
+        "光年梯机场线路",
+        "光年梯机场套餐",
+        "光年梯机场优缺点"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+---
+import PolicyLayout from '@/layouts/PolicyLayout.astro';
+import siteData from '@/data/site.json';
+---
+
+<PolicyLayout
+  title="联系我们"
+  description="联系机场信号站编辑部：提交内容勘误、品牌信息更新核实、版权沟通或技术交流建议。"
+  canonicalPath="/contact/"
+  badge="编辑部联络 · 反馈渠道"
+  keywords={['联系我们', '机场信号站邮箱', '内容勘误']}
+>
+  <h2>一、官方联络方式</h2>
+  <p>
+    如果您在阅读 <strong>机场信号站</strong>（<code>https://jichangxhz.xyz</code>）的过程中发现任何信息偏差、链接失效或需要与编辑部沟通，请通过以下官方电子邮箱联系我们：
+  </p>
+  <ul>
+    <li>
+      <strong>官方联系邮箱：</strong>
+      <a href={`mailto:${siteData.email}`}>{siteData.email}</a>
+    </li>
+    <li>
+      <strong>官方站点域名：</strong>
+      <code>https://jichangxhz.xyz</code>
+    </li>
+  </ul>
+
+  <h2>二、欢迎反馈的内容类型</h2>
+  <ol>
+    <li><strong>价格与优惠码勘误：</strong>若某家机场品牌或 AI 工具调整了起步价格、订阅方案、优惠码有效期或官网域名，欢迎附带官方公开链接告知我们复核。</li>
+    <li><strong>技术教程更新建议：</strong>针对 Windows、macOS、Linux、iOS、Android、iPadOS 软件版本升级带来的配置变化提供补充说明。</li>
+    <li><strong>版权与合规沟通：</strong>如您认为本站引用资料存在版权归属或描述争议，请在邮件中注明具体页面 URL 与证明材料，我们将在核实后及时处理。</li>
+  </ol>
+
+  <h2>三、沟通须知</h2>
+  <p>
+    编辑部不接受任何以付费形式要求修改评测结论、虚构测速数据或删除客观风险提示的商业请求。详情请参阅 <a href="/review-standards/">评测标准</a> 与 <a href="/affiliate-disclosure/">商业推广声明</a>。
+  </p>
+</PolicyLayout>

@@ -1,0 +1,99 @@
+---
+import { getHomepageSectionsWithArticles } from '@/utils/content-loader';
+
+const sections = await getHomepageSectionsWithArticles();
+---
+
+<section aria-labelledby="twenty-sections-title" class="py-8">
+  <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3 mb-6">
+    <div>
+      <h2 id="twenty-sections-title" class="text-xl sm:text-2xl font-bold text-[var(--text-primary)] m-0">
+        全站 20 大内容专题板块
+      </h2>
+      <p class="text-xs sm:text-sm text-[var(--text-muted)] mt-1 mb-0">
+        自动聚合各专题已发布原创文章，涵盖机场推荐、排行榜、品牌测评、套餐价格、专线技术与 VPN 指南
+      </p>
+    </div>
+    <span class="text-xs font-semibold px-3 py-1 rounded-full bg-[var(--active-surface)] text-[var(--brand-primary)] border border-[var(--border-color)] self-start sm:self-auto">
+      共 {sections.length} 个专题板块
+    </span>
+  </div>
+
+  <div class="homepage-sections-grid">
+    {sections.map((section) => (
+      <article
+        id={`home-sec-${section.id}`}
+        class="brand-card flex flex-col justify-between p-5 sm:p-6 safe-text-wrap"
+      >
+        <div>
+          <div class="flex items-start justify-between gap-3 mb-2">
+            <div class="flex items-center gap-2 min-w-0">
+              <span class="px-2 py-0.5 rounded-md text-xs font-bold bg-[var(--brand-secondary)] text-white shrink-0">
+                Q{Number(section.id)}
+              </span>
+              <h3 class="text-lg font-bold text-[var(--text-primary)] m-0 truncate">
+                <a href={section.sectionUrl} class="text-[var(--text-primary)] hover:text-[var(--brand-primary)] no-underline">
+                  {section.title}
+                </a>
+              </h3>
+            </div>
+            <a
+              href={section.viewAllUrl}
+              class="text-xs font-semibold text-[var(--brand-primary)] hover:underline whitespace-nowrap shrink-0 no-underline"
+            >
+              查看全部 →
+            </a>
+          </div>
+
+          <p class="text-xs sm:text-sm text-[var(--text-secondary)] mt-0 mb-3 leading-relaxed">
+            {section.description}
+          </p>
+
+          <div class="flex flex-wrap gap-1.5 mb-4">
+            {section.keywords.map((kw) => (
+              <span class="px-2 py-0.5 rounded text-xs font-medium bg-[var(--active-surface)] text-[var(--brand-primary)]">
+                {kw}
+              </span>
+            ))}
+          </div>
+
+          <div class="space-y-3 border-t border-[var(--border-color)] pt-3">
+            {section.realArticles.map((article) => (
+              <a
+                href={article.url}
+                class="block p-3 rounded-xl bg-[var(--surface-background)] border border-[var(--border-color)] hover:bg-[var(--card-background)] hover:border-[var(--brand-accent)] transition-all no-underline group"
+              >
+                <div class="flex items-center justify-between gap-2 mb-1">
+                  <span class="px-2 py-0.5 rounded text-[11px] font-semibold bg-[var(--card-background)] text-[var(--brand-primary)] border border-[var(--border-color)]">
+                    {article.categoryName} · {article.tag}
+                  </span>
+                  <time datetime={article.updatedAt} class="text-[11px] text-[var(--text-muted)] shrink-0">
+                    更新：{article.updatedAt}
+                  </time>
+                </div>
+                <div class="text-sm font-bold text-[var(--text-primary)] group-hover:text-[var(--brand-primary)] leading-snug mb-1">
+                  {article.title}
+                </div>
+                <p class="text-xs text-[var(--text-secondary)] m-0 line-clamp-2 leading-relaxed">
+                  {article.summary}
+                </p>
+                <div class="mt-1.5 text-xs font-semibold text-[var(--brand-primary)]">
+                  阅读文章 · {article.readTime} →
+                </div>
+              </a>
+            ))}
+          </div>
+        </div>
+
+        <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between gap-2 text-xs">
+          <a href={section.sectionUrl} class="text-slate-500 hover:text-slate-800 no-underline">
+            专题直达：{section.sectionUrl}
+          </a>
+          <a href={section.viewAllUrl} class="font-semibold text-sky-700 hover:underline no-underline shrink-0">
+            进入专题
+          </a>
+        </div>
+      </article>
+    ))}
+  </div>
+</section>

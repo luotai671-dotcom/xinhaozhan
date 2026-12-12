@@ -1,0 +1,106 @@
+---
+import aiCategoriesData from '@/data/ai-categories.json';
+import trendingKeywordsData from '@/data/trending-keywords.json';
+
+const hotNavItems = [
+  { label: '机场推荐', href: '/airport-recommendation/', badge: '核心' },
+  { label: '机场排行榜', href: '/airport-ranking/', badge: '23家' },
+  { label: '机场品牌测评', href: '/airport-reviews/', badge: '独立' },
+  { label: '便宜机场推荐', href: '/reviews/budget-airport-price-ranking/', badge: '平价' },
+  { label: 'IEPL线路', href: '/articles/iepl-vs-iplc-technical-architecture/', badge: '专线' },
+  { label: 'IPLC线路', href: '/articles/direct-vs-relay-vs-bgp-vs-iepl/', badge: '专线' },
+  { label: '机场测速知识', href: '/articles/scientific-airport-speedtest-guide/', badge: '测速' },
+  { label: '机场购买指南', href: '/knowledge/top-10-airport-buying-pitfalls/', badge: '避坑' },
+  { label: 'Clash教程', href: '/tutorials/clash-verge-rev-setup-tutorial/', badge: '教程' },
+  { label: 'Sing-box教程', href: '/tutorials/sing-box-beginner-configuration-guide/', badge: '教程' },
+  { label: 'VLESS协议', href: '/articles/proxy-protocols-comparison-2026/', badge: '协议' },
+  { label: 'VPN指南', href: '/vpn-guide/', badge: 'VPN' },
+  { label: 'AI工具大全', href: '/ai-tools/', badge: `${aiCategoriesData.length}类` },
+  { label: 'Windows软件', href: '/software/windows/', badge: 'Win' },
+  { label: 'macOS软件', href: '/software/macos/', badge: 'Mac' },
+  { label: 'iOS应用', href: '/software/ios/', badge: 'iOS' },
+  { label: 'Android应用', href: '/software/android/', badge: '安卓' },
+  { label: 'Linux教程', href: '/software/linux/', badge: 'Linux' },
+];
+
+const hotKeywords = trendingKeywordsData;
+---
+
+<aside aria-label="信号站左侧热门导航" class="lg:sticky lg:top-20 space-y-5 min-w-0">
+  <!-- Mobile Collapsible Navigation -->
+  <details class="lg:hidden brand-sidebar-card p-4">
+    <summary class="flex items-center justify-between cursor-pointer list-none font-bold text-[var(--text-primary)] text-sm">
+      <span>信号站热门导航与关键词速查（18 项）</span>
+      <span class="text-[var(--brand-primary)] text-xs font-semibold">展开/收起</span>
+    </summary>
+    <div class="mt-4 space-y-4">
+      <nav aria-label="移动端热门导航" class="grid grid-cols-2 sm:grid-cols-3 gap-1.5">
+        {hotNavItems.map((item) => (
+          <a
+            href={item.href}
+            class="flex items-center justify-between px-2.5 py-1.5 rounded-lg bg-[var(--surface-background)] hover:bg-[var(--hover-surface)] text-xs font-medium text-[var(--text-secondary)] hover:text-[var(--brand-primary)] no-underline transition-colors"
+          >
+            <span class="truncate">{item.label}</span>
+          </a>
+        ))}
+      </nav>
+      <div class="pt-3 border-t border-[var(--border-color)]">
+        <div class="text-xs font-bold text-[var(--text-primary)] mb-2">热门搜索关键词</div>
+        <div class="flex flex-wrap gap-1.5">
+          {hotKeywords.map((kw) => (
+            <a
+              href={kw.targetUrl}
+              title={`${kw.searchIntent}（${kw.dataStatus}）`}
+              class="px-2 py-1 rounded-md bg-[var(--active-surface)] text-[var(--brand-primary)] text-[11px] font-medium no-underline"
+            >
+              {kw.keyword}
+            </a>
+          ))}
+        </div>
+      </div>
+    </div>
+  </details>
+
+  <!-- Desktop Sticky Left Sidebar -->
+  <div class="hidden lg:block space-y-5">
+    <section class="brand-sidebar-card p-4">
+      <h2 class="text-sm font-extrabold text-[var(--text-primary)] mt-0 mb-3 pb-2 border-b border-[var(--border-color)]">
+        信号站热门导航
+      </h2>
+      <nav aria-label="信号站热门导航">
+        <ul class="space-y-1 list-none p-0 m-0">
+          {hotNavItems.map((item) => (
+            <li>
+              <a
+                href={item.href}
+                class="flex items-center justify-between gap-2 px-2.5 py-1.5 rounded-lg text-xs font-medium text-[var(--text-secondary)] hover:bg-[var(--hover-surface)] hover:text-[var(--brand-primary)] transition-colors no-underline"
+              >
+                <span class="truncate">{item.label}</span>
+                <span class="px-1.5 py-0.5 rounded text-[10px] font-semibold bg-[var(--surface-background)] text-[var(--text-muted)] border border-[var(--border-color)] shrink-0">
+                  {item.badge}
+                </span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    </section>
+
+    <section class="brand-sidebar-card p-4">
+      <h2 class="text-sm font-extrabold text-[var(--text-primary)] mt-0 mb-3 pb-2 border-b border-[var(--border-color)]">
+        热门搜索关键词
+      </h2>
+      <div class="flex flex-wrap gap-1.5">
+        {hotKeywords.map((kw) => (
+          <a
+            href={kw.targetUrl}
+            title={`${kw.searchIntent}（${kw.dataStatus}）`}
+            class="px-2.5 py-1 rounded-lg bg-[var(--surface-background)] border border-[var(--border-color)] hover:border-[var(--brand-accent)] hover:bg-[var(--hover-surface)] text-xs font-medium text-[var(--text-secondary)] hover:text-[var(--brand-primary)] no-underline transition-colors"
+          >
+            {kw.keyword}
+          </a>
+        ))}
+      </div>
+    </section>
+  </div>
+</aside>

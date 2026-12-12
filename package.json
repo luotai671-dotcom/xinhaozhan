@@ -1,0 +1,35 @@
+{
+  "name": "jichangxhz-blog",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "机场信号站 — 专业机场推荐、测速评测、IEPL/IPLC线路分析与网络代理技术独立博客",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build && npx pagefind --site dist && npx tsx scripts/generate-sitemap.ts && npx tsx scripts/validate-single-sitemap.ts && npx tsx scripts/validate-seo.ts && npx tsx scripts/validate-canonical.ts && npx tsx scripts/validate-internal-links.ts && npx tsx scripts/check-homepage-brands.ts && npx tsx scripts/check-platform-pages.ts && npx tsx scripts/sync-root-entry.ts",
+    "preview": "astro preview",
+    "check": "astro check && tsc --noEmit && npx tsx scripts/validate-content.ts && npx tsx scripts/validate-keywords.ts && npx tsx scripts/validate-brand-data.ts && npx tsx scripts/check-article-word-count.ts && npx tsx scripts/check-duplicate-content.ts && npx tsx scripts/check-keyword-mapping.ts && npx tsx scripts/validate-responsive.ts && npx tsx scripts/check-ai-tools.ts && npx tsx scripts/check-software-pages.ts && npx tsx scripts/check-ai-word-count.ts && npx tsx scripts/validate-geo.ts",
+    "test": "vitest run",
+    "sitemap:generate": "tsx scripts/generate-sitemap.ts",
+    "sitemap:validate": "tsx scripts/validate-sitemap.ts",
+    "sitemap:validate-single": "tsx scripts/validate-single-sitemap.ts",
+    "audit:seo-perf": "tsx scripts/audit-seo-and-perf.ts",
+    "content:validate": "tsx scripts/validate-content.ts",
+    "keywords:validate": "tsx scripts/validate-keywords.ts"
+  },
+  "dependencies": {
+    "@astrojs/mdx": "8.2.0",
+    "@tailwindcss/vite": "4.3.5",
+    "astro": "7.5.1",
+    "pagefind": "1.6.0",
+    "tailwindcss": "4.3.5"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.8",
+    "@types/node": "26.6.12",
+    "tsx": "4.23.15",
+    "typescript": "5.8.3",
+    "vitest": "4.1.0"
+  }
+}
